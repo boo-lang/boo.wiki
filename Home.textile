@@ -1,1 +1,4 @@
 Welcome to the boo wiki!
+
+Boo is a new object oriented statically typed programming language for the Common Language Infrastructure with a python inspired syntax and a special focus on language and compiler extensibility.
+If you want to try boo, read the Getting Started guide. To dive deeper, follow the link to the Wiki pages.
