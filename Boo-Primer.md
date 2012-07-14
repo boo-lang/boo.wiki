@@ -7,7 +7,7 @@ A version is also available in [Traditional Chinese](http://zh.wikibooks.org/wik
 The english version is downloadable in a [PDF](http://docs.codehaus.org/download/attachments/31934/BooPrimer.pdf).
 
 1. [Starting Out](./Boo-Primer:-%5BPart-01%5D-Starting-Out)
-  1. [Hello, World!](./Boo-Primer:-%5BPart-01%5D-Starting-Out#HelloWorld)
+  1. [Hello, World!](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-HelloWorld)
   2. Comparing code between Boo, C#, and VB.NET
   3. Booish
   4. Exercises
