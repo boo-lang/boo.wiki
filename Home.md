@@ -5,6 +5,7 @@ Boo is a new object oriented statically typed programming language for the Commo
 * Boo
   * FAQ
   * Manifesto
+  * [Contributors](Contributors.md)
 * Documentation
   * Getting Started
   * Boo Primer
