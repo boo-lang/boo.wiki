@@ -62,6 +62,8 @@ The size goes in order as such: `byte`, `short`, `int`, and `long`.
 
 In most cases, you will be using `int`, which is the default.
 
+## <a id="CharactersAndStrings"/> Characters and Strings
+
 **Definition: Character** - A written symbol that is used to represent speech.
 
 All the letters in the alphabet are characters. All the numbers are characters. All the symbols of the Mandarin language are characters. All the mathematical symbols are characters.
@@ -314,3 +316,11 @@ The code `i = 25` is the same thing as `i as int = 25`, just easier on your wris
 </tbody></table>
 
 **Recommendation:** Never call a type by its .NET Framework type, use the builtin boo types.
+
+## <a id="Exercises"/>Exercises
+
+1. Declare some variables. Go wild.
+
+Go on to Part 03 - Flow Control - Conditionals
+
+Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

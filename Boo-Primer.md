@@ -11,16 +11,16 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   2. [Comparing code between Boo, C#, and VB.NET](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-BooCandVBNET)
   3. [Booish](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-Booish)
   4. [Exercises](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-Exercises)
-2. Variables
-  1. Using Booish as a Calculator
-  2. Types of Numbers
-  3. Characters and Strings
-  4. String Interpolation
-  5. Booleans
-  6. Object Type
-  7. Declaring a Type
-  8. List of Value Types
-  9. Exercises
+2. [Variables](./Boo-Primer:-%5BPart-02%5D-Variables)
+  1. [Using Booish as a Calculator](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-BooishCalculator)
+  2. [Types of Numbers](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-TypesOfNumbers)
+  3. [Characters and Strings](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-CharactersAndStrings)
+  4. [String Interpolation](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-StringInterpolation)
+  5. [Booleans](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-Booleans)
+  6. [Object Type](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-ObjectType)
+  7. [Declaring a Type](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-DeclaringAType)
+  8. [List of Value Types](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-ListOfValueTypes)
+  9. [Exercises](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-Exercises)
 3. Flow Control - Conditionals
   1. If Statement
   2. If-Else Statement

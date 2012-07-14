@@ -119,4 +119,6 @@ Here's what `booish` will look like:
 2. Play around with `booish`
 3. Advanced: Compile the Hello, World! programs for Boo (using `booc`) and C# (using `csc` or `mcs`), run `ildasm` on each of them and compare the result.
 
-Back to [Home](Home)
+Go on to [Part 02 - Variables](././Boo-Primer:-%5BPart-02%5D-Variables)
+
+Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
