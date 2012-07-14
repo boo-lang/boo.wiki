@@ -3,9 +3,8 @@
 Boo is a new object oriented statically typed programming language for the Common Language Infrastructure with a python inspired syntax and a special focus on language and compiler extensibility.
 
 * Boo
-  * FAQ
+  * [FAQ](wiki/FAQ)
   * Manifesto
-  * [Contributors](wiki/Contributors)
 * Documentation
   * Getting Started
   * Boo Primer
@@ -14,9 +13,10 @@ Boo is a new object oriented statically typed programming language for the Commo
   * Cookbook
   * Still Need Help?
 * For Developers
-  * Contributors
+  * [Contributors](wiki/Contributors)
   * Writing Tests
   * Coding Conventions
+  * [Boo Style Checker](wiki/Boo-Style-Checker)
 * Features
   * Type Inference
   * Closures
