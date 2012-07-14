@@ -31,3 +31,5 @@ If a return type is specified, ensure a return statement is used. Boo silently i
 
 ## fxCop
 fxCop might have some other ideas for things boo could check.
+
+Back to [Home](Home)
