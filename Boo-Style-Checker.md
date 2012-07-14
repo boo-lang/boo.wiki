@@ -12,16 +12,15 @@ Use type inference instead of declaration when possible. "x as int = 4". Better 
 No mixing of tabs and spaces for indentation.
 The indentation scheme that we have now can cause problems by mixing spaces and tabs.
 
-  <div class="preformatted panel" style="border-width: 1px;"><div class="preformattedContent panelContent">
-<pre>class A:
-	def constructor():
-		if false:
-			print &#39;nothing&#39;
-	 	assert false
-A()
-</pre>
-</div></div>
+```boo
+class A:
+    def constructor():
+        if false:
+            print &#39;nothing&#39;
+        assert false
 
+A()
+```
 
 The code above will not assert false because a space is hidden inside the indentation tabs.
 The best way in my opinion to handle this situation is to eliminate spaces as indentation altogether, but an alternate situation would be to stop indentation from working in the case that spaces and tabs are mixed.
