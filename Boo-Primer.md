@@ -1,0 +1,117 @@
+by Cameron Kenneth Knight
+
+A version is also available in [Portuguese](http://monobrasil.sl.org.br/wiki/Boo:primer:%C3%8Dndice), translated by Cássio Rogério Eskelsen.
+
+A version is also available in [Traditional Chinese](http://zh.wikibooks.org/wiki/%E7%A8%8B%E5%BA%8F%E8%A8%AD%E8%A8%88:BOO) (繁體中文), translated by Yan-ren Tsai aka Elleryq.
+
+The english version is downloadable in a [PDF](http://docs.codehaus.org/download/attachments/31934/BooPrimer.pdf).
+
+1. Starting Out
+  1. Hello, World!
+  2. Comparing code between Boo, C#, and VB.NET
+  3. Booish
+  4. Exercises
+2. Variables
+  1. Using Booish as a Calculator
+  2. Types of Numbers
+  3. Characters and Strings
+  4. String Interpolation
+  5. Booleans
+  6. Object Type
+  7. Declaring a Type
+  8. List of Value Types
+  9. Exercises
+3. Flow Control - Conditionals
+  1. If Statement
+  2. If-Else Statement
+  3. If-Elif-Else Statement
+  4. Unless Statement
+  5. Statement with Modifier
+  6. Not Condition
+  7. Combining Conditions
+  8. Exercises
+4. Flow Control - Loops
+  1. For Loop
+  2. While Loop
+  3. Continue Keyword
+  4. While-Break-Unless Loop
+  5. Pass Keyword
+  6. Exercises
+5. Containers and Casting
+  1. Lists
+  2. Slicing
+  3. Arrays
+  4. List to Array Conversion
+  5. Casting
+  6. Hashes
+  7. Exercises
+6. Operators
+  1. Mathematical
+  2. Relational and Logical
+  3. Types
+  4. Primary
+  5. Unary
+  6. Difference between Pre and Post Increment/Decrement
+  7. Exercises
+7. Functions
+  1. Builtin Functions
+  2. Defining Your Own Functions
+  3. Arguments
+  4. Function Overloading
+  5. Variable Arguments
+  6. Exercises
+8. Classes
+  1. Defining a Class
+  2. Fields and Properties
+  3. Class Modifiers
+  4. Inheritance
+  5. Interfaces
+  6. Exercises
+9. Methods
+  1. Defining a Method
+  2. Class Constructor and Destructor
+  3. Method Modifiers
+  4. Member Visibility
+  5. Declaring Properties in the Constructor
+  6. Exercises
+10. Polymorphism, or Inherited Methods
+  1. Exercises
+11. Structs
+  1. Declaring a Struct
+  2. Exercises
+12. Namespaces
+  1. Declaring a Namespace
+  2. Importing Another Namespace
+  3. Exercises
+13. Enumerations
+  1. Declaring an Enumeration
+  2. Exercises
+14. Exceptions
+  1. Catching Exceptions
+  2. Raising Exceptions
+  3. Exercises
+15. Functions as Objects and Multithreading
+  1. Exercises
+16. Generators
+  1. Generator Expressions
+  2. Generator Methods
+  3. Exercises
+17. Macros
+  1. print Macro
+  2. assert Macro
+  3. using Macro
+  4. lock Macro
+  5. debug Macro
+18. Duck typing
+  1. Exercises
+19. Using the Boo Compiler
+  1. Command-line Options
+  2. Using NAnt
+20. Structure of a Boo Project
+  1. On the Project-level
+  2. On the File-level
+  3. On the Class-level
+21. Documentation
+22. Useful Links
+
+Back to [Home](Home)
