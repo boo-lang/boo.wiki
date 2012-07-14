@@ -38,3 +38,5 @@ If you want to have a go at fixing an issue you need to be in the list of boo-de
 Before you start adding comments to and/or editing the pages on this website you need to register with confluence. This is also quick & painless.
 
 If you want to fix and/or add new pages you need to be in the list of boo-developers on confluence. To join the group, please mail dev@boo.codehaus.org with the username you used to register with confluence and we'll add you to the group.
+
+Back to [Home](Home)

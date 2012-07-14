@@ -36,4 +36,4 @@ On Windows, Sharpdevelop is the most robust and stable IDE for developing BOO ap
 **When will version 1.0 be available?**
 When Boo is written in Boo it will be dubbed version 1.0.
 
-Back to [Home](wiki/Home)
+Back to [Home](Home)
