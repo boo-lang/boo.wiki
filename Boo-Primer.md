@@ -8,9 +8,9 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
 
 1. [Starting Out](./Boo-Primer:-%5BPart-01%5D-Starting-Out)
   1. [Hello, World!](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-HelloWorld)
-  2. Comparing code between Boo, C#, and VB.NET
-  3. Booish
-  4. Exercises
+  2. [Comparing code between Boo, C#, and VB.NET](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-BooCandVBNET)
+  3. [Booish](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-Booish)
+  4. [Exercises](./Boo-Primer:-%5BPart-01%5D-Starting-Out#wiki-Exercises)
 2. Variables
   1. Using Booish as a Calculator
   2. Types of Numbers
