@@ -16,7 +16,7 @@ The indentation scheme that we have now can cause problems by mixing spaces and 
 class A:
     def constructor():
         if false:
-            print &#39;nothing&#39;
+            print "nothing"
         assert false
 
 A()
