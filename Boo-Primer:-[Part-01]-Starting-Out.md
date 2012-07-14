@@ -18,7 +18,7 @@ i = 0
 m = MyClass()
 ```
 
-## <a id="HelloWorld"/>Hello, World!
+## <a id="HelloWorld"></a>Hello, World!
 
 A [Hello, World!](http://en.wikipedia.org/wiki/Hello_world_program) program is very simple in Boo.
 
