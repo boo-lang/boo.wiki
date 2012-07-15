@@ -216,102 +216,102 @@ The code `i = 25` is the same thing as `i as int = 25`, just easier on your wris
 
 <table><tbody>
 <tr>
-<th class="confluenceTh"><p> Boo type </p></th>
-<th class="confluenceTh"><p> .NET Framework type </p></th>
-<th class="confluenceTh"><p> Signed? </p></th>
-<th class="confluenceTh"><p> Size in bytes </p></th>
-<th class="confluenceTh"><p> Possible Values </p></th>
+<th><p> Boo type </p></th>
+<th><p> .NET Framework type </p></th>
+<th><p> Signed? </p></th>
+<th><p> Size in bytes </p></th>
+<th><p> Possible Values </p></th>
 </tr>
 <tr>
-<td class="confluenceTd"><p> sbyte </p></td>
-<td class="confluenceTd"><p> System.Sbyte </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 1 </p></td>
-<td class="confluenceTd"><p> -128 to 127 </p></td>
+<td><p> sbyte </p></td>
+<td><p> System.Sbyte </p></td>
+<td><p> Yes </p></td>
+<td><p> 1 </p></td>
+<td><p> -128 to 127 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> short </p></td>
-<td class="confluenceTd"><p> System.Int16 </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 2 </p></td>
-<td class="confluenceTd"><p> -32768 - 32767 </p></td>
+<td><p> short </p></td>
+<td><p> System.Int16 </p></td>
+<td><p> Yes </p></td>
+<td><p> 2 </p></td>
+<td><p> -32768 - 32767 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> int </p></td>
-<td class="confluenceTd"><p> System.Int32 </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 4 </p></td>
-<td class="confluenceTd"><p> -2147483648 - 2147483647 </p></td>
+<td><p> int </p></td>
+<td><p> System.Int32 </p></td>
+<td><p> Yes </p></td>
+<td><p> 4 </p></td>
+<td><p> -2147483648 - 2147483647 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> long </p></td>
-<td class="confluenceTd"><p> System.Int64 </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 8 </p></td>
-<td class="confluenceTd"><p> -9223372036854775808 - 9223372036854775807 </p></td>
+<td><p> long </p></td>
+<td><p> System.Int64 </p></td>
+<td><p> Yes </p></td>
+<td><p> 8 </p></td>
+<td><p> -9223372036854775808 - 9223372036854775807 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> byte </p></td>
-<td class="confluenceTd"><p> System.Byte </p></td>
-<td class="confluenceTd"><p> No </p></td>
-<td class="confluenceTd"><p> 1 </p></td>
-<td class="confluenceTd"><p> 0 - 255 </p></td>
+<td><p> byte </p></td>
+<td><p> System.Byte </p></td>
+<td><p> No </p></td>
+<td><p> 1 </p></td>
+<td><p> 0 - 255 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> ushort </p></td>
-<td class="confluenceTd"><p> System.Uint16 </p></td>
-<td class="confluenceTd"><p> No </p></td>
-<td class="confluenceTd"><p> 2 </p></td>
-<td class="confluenceTd"><p> 0 - 65535 </p></td>
+<td><p> ushort </p></td>
+<td><p> System.Uint16 </p></td>
+<td><p> No </p></td>
+<td><p> 2 </p></td>
+<td><p> 0 - 65535 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> uint </p></td>
-<td class="confluenceTd"><p> System.UInt32 </p></td>
-<td class="confluenceTd"><p> No </p></td>
-<td class="confluenceTd"><p> 4 </p></td>
-<td class="confluenceTd"><p> 0 - 4294967295 </p></td>
+<td><p> uint </p></td>
+<td><p> System.UInt32 </p></td>
+<td><p> No </p></td>
+<td><p> 4 </p></td>
+<td><p> 0 - 4294967295 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> ulong </p></td>
-<td class="confluenceTd"><p> System.Uint64 </p></td>
-<td class="confluenceTd"><p> No </p></td>
-<td class="confluenceTd"><p> 8 </p></td>
-<td class="confluenceTd"><p> 0 - 18446744073709551615 </p></td>
+<td><p> ulong </p></td>
+<td><p> System.Uint64 </p></td>
+<td><p> No </p></td>
+<td><p> 8 </p></td>
+<td><p> 0 - 18446744073709551615 </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> single </p></td>
-<td class="confluenceTd"><p> System.Single </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 4 </p></td>
-<td class="confluenceTd"><p> Approximately &#177;1.5 x 10-45 - &#177;3.4 x 1038 with 7 significant figures </p></td>
+<td><p> single </p></td>
+<td><p> System.Single </p></td>
+<td><p> Yes </p></td>
+<td><p> 4 </p></td>
+<td><p> Approximately &#177;1.5 x 10-45 - &#177;3.4 x 1038 with 7 significant figures </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> double </p></td>
-<td class="confluenceTd"><p> System.Double </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 8 </p></td>
-<td class="confluenceTd"><p> Approximately &#177;5.0 x 10-324 - &#177;1.7 x 10308 with 15 or 16 significant figures </p></td>
+<td><p> double </p></td>
+<td><p> System.Double </p></td>
+<td><p> Yes </p></td>
+<td><p> 8 </p></td>
+<td><p> Approximately &#177;5.0 x 10-324 - &#177;1.7 x 10308 with 15 or 16 significant figures </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> decimal </p></td>
-<td class="confluenceTd"><p> System.Decimal </p></td>
-<td class="confluenceTd"><p> Yes </p></td>
-<td class="confluenceTd"><p> 12 </p></td>
-<td class="confluenceTd"><p> Approximately &#177;1.0 x 10-28 - &#177;7.9 x 1028 with 28 or 29 significant figures </p></td>
+<td><p> decimal </p></td>
+<td><p> System.Decimal </p></td>
+<td><p> Yes </p></td>
+<td><p> 12 </p></td>
+<td><p> Approximately &#177;1.0 x 10-28 - &#177;7.9 x 1028 with 28 or 29 significant figures </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> char </p></td>
-<td class="confluenceTd"><p> System.Char </p></td>
-<td class="confluenceTd"><p> N/A </p></td>
-<td class="confluenceTd"><p> 2 </p></td>
-<td class="confluenceTd"><p> Any UTF-16 character </p></td>
+<td><p> char </p></td>
+<td><p> System.Char </p></td>
+<td><p> N/A </p></td>
+<td><p> 2 </p></td>
+<td><p> Any UTF-16 character </p></td>
 </tr>
 <tr>
-<td class="confluenceTd"><p> bool </p></td>
-<td class="confluenceTd"><p> System.Boolean </p></td>
-<td class="confluenceTd"><p> N/A </p></td>
-<td class="confluenceTd"><p> 1 </p></td>
-<td class="confluenceTd"><p> true or false </p></td>
+<td><p> bool </p></td>
+<td><p> System.Boolean </p></td>
+<td><p> N/A </p></td>
+<td><p> 1 </p></td>
+<td><p> true or false </p></td>
 </tr>
 </tbody></table>
 
@@ -321,6 +321,6 @@ The code `i = 25` is the same thing as `i as int = 25`, just easier on your wris
 
 1. Declare some variables. Go wild.
 
-Go on to Part 03 - Flow Control - Conditionals
+Go on to [Part 03 - Flow Control - Conditionals](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
