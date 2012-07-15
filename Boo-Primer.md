@@ -21,15 +21,15 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   7. [Declaring a Type](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-DeclaringAType)
   8. [List of Value Types](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-ListOfValueTypes)
   9. [Exercises](./Boo-Primer:-%5BPart-02%5D-Variables#wiki-Exercises)
-3. Flow Control - Conditionals
-  1. If Statement
-  2. If-Else Statement
-  3. If-Elif-Else Statement
-  4. Unless Statement
-  5. Statement with Modifier
-  6. Not Condition
-  7. Combining Conditions
-  8. Exercises
+3. [Flow Control - Conditionals](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals)
+  1. [If Statement](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-If)
+  2. [If-Else Statement](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-IfElse)
+  3. [If-Elif-Else Statement](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-IfElifElse)
+  4. [Unless Statement](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Unless)
+  5. [Statement with Modifier](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-StatementWithModifier)
+  6. [Not Condition](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Not)
+  7. [Combining Conditions](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Combining)
+  8. [Exercises](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Exercises)
 4. Flow Control - Loops
   1. For Loop
   2. While Loop
