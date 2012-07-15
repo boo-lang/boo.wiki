@@ -37,14 +37,14 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   4. [While-Break-Unless Loop](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-WhileBreakUnless)
   5. [Pass Keyword](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-Pass)
   6. [Exercises](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-Exercises)
-5. Containers and Casting
-  1. Lists
-  2. Slicing
-  3. Arrays
-  4. List to Array Conversion
-  5. Casting
-  6. Hashes
-  7. Exercises
+5. [Containers and Casting](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting)
+  1. [Lists](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Lists)
+  2. [Slicing](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Slicing)
+  3. [Arrays](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Arrays)
+  4. [List to Array Conversion](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-ListToArray)
+  5. [Casting](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Casting)
+  6. [Hashes](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Hashes)
+  7. [Exercises](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Exercises)
 6. Operators
   1. Mathematical
   2. Relational and Logical

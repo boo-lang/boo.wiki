@@ -129,6 +129,6 @@ while true:
 1. print out all the numbers from 10 to 1.
 2. print out all the squares from 1 to 100.
 
-Go on to Part 05 - Containers and Casting
+Go on to [Part 05 - Containers and Casting](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
