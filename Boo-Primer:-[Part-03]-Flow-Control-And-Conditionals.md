@@ -199,6 +199,6 @@ Note that `and` requires that both comparisons are true, while `or` requires tha
 ## <a id="Exercises"/>Exercises
 1. Given the numbers x = 4, y = 8, and z = 6, compare them and print the middle one.
 
-Go on to [Part 04 - Flow Control - Loops](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops)
+Go on to [Part 04 - Flow Control - Loops](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

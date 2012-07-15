@@ -30,13 +30,13 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   6. [Not Condition](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Not)
   7. [Combining Conditions](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Combining)
   8. [Exercises](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Conditionals#wiki-Exercises)
-4. [Flow Control - Loops](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops)
-  1. [For Loop](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-For)
-  2. [While Loop](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-While)
-  3. [Continue Keyword](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-Continue)
-  4. [While-Break-Unless Loop](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-WhileBreakUnless)
-  5. [Pass Keyword](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-Pass)
-  6. [Exercises](./Boo-Primer:-%5BPart-03%5D-Flow-Control-And-Loops#wiki-Exercises)
+4. [Flow Control - Loops](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops)
+  1. [For Loop](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-For)
+  2. [While Loop](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-While)
+  3. [Continue Keyword](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-Continue)
+  4. [While-Break-Unless Loop](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-WhileBreakUnless)
+  5. [Pass Keyword](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-Pass)
+  6. [Exercises](./Boo-Primer:-%5BPart-04%5D-Flow-Control-And-Loops#wiki-Exercises)
 5. Containers and Casting
   1. Lists
   2. Slicing
