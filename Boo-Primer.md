@@ -45,14 +45,14 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   5. [Casting](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Casting)
   6. [Hashes](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Hashes)
   7. [Exercises](./Boo-Primer:-%5BPart-05%5D-Containers-and-Casting#wiki-Exercises)
-6. Operators
-  1. Mathematical
-  2. Relational and Logical
-  3. Types
-  4. Primary
-  5. Unary
-  6. Difference between Pre and Post Increment/Decrement
-  7. Exercises
+6. [Operators](./Boo-Primer:-%5BPart-06%5D-Operators)
+  1. [Mathematical](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Mathmatical)
+  2. [Relational and Logical](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-RelationalAndLogical)
+  3. [Types](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Types)
+  4. [Primary](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Primary)
+  5. [Unary](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Unary)
+  6. [Difference between Pre and Post Increment/Decrement](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-PrePost)
+  7. [Exercises](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Exercises)
 7. Functions
   1. Builtin Functions
   2. Defining Your Own Functions

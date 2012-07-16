@@ -243,6 +243,6 @@ hash = Hash(ll)
 
 1. Produce a List containing the fibonacci sequence that has 1000 values in it. (See if you can do it in 4 lines)
 
-Go on to Part 06 - Operators
+Go on to [Part 06 - Operators](./Boo-Primer:-%5BPart-06%5D-Operators)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
