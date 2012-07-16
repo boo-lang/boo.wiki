@@ -4,7 +4,7 @@
 * Builtin Functions Summary
 * Casting Types
 * [Classes](./Language-Guide:-Classes)
-* Comments
+* [Comments](./Language-Guide:-Comments)
 * Data Types
 * Enums
 * Events
