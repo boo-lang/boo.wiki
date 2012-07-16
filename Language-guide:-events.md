@@ -4,18 +4,18 @@ What's that timmy? You're exposing your API to someone else, and they want convi
 
 ```boo
 import System
- 
+
 class Clicker:
-    event Clicked as EventHandler
-    def RaiseClick():
-        Clicked(self, null)
+    event Clicked as EventHandler
+    def RaiseClick():
+        Clicked(self, null)
 ```
 
 Aww, yeah! Now you can use it like any other event!
 ```boo
 p = Clicker()
 p.Clicked += def(sender, args):
-    print "Tah CLICKED!"
+    print "Tah CLICKED!"
 p.RaiseClick()
 ```
 
@@ -30,26 +30,26 @@ Suppose, though, you want a ham sandwich on rye, or you want to expose a unique 
 
 ```boo
 import System
- 
+
 class Sandwich:
-    //object - sandwich eaten.
-    //bool - if there are leftovers.
-    event Eaten as callable(object, bool)
-    //The two codes of line below are
-    //the equivilent of the one line of code above!
-    event Eating as EatingEvent
-    //object -- sandwiich being eaten.
-    //string -- the kind of sammich being eaten.
-    callable EatingEvent(sammich as object, type as string)
- 
-    def Eat():
-        Eating(self, "Turkey sammich.")
-        Eaten(self, false)
- 
+    //object - sandwich eaten.
+    //bool - if there are leftovers.
+    event Eaten as callable(object, bool)
+    //The two codes of line below are
+    //the equivilent of the one line of code above!
+    event Eating as EatingEvent
+    //object -- sandwiich being eaten.
+    //string -- the kind of sammich being eaten.
+    callable EatingEvent(sammich as object, type as string)
+
+    def Eat():
+        Eating(self, "Turkey sammich.")
+        Eaten(self, false)
+
 turkeyAndSwiss = Sandwich()
 turkeyAndSwiss.Eating += def(obj, sammich):
-    print "You're eating a $sammich! It must be good."
+    print "You're eating a $sammich! It must be good."
 turkeyAndSwiss.Eaten += def(obj, leftovers):
-    print "You", ("didn't leave me anything?!","left leftovers! How sweet!")[leftovers]
+    print "You", ("didn't leave me anything?!","left leftovers! How sweet!")[leftovers]
 turkeyAndSwiss.Eat()
 ```
