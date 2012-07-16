@@ -6,7 +6,7 @@
 * [Classes](./Language-Guide:-Classes)
 * [Comments](./Language-Guide:-Comments)
 * [Data Types](./Language-Guide:-Data-Types)
-* Enums
+* [Enums](./Language-Guide:-Enums)
 * Events
 * Exception Handling
 * Fields and Properties
