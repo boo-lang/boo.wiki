@@ -5,7 +5,7 @@
 * Casting Types
 * [Classes](./Language-Guide:-Classes)
 * [Comments](./Language-Guide:-Comments)
-* Data Types
+* [Data Types](./Language-Guide:-Data-Types)
 * Enums
 * Events
 * Exception Handling
