@@ -3,7 +3,7 @@
 * Boo Compiler
 * Builtin Functions Summary
 * Casting Types
-* [Classes](wiki/Language-Guide/Classes)
+* [Classes](Language-Guide/Classes)
 * Comments
 * Data Types
 * Enums
