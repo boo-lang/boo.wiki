@@ -24,7 +24,7 @@ On the asp.net front, thanks to Ian it's already possible to directly embed boo 
 
 ###(Sharp|Mono)Develop bindings?
 
-Daniel Grunwald has made great progress on the SharpDevelop front. Get the latest sources from both repositories (SharpD and boo) to check it out.
+Daniel Grunwald has made great progress on the SharpDevelop front. Recent versions of SharpDevelop include solution creation in Boo.
 
 As for MonoDevelop, it includes a Boo binding, written by Peter Johanson, leveraging the parser code written by Daniel Grunwald for the SharpDevelop binding. It includes Boo project creation/editing/compiling, as well as an interactive shell with Gtk# integration. See the monodevelop page for more information on installing it.
 
