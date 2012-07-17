@@ -133,7 +133,7 @@ def Hello():
     return "Hello, World!"
 ```
 
-will always return a string, so Boo will will infer that string is its return type. You could have done this to achieve the same result:
+will always return a string, so Boo will infer that string is its return type. You could have done this to achieve the same result:
 
 ```boo
 def Hello() as string:
