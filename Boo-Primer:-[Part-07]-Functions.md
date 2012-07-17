@@ -239,6 +239,6 @@ You can have required parameters before the *args, just like in any other functi
 
 1. Write a function that prints something nice if it is fed an even number and prints something mean if it is fed an odd number.
 
-Go on to Part 08 - Classes
+Go on to [Part 08 - Classes](./Boo-Primer:-%5BPart-08%5D-Classes)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

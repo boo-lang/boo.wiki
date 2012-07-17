@@ -60,13 +60,13 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   4. [Function Overloading](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-FunctionOverloading)
   5. [Variable Arguments](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-VariableArguments)
   6. [Exercises](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-Exercises)
-8. Classes
-  1. Defining a Class
-  2. Fields and Properties
-  3. Class Modifiers
-  4. Inheritance
-  5. Interfaces
-  6. Exercises
+8. [Classes](./Boo-Primer:-%5BPart-08%5D-Classes)
+  1. [Defining a Class](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-DefiningAClass)
+  2. [Fields and Properties](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-FieldsProperties)
+  3. [Class Modifiers](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-ClassModifiers)
+  4. [Inheritance](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Inheritance)
+  5. [Interfaces](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Interfaces)
+  6. [Exercises](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Exercises)
 9. Methods
   1. Defining a Method
   2. Class Constructor and Destructor
