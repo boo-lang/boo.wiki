@@ -6,7 +6,7 @@ try:
     c = SomeClass()
     c.DangerousAction(7)
 except e:
-    print("ooops... We've got an error: " + e)
+    print("ooops... We've got an error: " + e)
 ```
 to raise exceptions, use the raise keyword:
 ```boo
