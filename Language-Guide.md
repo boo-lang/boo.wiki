@@ -11,7 +11,7 @@
 * [Exception Handling](./Language-Guide:-Exception-Handling)
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
 * [Functions](./Language-Guide:-Functions)
-* Generics
+* [Generics](./Generics)
 * Getting Started
 * Hashtables
 * How to Compile
