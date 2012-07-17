@@ -13,7 +13,7 @@
 * [Functions](./Language-Guide:-Functions)
 * [Generics](./Generics)
 * Getting Started
-* Hashtables
+* [Hashtables](./Hashtables)
 * How to Compile
 * How to Edit
 * How to Run
