@@ -40,7 +40,8 @@ try:
 except e as MyInvalidArgumentException:
     print("Error: " + e)
 except e as AnotherTypeOfException:
-    // handle it```
+    // handle it
+```
 Using _ensure_ to do some clean-up, post-executing action etc...:
 ```boo
 try:
