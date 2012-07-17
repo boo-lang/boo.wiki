@@ -8,7 +8,7 @@
 * [Data Types](./Language-Guide:-Data-Types)
 * [Enums](./Language-Guide:-Enums)
 * [Events](./Language-Guide:-Events)
-* Exception Handling
+* [Exception Handling](./Language-Guide:-Exception-Handling)
 * Fields and Properties
 * Functions
 * Generics
