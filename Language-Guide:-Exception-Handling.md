@@ -4,7 +4,7 @@ Executes some code with exception handling:
 ```boo
 try:
     c = SomeClass()
-    c.DangerousAction(7)
+    c.DangerousAction(7)
 except e:
     print("ooops... We've got an error: " + e)
 ```
