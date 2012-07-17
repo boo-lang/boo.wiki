@@ -18,7 +18,7 @@
 * How to Edit
 * How to Run
 * [Import](./Language-Guide:-Import)
-* Interfaces
+* [Interfaces](./Language-Guide:-Interfaces)
 * Keywords with Examples
 * Lists and Arrays
 * Loops
