@@ -31,10 +31,10 @@ It's possible to define partial enums:
 ```boo
 partial enum E:
     Foo
- 
+
 partial enum E:
     Bar
- 
+
 for value in System.Enum.GetValues(E):
     print value, "=", value cast int
 ```
