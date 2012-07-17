@@ -17,7 +17,7 @@
 * How to Compile
 * How to Edit
 * How to Run
-* Import
+* [Import](./Language-Guide:-Import)
 * Interfaces
 * Keywords with Examples
 * Lists and Arrays
