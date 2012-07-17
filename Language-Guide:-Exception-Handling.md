@@ -3,7 +3,7 @@ To handle exceptions in Boo you use the try - except block, and an optional ensu
 Executes some code with exception handling:
 ```boo
 try:
-    c = SomeClass()
+    c = SomeClass()
     c.DangerousAction(7)
 except e:
     print("ooops... We've got an error: " + e)
