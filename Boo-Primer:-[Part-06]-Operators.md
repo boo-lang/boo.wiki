@@ -235,6 +235,6 @@ for i in range(5):
 
 1. Put your hands on a wall, move your left foot back about 3 feet, move the right foot back 2 feet.
 
-Go on to Part 07 - Functions
+Go on to [Part 07 - Functions](./Boo-Primer:-%5BPart-07%5D-Functions)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

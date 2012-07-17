@@ -53,13 +53,13 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   5. [Unary](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Unary)
   6. [Difference between Pre and Post Increment/Decrement](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-PrePost)
   7. [Exercises](./Boo-Primer:-%5BPart-06%5D-Operators#wiki-Exercises)
-7. Functions
-  1. Builtin Functions
-  2. Defining Your Own Functions
-  3. Arguments
-  4. Function Overloading
-  5. Variable Arguments
-  6. Exercises
+7. [Functions](./Boo-Primer:-%5BPart-07%5D-Functions)
+  1. [Builtin Functions](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-BuiltinFunctions)
+  2. [Defining Your Own Functions](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-DefiningFunctions)
+  3. [Arguments](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-Arguments)
+  4. [Function Overloading](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-FunctionOverloading)
+  5. [Variable Arguments](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-VariableArguments)
+  6. [Exercises](./Boo-Primer:-%5BPart-07%5D-Functions#wiki-Exercises)
 8. Classes
   1. Defining a Class
   2. Fields and Properties
