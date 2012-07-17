@@ -10,7 +10,7 @@
 * [Events](./Language-Guide:-Events)
 * [Exception Handling](./Language-Guide:-Exception-Handling)
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
-* Functions
+* [Functions](./Language-Guide:-Functions)
 * Generics
 * Getting Started
 * Hashtables
