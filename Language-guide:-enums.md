@@ -30,11 +30,11 @@ print((Python.TerryG cast int)*2) # prints 4
 It's possible to define partial enums:
 ```boo
 partial enum E:
-     Foo
+    Foo
  
 partial enum E:
-     Bar
+    Bar
  
 for value in System.Enum.GetValues(E):
-     print value, "=", value cast int
+    print value, "=", value cast int
 ```
