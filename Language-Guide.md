@@ -9,7 +9,7 @@
 * [Enums](./Language-Guide:-Enums)
 * [Events](./Language-Guide:-Events)
 * [Exception Handling](./Language-Guide:-Exception-Handling)
-* Fields and Properties
+* [Fields and Properties](./Language-Guide:-Fields-and-Properties)
 * Functions
 * Generics
 * Getting Started
