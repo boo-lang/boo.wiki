@@ -83,11 +83,11 @@ print cat.Name
 </tr>
 <tr>
 <td><p> <code>virtual</code> </p></td>
-<td><p> See Part 10 - Polymorphism, or Inherited Methods </p></td>
+<td><p> See <a href="./Boo-Primer:-%5BPart-10%5D-Polymorphism">Part 10 - Polymorphism, or Inherited Methods</a>  </p></td>
 </tr>
 <tr>
 <td><p> <code>override</code> </p></td>
-<td><p> See Part 10 - Polymorphism, or Inherited Methods </p></td>
+<td><p> See <a href="./Boo-Primer:-%5BPart-10%5D-Polymorphism">Part 10 - Polymorphism, or Inherited Methods</a> </p></td>
 </tr>
 </tbody></table>
 
