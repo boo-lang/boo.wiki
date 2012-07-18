@@ -74,8 +74,8 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   4. [Member Visibility](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-MemberVisibility)
   5. [Declaring Properties in the Constructor](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-PropertiesConstructor)
   6. [Exercises](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-Exercises)
-10. Polymorphism, or Inherited Methods
-  1. Exercises
+10. [Polymorphism, or Inherited Methods](./Boo-Primer:-%5BPart-10%5D-Polymorphism)
+  1. [Exercises](./Boo-Primer:-%5BPart-10%5D-Polymorphism#wiki-Exercises)
 11. Structs
   1. Declaring a Struct
   2. Exercises

@@ -189,6 +189,6 @@ The constructor didn't take any arguments, yet the `Value: 42` bit declared Valu
 
 1. Create two classes, `Predator` and `Prey`. To the `Predator` class, add an `Eat` method that eats the `Prey`. Do not let the `Prey` be eaten twice.
 
-Go on to Part 10 - Polymorphism, or Inherited Methods
+Go on to [Part 10 - Polymorphism, or Inherited Methods](./Boo-Primer:-%5BPart-10%5D-Polymorphism)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
