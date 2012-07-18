@@ -5,6 +5,7 @@
 Methods must be defined in `classes`. They are declared just like functions are.
 
 ### method example
+
 ```boo
 class Cat:
     def Roar():

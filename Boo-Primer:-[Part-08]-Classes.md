@@ -216,6 +216,6 @@ Value types can never be set to `null`, they will always have a default value. N
 1. Create a class that inherits from more than one interface.
 2. See what happens if you try to inherit from more than one class.
 
-Go on to Part 09 - Methods
+Go on to [Part 09 - Methods](./Boo-Primer:-%5BPart-09%5D-Methods)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

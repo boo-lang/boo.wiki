@@ -67,13 +67,13 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   4. [Inheritance](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Inheritance)
   5. [Interfaces](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Interfaces)
   6. [Exercises](./Boo-Primer:-%5BPart-08%5D-Classes#wiki-Exercises)
-9. Methods
-  1. Defining a Method
-  2. Class Constructor and Destructor
-  3. Method Modifiers
-  4. Member Visibility
-  5. Declaring Properties in the Constructor
-  6. Exercises
+9. [Methods](./Boo-Primer:-%5BPart-09%5D-Methods)
+  1. [Defining a Method](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-DefiningAMethod)
+  2. [Class Constructor and Destructor](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-ConstructorDestructor)
+  3. [Method Modifiers](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-MethodModifiers)
+  4. [Member Visibility](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-MemberVisibility)
+  5. [Declaring Properties in the Constructor](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-PropertiesConstructor)
+  6. [Exercises](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-Exercises)
 10. Polymorphism, or Inherited Methods
   1. Exercises
 11. Structs
