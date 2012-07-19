@@ -20,7 +20,7 @@
 * [Import](./Language-Guide:-Import)
 * [Interfaces](./Language-Guide:-Interfaces)
 * Keywords with Examples
-* Lists and Arrays
+* [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
 * Loops
 * Macros
 * Multidimensional Arrays
