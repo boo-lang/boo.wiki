@@ -22,7 +22,7 @@
 * Keywords with Examples
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
 * [Loops](./Language-Guide:-Loops)
-* Macros
+* [Macros](./Language-Guide:-Macros)
 * Multidimensional Arrays
 * Operator Overloading
 * Parameters
