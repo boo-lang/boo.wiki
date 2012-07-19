@@ -1,5 +1,5 @@
 # The for loop
-The for loop sintax is:
+The for loop syntax is:
 ```boo
 for var in range:
     // action
