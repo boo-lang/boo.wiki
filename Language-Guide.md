@@ -21,7 +21,7 @@
 * [Interfaces](./Language-Guide:-Interfaces)
 * Keywords with Examples
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
-* Loops
+* [Loops](./Language-Guide:-Loops)
 * Macros
 * Multidimensional Arrays
 * Operator Overloading
