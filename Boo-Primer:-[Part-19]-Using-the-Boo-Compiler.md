@@ -166,6 +166,6 @@ Inside these you are to put <include /> elements, as in the example.
 
 This is merely a brief overview of NAnt, please go to their website <http://nant.sourceforge.net> for more information.
 
-Go on to Part 20 - Structure of a Boo Project
+Go on to [Part 20 - Structure of a Boo Project](./Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

@@ -76,42 +76,41 @@ The english version is downloadable in a [PDF](http://docs.codehaus.org/download
   6. [Exercises](./Boo-Primer:-%5BPart-09%5D-Methods#wiki-Exercises)
 10. [Polymorphism, or Inherited Methods](./Boo-Primer:-%5BPart-10%5D-Polymorphism)
   1. [Exercises](./Boo-Primer:-%5BPart-10%5D-Polymorphism#wiki-Exercises)
-11. Structs
-  1. Declaring a Struct
-  2. Exercises
-12. Namespaces
-  1. Declaring a Namespace
-  2. Importing Another Namespace
-  3. Exercises
-13. Enumerations
-  1. Declaring an Enumeration
-  2. Exercises
-14. Exceptions
-  1. Catching Exceptions
-  2. Raising Exceptions
-  3. Exercises
-15. Functions as Objects and Multithreading
-  1. Exercises
-16. Generators
-  1. Generator Expressions
-  2. Generator Methods
-  3. Exercises
-17. Macros
-  1. print Macro
-  2. assert Macro
-  3. using Macro
-  4. lock Macro
-  5. debug Macro
-18. Duck typing
-  1. Exercises
-19. Using the Boo Compiler
-  1. Command-line Options
-  2. Using NAnt
-20. Structure of a Boo Project
-  1. On the Project-level
-  2. On the File-level
-  3. On the Class-level
-21. Documentation
-22. Useful Links
+11. [Structs](./Boo-Primer:-%5BPart-11%5D-Structs)
+  1. [Declaring a Struct](./Boo-Primer:-%5BPart-11%5D-Structs#wiki-DeclaringStruct)
+  2. [Exercises](./Boo-Primer:-%5BPart-11%5D-Structs#wiki-Exercises)
+12. [Namespaces](./Boo-Primer:-%5BPart-12%5D-Namespaces)
+  1. [Declaring a Namespace](./Boo-Primer:-%5BPart-12%5D-Namespaces#wiki-DeclaringNamespace)
+  2. [Importing Another Namespace](./Boo-Primer:-%5BPart-12%5D-Namespaces#wiki-ImportingNamespace)
+  3. [Exercises](./Boo-Primer:-%5BPart-12%5D-Namespaces#wiki-Exercises)
+13. [Enumerations](./Boo-Primer:-%5BPart-13%5D-Enumerations)
+  1. [Declaring an Enumeration](./Boo-Primer:-%5BPart-13%5D-Enumerations#wiki-DeclaringEnum)
+  2. [Exercises](./Boo-Primer:-%5BPart-13%5D-Enumerations#wiki-Exercises)
+14. [Exceptions](./Boo-Primer:-%5BPart-14%5D-Exceptions)
+  1. [Catching Exceptions](./Boo-Primer:-%5BPart-14%5D-Exceptions#wiki-CatchingExceptions)
+  2. [Raising Exceptions](./Boo-Primer:-%5BPart-14%5D-Exceptions#wiki-RaisingExceptions)
+  3. [Exercises](./Boo-Primer:-%5BPart-14%5D-Exceptions#wiki-Exercises)
+15. [Functions as Objects and Multithreading](./Boo-Primer:-%5BPart-15%5D-Functions-as-Objects-and-Multithreading)
+  1. [Exercises](./Boo-Primer:-%5BPart-15%5D-Functions-as-Objects-and-Multithreading#wiki-Exceptions)
+16. [Generators](./Boo-Primer:-%5BPart-16%5D-Generators)
+  1. [Generator Expressions](./Boo-Primer:-%5BPart-16%5D-Generators#wiki-GeneratorExpressions)
+  2. [Generator Methods](./Boo-Primer:-%5BPart-16%5D-Generators#wiki-GeneratorMethods)
+  3. [Exercises](./Boo-Primer:-%5BPart-16%5D-Generators#wiki-Exercises)
+17. [Macros](./Boo-Primer:-%5BPart-17%5D-Macros)
+  1. [print Macro](./Boo-Primer:-%5BPart-17%5D-Macros#wiki-printMacro)
+  2. [assert Macro](./Boo-Primer:-%5BPart-17%5D-Macros#wiki-assertMacro)
+  3. [using Macro](./Boo-Primer:-%5BPart-17%5D-Macros#wiki-usingMacro)
+  4. [lock Macro](./Boo-Primer:-%5BPart-17%5D-Macros#wiki-lockMacro)
+  5. [debug Macro](./Boo-Primer:-%5BPart-17%5D-Macros#wiki-debugMacro)
+18. [Duck typing](./Boo-Primer:-%5BPart-18%5D-Duck-Typing)
+  1. [Exercises](./Boo-Primer:-%5BPart-18%5D-Duck-Typing#wiki-Exercises)
+19. [Using the Boo Compiler](./Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler)
+  1. [Command-line Options](./Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler#wiki-CompilerOptions)
+  2. [Using NAnt](./Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler#wiki-UsingNAnt)
+20. [Structure of a Boo Project](./Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project)
+  1. [On the Project-level](./Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project#wiki-ProjectLevel)
+  2. [On the File-level](./Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project#wiki-FileLevel)
+21. [Documentation](./Boo-Primer:-%5BPart-21%5D-Documentation)
+22. [Useful Links](./Boo-Primer:-%5BPart-22%5D-Useful-Links)
 
 Back to [Home](Home)

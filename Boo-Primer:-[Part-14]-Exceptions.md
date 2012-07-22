@@ -105,6 +105,6 @@ If `Execute` is called with an improper value of `i`, then the `Exception` will 
 
 1. Think of an exercise
 
-Go on to Part 15 - Functions as Objects and Multithreading
+Go on to [Part 15 - Functions as Objects and Multithreading](./Boo-Primer:-%5BPart-15%5D-Functions-as-Objects-and-Multithreading)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

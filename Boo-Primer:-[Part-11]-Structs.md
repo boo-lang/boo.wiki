@@ -10,6 +10,8 @@ Unlike some other languages, `structs` can have methods.
 
 Declaring a struct is very similar to declaring a `class`, except that the name is changed.
 
+### Declaring a Struct
+
 ```boo
 struct Coordinate:
     def constructor(x as int, y as int):
@@ -35,6 +37,6 @@ Here you can see that the `struct` was instanced without being called, showing t
 
 1. Figure out a good exercise for this section.
 
-Go on to Part 12 - Namespaces
+Go on to [Part 12 - Namespaces](./Boo-Primer:-%5BPart-12%5D-Namespaces)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

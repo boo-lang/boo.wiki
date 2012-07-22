@@ -62,6 +62,6 @@ import Gtk from "gtk-sharp"
 
 1. Figure out a good exercise for this section.
 
-Go on to Part 13 - Enumerations
+Go on to [Part 13 - Enumerations](./Boo-Primer:-%5BPart-13%5D-Enumerations)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

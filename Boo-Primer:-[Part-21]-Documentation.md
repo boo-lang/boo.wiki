@@ -232,6 +232,6 @@ Quote: Dick Brandon
 
     Documentation is like sex: when it is good, it is very, very good; and when it is bad, it is better than nothing.
 
-Go on to Part 22 - Useful Links
+Go on to [Part 22 - Useful Links](./Boo-Primer:-%5BPart-22%5D-Useful-Links)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

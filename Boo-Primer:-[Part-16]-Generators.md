@@ -1,3 +1,5 @@
+## <a id="GeneratorExpressions"/>Generator Expressions
+
 **Definition: Generator Expression** - A phrase that creates a generator based on the syntax:
 
     <expression> for <declarations> [as <type>] in <iterator> [if|unless <condition>]
@@ -62,6 +64,6 @@ Generator Methods are very powerful because they keep all their local variables 
 
 1. Create a Generator that will destroy mankind.
 
-Go on to Part 17 - Macros
+Go on to [Part 17 - Macros](./Boo-Primer:-%5BPart-17%5D-Macros)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

@@ -47,6 +47,6 @@ enum Test:
 
 1. Think of another good instance of using enums.
 
-Go on to Part 14 - Exceptions
+Go on to [Part 14 - Exceptions](./Boo-Primer:-%5BPart-14%5D-Exceptions)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

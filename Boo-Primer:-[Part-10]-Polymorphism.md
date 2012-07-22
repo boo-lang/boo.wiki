@@ -120,6 +120,6 @@ Very handy.
 
 1. Figure out an exercise
 
-Go on to Part 11 - Structs
+Go on to [Part 11 - Structs](./Boo-Primer:-%5BPart-11%5D-Structs)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

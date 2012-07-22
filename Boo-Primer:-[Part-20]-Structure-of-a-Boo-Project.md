@@ -88,6 +88,6 @@ Files must be defined in this order:
 
 **Recommendation:** One class per file. If you have more than one class per file, split it up. If you have a class inside another class, this is acceptable, as it still has one flat class per file.
 
-Go on to Part 21 - Documentation
+Go on to [Part 21 - Documentation](./Boo-Primer:-%5BPart-21%5D-Documentation)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

@@ -54,6 +54,6 @@ print("$(document.title) is $(document.fileSize) bytes long.")
 
 1. Come up with another good example where duck typing is effective.
 
-Go on to Part 19 - Using the Boo Compiler
+Go on to [Part 19 - Using the Boo Compiler](./Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

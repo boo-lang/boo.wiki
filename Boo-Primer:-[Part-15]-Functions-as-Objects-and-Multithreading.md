@@ -72,6 +72,6 @@ The important thing is that it stops cleanly if you press Enter.
 
 1. Think of an exercise
 
-Go on to Part 16 - Generators
+Go on to [Part 16 - Generators](./Boo-Primer:-%5BPart-16%5D-Generators)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)

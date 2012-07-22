@@ -3,6 +3,7 @@
 The `print` Macro will display one or more objects to the screen.
 
 There are two ways to call the `print` macro.
+
 1. With only one argument
 2. With two or more arguments
 
@@ -82,6 +83,6 @@ lock database:
 
 The `debug` Macro is the exact same as the `print` Macro, except that it sends its messages to `System.Diagnostics.Debug` instead of `System.Console`.
 
-Go on to Part 18 - Duck Typing
+Go on to [Part 18 - Duck Typing](./Boo-Primer:-%5BPart-18%5D-Duck-Typing)
 
 Back to: [Home](Home) | [Boo Primer](./Boo-Primer)
