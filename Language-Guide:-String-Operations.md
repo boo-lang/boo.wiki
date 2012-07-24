@@ -1,5 +1,5 @@
 # String Formatting
-See [./Language-Guide:-String-Interpolation).  Here's a quick example:
+See [String Interpolation](./Language-Guide:-String-Interpolation).  Here's a quick example:
 ```boo
 firstname = "First"
 lastname = "Last"
