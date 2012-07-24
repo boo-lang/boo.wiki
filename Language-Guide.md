@@ -29,7 +29,7 @@
 * [Slicing](./Language-Guide:-Slicing)
 * [String Operations](./Language-Guide:-String-Operations)
 * Structure of a Boo Script
-* Syntactic Macros
+* [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * Triple Quoted Strings
 * Type Inference
 * User-defined Value Types (structs)
