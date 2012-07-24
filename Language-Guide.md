@@ -27,7 +27,7 @@
 * [Operator Overloading](./Language-Guide:-Operator-Overloading)
 * [Parameters](./Language-Guide:-Parameters)
 * [Slicing](./Language-Guide:-Slicing)
-* String Operations
+* [String Operations](./Language-Guide:-String-Operations)
 * Structure of a Boo Script
 * Syntactic Macros
 * Triple Quoted Strings
