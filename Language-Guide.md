@@ -25,7 +25,7 @@
 * [Macros](./Language-Guide:-Macros)
 * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
 * [Operator Overloading](./Language-Guide:-Operator-Overloading)
-* Parameters
+* [Parameters](./Language-Guide:-Parameters)
 * Slicing
 * String Operations
 * Structure of a Boo Script
