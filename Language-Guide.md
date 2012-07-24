@@ -23,7 +23,7 @@
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
 * [Loops](./Language-Guide:-Loops)
 * [Macros](./Language-Guide:-Macros)
-* Multidimensional Arrays
+* [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
 * Operator Overloading
 * Parameters
 * Slicing
