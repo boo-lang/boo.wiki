@@ -1,7 +1,7 @@
 Here are some tutorials and other introductions to using boo:
 Tutorials on this site
 * The  [boo manifesto](http://boo.codehaus.org/BooManifesto.pdf) by its creator, Rodrigo B. de Oliveira
-* The boo [Language Guide](https://github.com/bamboo/boo/wiki/Language-Guide) - list of pages covering stuff not yet covered in other tutorials
+* The boo [Language Guide](wiki/Language-Guide) - list of pages covering stuff not yet covered in other tutorials
 * [Boo Primer](https://github.com/bamboo/boo/wiki/Boo-Primer) - a reference/tutorial on programming concepts in boo, by Cameron Kenneth Knight
 * [Hello Boo](http://docs.codehaus.org/display/BOO/Hello+Boo+-+a+beginner+tutorial) - a beginner tutorial - by Arron Washington
 * [Advanced Tutorial, Learning Boo Kung-Fu](http://docs.codehaus.org/display/BOO/Advanced+Tutorial%2C+Learning+Boo+Kung-Fu) - by Arron Washington
