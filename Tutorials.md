@@ -2,7 +2,7 @@ Here are some tutorials and other introductions to using boo:
 Tutorials on this site
 
     The [boo manifesto](http://boo.codehaus.org/BooManifesto.pdf) by its creator, Rodrigo B. de Oliveira
-    The boo Language Guide - list of pages covering stuff not yet covered in other tutorials
+    The boo [Language Guide](http://docs.codehaus.org/display/BOO/Language+Guide) - list of pages covering stuff not yet covered in other tutorials
     Boo Primer - a reference/tutorial on programming concepts in boo, by Cameron Kenneth Knight
     Hello Boo - a beginner tutorial - by Arron Washington
     Advanced Tutorial, Learning Boo Kung-Fu - by Arron Washington
