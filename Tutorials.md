@@ -29,8 +29,8 @@ External Reviews & Tutorials
 * [The Boo Programming Language](http://stevedonovan.blogspot.ca/2005/05/boo-programming-language.html) - very in depth examples of things you can do in boo, by Steve Donovan
 * [Introduction to Boo: The synthesis of static and dynamic?](http://www.atug.com/andypatterns/boo.htm) - looks at how you get the best of both worlds by combining static typing and Duck Typing, by Andy Bulka
 * [Developing & Debugging visually in Boo](http://www.atug.com/andypatterns/booDevelTips.htm) - using the Microsoft debugger, by Andy Bulka
-    A Comparison of Ruby and Boo - by Kartik Vaddadi
-    Sample Silverlight Tetris in Boo (and IronPython) - by Vladimir Lazunin
+* A Comparison of Ruby and Boo - by Kartik Vaddadi  <<<--- CAN'T FIND IT
+* [Sample Silverlight Tetris](http://lazunin.com/stetris_en.html) in Boo (and IronPython) - by Vladimir Lazunin
 
 Advanced / Specialized Tutorials
     How to Inject Code from XSLT Transformations
