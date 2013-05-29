@@ -1,12 +1,12 @@
 by betson betson
 
-"Hello, Boo!"
+**"Hello, Boo!"**
 
 This tutorial assumes you have basic computing knowledge and are comfortable with the command line interface of your operating system. If you're familiar with programming in general, you might just want to browse the code snippets and ignore the rest of the article in general.
 
 *Things required:
 *Boo.
-*A .NET runtime - either Microsoft's .NET Runtime on Windows, or Mono on Linux.
+*A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio/aa496123), or Mono on Linux.
 *Your favorite text editor.
 *Being comfortable with the command-line, for now.
 *Free time.
