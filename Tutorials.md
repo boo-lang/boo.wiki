@@ -1,6 +1,6 @@
 Here are some tutorials and other introductions to using boo:
 
-Tutorials on this site
+**Tutorials on this site**
 * The  [boo manifesto](http://boo.codehaus.org/BooManifesto.pdf) by its creator, Rodrigo B. de Oliveira
 * The boo [Language Guide](https://github.com/bamboo/boo/wiki/Language-Guide) - list of pages covering stuff not yet covered in other tutorials
 * [Boo Primer](https://github.com/bamboo/boo/wiki/Boo-Primer) - a reference/tutorial on programming concepts in boo, by Cameron Kenneth Knight
@@ -12,18 +12,18 @@ Tutorials on this site
 * [Boo as an embedded scripting language](http://docs.codehaus.org/display/BOO/Boo+as+an+embedded+scripting+language) - by Arron Washington
 * [A basic guide to unit tests in Boo](http://docs.codehaus.org/display/BOO/Unit+Testing+and+You%2C+a+guide)
 
-External Documentation:
+**External Documentation:**
 * [The Book of Boo](http://mysite.mweb.co.za/residents/sdonovan/boo-book.html) (lightbulb) - an editable book of docs on boo, started by Steve Donovan
 * [How to Think Like a Computer Scientist: Learning to Program with Boo](http://jbryankelly.files.wordpress.com/2012/07/thinksciboorev2_hb.pdf) - by J. Bryan Kelly
 * [Boo Succinctly Revealed](https://docs.google.com/file/d/0B8oSXKT4_sy7ZERmYnozaFlTY2M/edit) - by Rolly Noel
 
-Sample Code
+**Sample Code**
 * [Cookbook](http://docs.codehaus.org/display/BOO/Cookbook) - numerous code samples covering topics like using databases, etc.
 * [Applications](http://docs.codehaus.org/display/BOO/Applications) - applications built with boo
 
 See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/tree/master/examples) included with boo. There are also many illustrative samples under [tests/testcases](https://github.com/bamboo/boo/tree/master/tests/testcases), especially in the [integration](https://github.com/bamboo/boo/tree/master/tests/testcases/integration) subfolder.
 
-External Reviews & Tutorials
+**External Reviews & Tutorials**
 * [Dynamic .NET scripting with Boo](http://times.usefulinc.com/2005/03/26-boo) (including a Flash demonstration) - by Edd Dumbill
 * Boo! - nice intro to boo's features by Zef Hemel  <<<--- CAN'T FIND IT
 * [The Boo Programming Language](http://stevedonovan.blogspot.ca/2005/05/boo-programming-language.html) - very in depth examples of things you can do in boo, by Steve Donovan
@@ -32,12 +32,12 @@ External Reviews & Tutorials
 * A Comparison of Ruby and Boo - by Kartik Vaddadi  <<<--- CAN'T FIND IT
 * [Sample Silverlight Tetris](http://lazunin.com/stetris_en.html) in Boo (and IronPython) - by Vladimir Lazunin
 
-Advanced / Specialized Tutorials
+**Advanced / Specialized Tutorials**
 * [How to Inject Code from XSLT Transformations](http://codedojo.blogspot.ca/2005/11/how-to-inject-code-from-xslt.html)
 * [Use XSLT Transformations to Ease Glade#](http://codedojo.blogspot.ca/2005/11/use-xslt-transformations-to-ease-glade.html)
 * [Dependency Injection and Scripted Configuration for Enterprise Development - Part 1](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted.html)
 * [Dependency Injection and Scripted Configuration for Enterprise Development - Part 2](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted_09.html)
 
-Tutorials in Other Languages
+**Tutorials in Other Languages**
 * Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen <<<--- CAN'T FIND IT
 * [Boo... el fantasma de Python](http://dserpell.blogspot.ca/2005/04/boo-el-fantasma-de-python.html) (Español) - Post going over some examples of using boo.
