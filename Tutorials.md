@@ -39,5 +39,6 @@ See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/
 * [Dependency Injection and Scripted Configuration for Enterprise Development - Part 2](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted_09.html)
 
 **Tutorials in Other Languages**
+* [Boo Primer in Traditional Chinese](http://zh.wikibooks.org/wiki/%E7%A8%8B%E5%BA%8F%E8%A8%AD%E8%A8%88:BOO) (繁體中文), translated by Yan-ren Tsai aka Elleryq.
 * Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen <<<--- CAN'T FIND IT
 * [Boo... el fantasma de Python](http://dserpell.blogspot.ca/2005/04/boo-el-fantasma-de-python.html) (Español) - Post going over some examples of using boo.
