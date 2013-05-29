@@ -33,10 +33,10 @@ External Reviews & Tutorials
 * [Sample Silverlight Tetris](http://lazunin.com/stetris_en.html) in Boo (and IronPython) - by Vladimir Lazunin
 
 Advanced / Specialized Tutorials
-    How to Inject Code from XSLT Transformations
-    Use XSLT Transformations to Ease Glade#
-    Dependency Injection and Scripted Configuration for Enterprise Development - Part 1
-    Dependency Injection and Scripted Configuration for Enterprise Development - Part 2
+* [How to Inject Code from XSLT Transformations](http://codedojo.blogspot.ca/2005/11/how-to-inject-code-from-xslt.html)
+* [Use XSLT Transformations to Ease Glade#](http://codedojo.blogspot.ca/2005/11/use-xslt-transformations-to-ease-glade.html)
+* [Dependency Injection and Scripted Configuration for Enterprise Development - Part 1](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted.html)
+* [Dependency Injection and Scripted Configuration for Enterprise Development - Part 2](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted_09.html)
 
 Tutorials in Other Languages
     Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen
