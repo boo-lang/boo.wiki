@@ -24,9 +24,9 @@ Sample Code
 See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/tree/master/examples) included with boo. There are also many illustrative samples under [tests/testcases](https://github.com/bamboo/boo/tree/master/tests/testcases), especially in the [integration](https://github.com/bamboo/boo/tree/master/tests/testcases/integration) subfolder.
 
 External Reviews & Tutorials
-    Dynamic .NET scripting with Boo (including a Flash demonstration) - by Edd Dumbill
-    Boo! - nice intro to boo's features by Zef Hemel
-    The Boo Programming Language - very in depth examples of things you can do in boo, by Steve Donovan
+* [Dynamic .NET scripting with Boo](http://times.usefulinc.com/2005/03/26-boo) (including a Flash demonstration) - by Edd Dumbill
+* Boo! - nice intro to boo's features by Zef Hemel  <<<--- CAN'T FIND IT
+* [The Boo Programming Language](http://stevedonovan.blogspot.ca/2005/05/boo-programming-language.html) - very in depth examples of things you can do in boo, by Steve Donovan
     Introduction to Boo: The synthesis of static and dynamic? - looks at how you get the best of both worlds by combining static typing and Duck Typing, by Andy Bulka
     Developing & Debugging visually in Boo - using the Microsoft debugger, by Andy Bulka
     A Comparison of Ruby and Boo - by Kartik Vaddadi
