@@ -1,22 +1,24 @@
 by betson betson
 
-**"Hello, Boo!"**
+## "Hello, Boo!"
 
 This tutorial assumes you have basic computing knowledge and are comfortable with the command line interface of your operating system. If you're familiar with programming in general, you might just want to browse the code snippets and ignore the rest of the article in general.
 
-*Things required:
-*Boo.
-*A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio/aa496123), or [Mono](http://www.mono-project.com/Main_Page) on Linux.
-*Your favorite text editor.
-*Being comfortable with the command-line, for now.
-*Free time.
+* Things required:
+* Boo.
+* A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio/aa496123), or [Mono](http://www.mono-project.com/Main_Page) on Linux.
+* Your favorite text editor.
+* Being comfortable with the command-line, for now.
+* Free time.
 
 Before we even get started, its time to show you the obligatory "Hello, world!" application. Every language tutorial has them, and Boo is no exception! Everybody's gotta start somewhere.
 
 Crack open Your Favorite Text Editor.
-On the very first line, type,
+* On the very first line, type,
 
+```boo
 print "Hello, world!"
+```
 
 Save the file as hello.boo, and make a note of the directory its been saved in.
 Go to the command prompt and find the directory you installed Boo into, and go to the bin subdirectory. /boo/bin, if you will!
