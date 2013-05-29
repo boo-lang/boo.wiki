@@ -27,8 +27,8 @@ External Reviews & Tutorials
 * [Dynamic .NET scripting with Boo](http://times.usefulinc.com/2005/03/26-boo) (including a Flash demonstration) - by Edd Dumbill
 * Boo! - nice intro to boo's features by Zef Hemel  <<<--- CAN'T FIND IT
 * [The Boo Programming Language](http://stevedonovan.blogspot.ca/2005/05/boo-programming-language.html) - very in depth examples of things you can do in boo, by Steve Donovan
-    Introduction to Boo: The synthesis of static and dynamic? - looks at how you get the best of both worlds by combining static typing and Duck Typing, by Andy Bulka
-    Developing & Debugging visually in Boo - using the Microsoft debugger, by Andy Bulka
+* [Introduction to Boo: The synthesis of static and dynamic?](http://www.atug.com/andypatterns/boo.htm) - looks at how you get the best of both worlds by combining static typing and Duck Typing, by Andy Bulka
+* [Developing & Debugging visually in Boo](http://www.atug.com/andypatterns/booDevelTips.htm) - using the Microsoft debugger, by Andy Bulka
     A Comparison of Ruby and Boo - by Kartik Vaddadi
     Sample Silverlight Tetris in Boo (and IronPython) - by Vladimir Lazunin
 
