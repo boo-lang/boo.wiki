@@ -39,5 +39,5 @@ Advanced / Specialized Tutorials
 * [Dependency Injection and Scripted Configuration for Enterprise Development - Part 2](http://codedojo.blogspot.ca/2005/11/dependency-injection-and-scripted_09.html)
 
 Tutorials in Other Languages
-    Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen
-    Boo... el fantasma de Python (Español) - Post going over some examples of using boo.
+* Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen
+* [Boo... el fantasma de Python](http://dserpell.blogspot.ca/2005/04/boo-el-fantasma-de-python.html) (Español) - Post going over some examples of using boo.
