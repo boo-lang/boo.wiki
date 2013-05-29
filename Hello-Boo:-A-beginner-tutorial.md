@@ -25,7 +25,9 @@ Go to the command prompt and find the directory you installed Boo into, and go t
 
 Now, type,
 
+```boo
 booi path_to_directory_where_hello_boo_is\hello.boo
+```
 
 You'll see "Hello, world!" printed on screen. Welcome to Boo.
 
