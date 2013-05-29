@@ -21,7 +21,7 @@ Sample Code
 * [Cookbook](http://docs.codehaus.org/display/BOO/Cookbook) - numerous code samples covering topics like using databases, etc.
 * [Applications](http://docs.codehaus.org/display/BOO/Applications) - applications built with boo
 
-See also the boo scripts in the examples folder included with boo. There are also many illustrative samples under tests/testcases, especially in the integration subfolder.
+See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/tree/master/examples) included with boo. There are also many illustrative samples under [tests/testcases](https://github.com/bamboo/boo/tree/master/tests/testcases), especially in the [integration](https://github.com/bamboo/boo/tree/master/tests/testcases/integration) subfolder.
 
 External Reviews & Tutorials
     Dynamic .NET scripting with Boo (including a Flash demonstration) - by Edd Dumbill
