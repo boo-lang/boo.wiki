@@ -134,7 +134,7 @@ Instead of _init_(self), define a method named "constructor()" in your class. "d
 
 Instead of if name == _main_:
 
-"argv" is passed to your script as an array of strings. See examples/download.boo,  <<<--- CAN'T FIND
+"argv" is passed to your script as an array of strings. See _**examples/download.boo,  <<<--- CAN'T FIND**_
 or you can call Environment.GetCommandLineArgs().
 
 Note though, the "main" (or global) part of your script that is executed when run has to be at the bottom of the script, below any import statements, classes, or def functions. See [Structure of a Boo Script](http://docs.codehaus.org/display/BOO/Structure+of+a+Boo+Script).
