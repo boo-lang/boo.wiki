@@ -1,10 +1,14 @@
-Learning boo if you are familiar with Python
+by Rodrigo B. de Oliveira
 
-It might come as no surprise to anyone but I'd better state it here anyway: boo is not python.
+### Learning boo if you are familiar with Python
 
-It looks a lot like python and there's a reason for that: we love python! Specially The dirty hungarian phrasebook (smile)
-General Tips
-Learn about .NET & Mono
+It might come as no surprise to anyone but I'd better state it here anyway: **boo is not python**.
+
+It looks a lot like python and there's a reason for that: **we love python!** Specially The dirty hungarian phrasebook (smile)
+
+### General Tips
+
+**Learn about .NET & Mono**
 
 The .NET Framework (Windows) or Mono (Linux,Windows,Mac) is required to run or compile boo programs.
 .NET Assemblies
