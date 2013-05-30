@@ -106,7 +106,7 @@ See [Lists And Arrays](https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-
 
 In boo, {} is a Boo.Lang.Hash class, which subclasses [System.Collections.Hashtable](http://msdn.microsoft.com/en-us/library/aahzb21x%28v=VS.100%29.aspx), but it works similar to Python dictionaries.
 
-See [Hashtables](http://docs.codehaus.org/display/BOO/Hashtables).
+See [Hashtables](https://github.com/bamboo/boo/wiki/Hashtables).
 
 **No "self" required!**
 
