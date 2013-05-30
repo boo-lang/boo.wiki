@@ -10,120 +10,152 @@ It looks a lot like python and there's a reason for that: **we love python!** Sp
 
 **Learn about .NET & Mono**
 
-The .NET Framework (Windows) or Mono (Linux,Windows,Mac) is required to run or compile boo programs.
-.NET Assemblies
+The [.NET Framework](http://msdn.microsoft.com/en-US/vstudio/aa496123) (Windows) or [Mono](www.mono-project.com/Main_Page) (Linux,Windows,Mac) is required to run or compile boo programs.
 
-Instead of using the python standard library and python modules, you will be using compiled assemblies. You have access to the standard class library that is included with .NET and Mono. There are many 3rd party .NET libraries available as well. See the General Help page for a list of some, as well as pointers to more .NET information.
-GUI Toolkits
+**.NET Assemblies**
 
-For GUI programming the two predominant options are System.Windows.Forms and GTK#. See the General Help page for links to tutorials for learning how to use those GUI toolkits.
-General things in common with Python
+Instead of using the python standard library and python modules, you will be using compiled [assemblies](http://msdn.microsoft.com/en-us/library/hk5f40ct%28v=VS.90%29.aspx). You have access to the standard [class library](http://msdn.microsoft.com/en-us/library/ff361664.aspx) that is included with .NET and Mono. There are many 3rd party .NET libraries available as well. See the [General Help](http://docs.codehaus.org/display/BOO/General+Help) page for a list of some, as well as pointers to more .NET information.
+
+**GUI Toolkits**
+
+For GUI programming the two predominant options are System.Windows.Forms and GTK#. See the [General Help](http://docs.codehaus.org/display/BOO/General+Help) page for links to tutorials for learning how to use those GUI toolkits.
+
+### General things in common with Python
 
 Syntax-wise, boo is very similar to python. Like python, you indent code blocks instead of using curly braces {}. Methods look like python methods (except for the optional static type declarations):
 
+```boo
 def mymethod(s as string):
     print s.ToUpper()
 
 mymethod("a sample string")
+```
 
-See the Language Guide for info on lists, dictionaries, classes, for loops, generators, list comprehensions, etc.
+See the [Language Guide](https://github.com/bamboo/boo/wiki/Language-Guide) for info on lists, dictionaries, classes, for loops, generators, list comprehensions, etc.
 
-Boo also has an Interactive Interpreter like Python.
-Duck Typing vs. Static Typing
+Boo also has an [Interactive Interpreter](http://docs.codehaus.org/display/BOO/Interactive+Interpreter) like Python.
+
+### Duck Typing vs. Static Typing
 
 This is the major functional difference between boo and python (other than the fact that boo runs on .NET and Mono).
 
-See Duck Typing for a more in-depth explanation. In Python, everything is duck typed implicitly. Type-specific operations are not resolved until run-time. In boo, everything is implicitly static typed at compile time. You often do not have to explicitly declare the type, due to boo's Type Inference mechanism. For example, you can still simply state "x = 4" instead of having to state "x as int = 4".
+See [Duck Typing](http://docs.codehaus.org/display/BOO/Duck+Typing) for a more in-depth explanation. In Python, everything is duck typed implicitly. Type-specific operations are not resolved until run-time. In boo, everything is implicitly static typed at compile time. You often do not have to explicitly declare the type, due to boo's Type Inference mechanism. For example, you can still simply state "x = 4" instead of having to state "x as int = 4".
 
-You can however specify that an object is to be duck typed by explicitly declaring its type as "duck". Also, boo now has an option that turns on implicit duck typing by default, which makes coding in boo much more like python. Again, see Duck Typing for more info.
-Specific Differences Between Python & Boo
-Print
+You can however specify that an object is to be duck typed by explicitly declaring its type as "duck". Also, boo now has an option that turns on implicit duck typing by default, which makes coding in boo much more like python. Again, see [Duck Typing](http://docs.codehaus.org/display/BOO/Duck+Typing) for more info.
+
+### Specific Differences Between Python & Boo
+
+**Print**
 
 Print can be called as a function or as a statement:
 
+```boo
 print("is now a function")
 print "and a macro statement"
 #or you can use
 System.Console.WriteLine("...")
+```
 
-See Syntactic Macros for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
-Embedding variables in a string
+See [Syntactic Macros](http://docs.codehaus.org/display/BOO/Syntactic+Macros) for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
+
+**Embedding variables in a string**
 
 Use a $ sign followed by the variable name or $ sign followed by the expression enclosed in parentheses:
 
+```boo
 "first letter is: $firstLetter"
-
 "x + y = $(x + y)"
+```
 
 You can triple quote strings too just like python.
 
-See String Operations for more info.
-Importing
+See [String Operations](http://docs.codehaus.org/display/BOO/String+Operations) for more info.
+
+**Importing**
 
 Importing automatically puts everything into the namespace, just like C#. So when you import an assembly, it is like saying "from MyLibrary import *" in Python.
 
+```boo
 import MyLibrary
 print Version #same as print MyLibrary.Version
+```
 
 If you import two or more libraries that have the same named item, the compiler will tell you, and you can use the fully qualified name ("MyLibrary.Version" instead of just "Version").
-Commenting
+
+**Commenting**
 
 Boo supports Python-style commenting, but also C++ commenting:
 
+```boo
 #commented line
 //commented line
 /*
 multiple lines
 commented out
 */
+```
 
-Lists, Arrays, Slicing, Generators
+**Lists, Arrays, Slicing, Generators**
 
 You can do all the same list operations, list comprehensions, slicing, and generators as in python. Instead of tuples however, there are C-like arrays - fixed length and of a particular type.
 
-See Lists And Arrays, Slicing, and Generators for more information.
-Dictionaries / Hashtables
+See [Lists And Arrays](https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-and-Arrays), [Slicing](https://github.com/bamboo/boo/wiki/Language-Guide:-Slicing), and [Generators](http://docs.codehaus.org/display/BOO/Generators) for more information.
 
-In boo, {} is a Boo.Lang.Hash class, which subclasses System.Collections.Hashtable, but it works similar to Python dictionaries.
+**Dictionaries / Hashtables**
 
-See Hashtables.
-No "self" required!
+In boo, {} is a Boo.Lang.Hash class, which subclasses [System.Collections.Hashtable](http://msdn.microsoft.com/en-us/library/aahzb21x%28v=VS.100%29.aspx), but it works similar to Python dictionaries.
+
+See [Hashtables](http://docs.codehaus.org/display/BOO/Hashtables).
+
+**No "self" required!**
 
 In Python, you use "self" to signify instance variables and instance methods of classes:
 
+```boo
 self.x
 def mymethod(self):
+```
 
 In boo, you can just use:
 
+```boo
 x or self.x
 def mymethod():
+```
 
 You do not need to declare "self" as the first parameter of an instance method of a class. And you can still use "self.x" but the self is optional. In boo, "self" basically means the same as "this" in C#.
-_init, __del_ (Constructors & Destructors)
+
+**_init, __del_ (Constructors & Destructors)**
 
 Instead of _init_(self), define a method named "constructor()" in your class. "destructor()" is used for destructors.
-Main & argv (command line arguments)
+
+**Main & argv (command line arguments)**
 
 Instead of if name == _main_:
 
-"argv" is passed to your script as an array of strings. See examples/download.boo, or you can call Environment.GetCommandLineArgs().
+"argv" is passed to your script as an array of strings. See examples/download.boo,  <<<--- CAN'T FIND
+or you can call Environment.GetCommandLineArgs().
 
-Note though, the "main" (or global) part of your script that is executed when run has to be at the bottom of the script, below any import statements, classes, or def functions. See Structure of a Boo Script.
-Documentation strings
+Note though, the "main" (or global) part of your script that is executed when run has to be at the bottom of the script, below any import statements, classes, or def functions. See [Structure of a Boo Script](http://docs.codehaus.org/display/BOO/Structure+of+a+Boo+Script).
+
+**Documentation strings**
 
 In Boo, docstrings must start at the same indentation level as the class/method/function/callable definition, and you must use triple quoted strings:
 
+```boo
 class MyClass:
 """ MyClass' docstring """
     def foo():
     """ foo's docstring """
          pass
+```
 
-There is an advantage to doing it this way. In Boo, we can use docstrings for anything, including properties, fields, namespaces, and modules, as well as classes and functions. See tests/testcases/parser/docstrings_1.boo for a more complete example.
+There is an advantage to doing it this way. In Boo, we can use docstrings for anything, including properties, fields, namespaces, and modules, as well as classes and functions. See tests/testcases/parser/docstrings_1.boo
+  <<<--- CAN'T FIND for a more complete example.
 
 We can convert these docstrings into an XML format which the NDoc tool can then use to generate nicely formatted HTML documentation for your code. Or you can try the Monodoc approach instead. You pass it your compiled exe or dll, and write your user documentation externally and separately from your code. This lets you focus on making your code as simple and readable as possible, and not over-cluttering it with docstrings.
-true and false
+
+**true and false**
 
 Booleans true and false are not capitalized like in Python. They are lowercase like in C#, javascript, java, and other languages.
 char vs. string
