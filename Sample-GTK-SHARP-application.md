@@ -13,7 +13,7 @@ Thanks to incomp from IRC for spiffying up the sample a bit.
 [GTK# Runtime](http://www.mono-project.com/GtkSharp)   
 There are two different runtimes for windows users: the "Win32 Installer" and the "Win32 Runtime Installer." As poorly named as they are, all you need to know is that "Win32 Installer" is for developers and "Win32 Runtime Installer" is for end-users. Guess which one you are.
 
-[Mono](http://www.mono-project.com/Main_Page) and GTK# Runtime if you're running under Linux.
+[Mono](http://www.mono-project.com/Main_Page) and [GTK# Runtime](http://www.mono-project.com/GtkSharp) if you're running under Linux.
 ### The Code.
 
 ```boo
