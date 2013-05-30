@@ -295,8 +295,8 @@ The default classes in boo are statically typed. You cannot change or add method
 
 But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to simulate the dynamic behavior of python classes. See the examples below, especially the 2nd and 3rd ones.
 
-    basic duck type example
-    Python-like class using IQuackFu
+* [basic duck type example](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/duck-typing/duck-2.boo)
+* [Python-like class using IQuackFu](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/duck-typing/duck-5.boo)
     Dynamic XML object example using IQuackFu
     Dynamic Inheritance - fun with IQuackFu
     System.Remoting, an alternative to IQuackFu in some cases: RealProxy example
