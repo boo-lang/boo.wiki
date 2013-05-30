@@ -158,56 +158,69 @@ We can convert these docstrings into an XML format which the NDoc tool can then 
 **true and false**
 
 Booleans true and false are not capitalized like in Python. They are lowercase like in C#, javascript, java, and other languages.
-char vs. string
+
+**char vs. string**
 
 In Python, there really is no special "char" type, like in .NET. You just use strings with a single character, like 't'.
 
 Since Boo utilizes the .NET Class Library and is statically typed, it needs that distinction, however. char('t') refers to a System.Char type, whereas "t" or 't' is a System.String.
-Static vs. Instance fields and methods
+
+**Static vs. Instance fields and methods**
 
 In Python, you might refer to a static field shared by all class instances using notation like "MyClass.y". It is the same in boo.
 
 To create a static field or method like this that is shared by all class instances, use the static keyword: "static public y" or "static def mymethod():".
 
-NOTE Any fields or constants you declare in a class are by default "protected" and not accessible from outside the class (methods or properties are by default public). Add a "public" modifier in front of the field to make it accessible, or else create a property instead (with a getter and setter, see example in later section).
-Named parameters, Assignment Expressions, Set Properties via Constructor
+**NOTE ** Any fields or constants you declare in a class are by default "protected" and not accessible from outside the class (methods or properties are by default public). Add a "public" modifier in front of the field to make it accessible, or else create a property instead (with a getter and setter, see example in later section).
+
+**Named parameters, Assignment Expressions, Set Properties via Constructor**
 
 Boo doesn't support named parameters. It does however support setting properties via the call to the constructor of a class.
 
 For example this code:
 
+```boo
 pt = Point(X:100, Y:200)
+```
 
 is essentially the same as this:
 
+```boo
 pt = Point()
 pt.X = 100
 pt.Y = 100
+```
 
 Thus X and Y must refer to public fields or properties, not private or protected fields. You can also see see why the constructor in the Point class doesn't need to handle the X and Y parameters itself. In fact your Point class doesn't even need a constructor. If your class doesn't have a constructor, Boo will generate it for you.
 
 Why a colon ((smile) instead of an equal sign (=)? Because in boo assignments (like x=100) are expressions that are evaluated, not just statements like in python. If you pass "x=100" to a method, for example, it will essentially pass the value 100, after assigning 100 to the variable x.
 
 Boo supports handling a variable number of parameters using the same syntax as python (*params).
-_str_ (String representation)
+
+**_str_ (String representation)**
 
 Instead of _str_ or _repr_, define a ToString() method in your class.
-Overloading operators: _add, __mult_
 
-See Operator overloading.
-_call_ (Callable)
+**Overloading operators: _add, __mult_**
+
+See [Operator overloading](https://github.com/bamboo/boo/wiki/Language-Guide:-Operator-Overloading).
+
+**_call_ (Callable)**
 
 In Python, you might override the _call_ method in a class to make it callable.
 
-In boo, check out options like Callable Types, the ICallable interface, Events, and anonymous Closures.
-__ (double underscore for private variables)
+In boo, check out options like [Callable Types](http://boo.codehaus.org/Callable+Types), the ICallable interface, [Events](https://github.com/bamboo/boo/wiki/Language-guide:-events), and anonymous [Closures](http://boo.codehaus.org/Closures).
+
+**__ (double underscore for private variables)**
 
 Use the private modifier: "private x as int"
-Properties (with Getter, Setter)
+
+**Properties (with Getter, Setter)**
 
 Instead of x = property(getter,setter)
 use syntax like the below:
 
+```boo
 class MyClass:
    _fld = 3
    MyProperty as int:
@@ -215,47 +228,60 @@ class MyClass:
           return _fld
       set:
           _fld = value
+```
 
 or you quickly create a property with the default getter and setter like so:
 
+```boo
 import System.Drawing
 
 class MyClass:
    [Property(Font)] _font as System.Drawing.Font
+```
 
-See the .NET docs on properties for more info.
-Decorators/Attributes
+See the [.NET docs on properties](http://msdn.microsoft.com/en-us/library/x9fsa0sw%28v=vs.80%29.aspx) for more info.
+
+**Decorators/Attributes**
 
 Instead of
 
+```boo
 @decorator
 def mymethod():
+```
 
-boo has attributes (see .NET's docs on attributes).
+boo has attributes (see [.NET's docs on attributes](http://msdn.microsoft.com/en-us/library/z0w1kczw.aspx)).
 
+```boo
 [attribute]
 def mymethod():
+```
 
-_name, __class, __file_
+**_name, __class, __file_**
 
 See the .NET documentation under System.Reflection on Types and GetType. You can inspect a class for example like this:
 
+```boo
 y = MyClass()
 print y.GetType().Name
 for m in y.GetType().GetMembers():
 	print(m) //or m.Name for just the short name
+```
 
 Instead of _file_, there are related options like:
 
+```boo
 Assembly.GetExecutingAssembly().Location
 //or
 System.AppDomain.CurrentDomain.BaseDirectory
+```
 
-Pickle (saving and loading objects)
+**Pickle (saving and loading objects)**
 
-See XML Serialization, especially the bottom example showing how to save and load a dictionary/hashtable.
-Things in Python But Not Boo
-Importing and dynamic importing (_import_) of other python files
+See [XML Serialization](http://boo.codehaus.org/XML+Serialization), especially the bottom example showing how to save and load a dictionary/hashtable.
+
+### Things in Python But Not Boo
+**Importing and dynamic importing (_import_) of other python files**
 
 Not available in boo, but see examples/pipeline/AutoImport. You can only import compiled assemblies. The autoimport example compiles the other boo script to an assembly and then imports it.
 
