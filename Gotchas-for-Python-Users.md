@@ -323,11 +323,11 @@ But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to s
 
 **since boo is statically typed, you get:**
 * static typing: "x as int" but you can just say "x" (x is an object)
-    Interfaces, Enums
-    private,public,protected,final,etc. variables & methods
-    speed increases - without having to convert your code to a different language like C
-    easier interoperability since boo uses standard CLI types (e.g. string is System.String, int is a System.Int32...)
-    convert C# and VB.NET to boo code (part of the Boo AddIn For SharpDevelop)
+* [Interfaces](https://github.com/bamboo/boo/wiki/Language-Guide:-Interfaces), [Enums](https://github.com/bamboo/boo/wiki/Language-guide:-enums)
+* private,public,protected,final,etc. variables & methods
+* speed increases - without having to convert your code to a different language like C
+* easier interoperability since boo uses standard CLI types (e.g. string is System.String, int is a System.Int32...)
+* convert C# and VB.NET to boo code (part of the [Boo AddIn For SharpDevelop](http://boo.codehaus.org/Boo+AddIn+For+SharpDevelop))
 
 other C#/.NET features you get:
 
