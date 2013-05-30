@@ -329,24 +329,22 @@ But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to s
 * easier interoperability since boo uses standard CLI types (e.g. string is System.String, int is a System.Int32...)
 * convert C# and VB.NET to boo code (part of the [Boo AddIn For SharpDevelop](http://boo.codehaus.org/Boo+AddIn+For+SharpDevelop))
 
-other C#/.NET features you get:
-
-    "lock" (like java's synchronized). See the lock* examples under tests/testcases/semantics/.
-    property getters and setters
-
-    using: (automatically disposes of object when you are done using it)
-
+**other C#/.NET features you get:**
+* "lock" (like java's synchronized). See the lock* examples under [tests/testcases/semantics/](https://github.com/bamboo/boo/tree/master/tests/testcases/semantics).
+* property getters and setters
+* using: (automatically disposes of object when you are done using it)
+```boo
     //in this example you can also use the simpler
     //   "for line in StreamReader("filename"):"
     using f = System.IO.StreamReader('using0.boo'):
         while line = f.ReadLine():
             print line
-
-    parameter checking
-
+```
+* parameter checking
+```boo
     def foo([required(value > 3)] value as int):
          pass
-
-    [attributes] for functions, fields, classes...
-    asynchronous execution, see Asynchronous Design Pattern.
-    XML Serialization
+```
+* [attributes] for functions, fields, classes...
+* asynchronous execution, see [Asynchronous Design Pattern](http://boo.codehaus.org/Asynchronous+Design+Pattern).
+* [XML Serialization](http://boo.codehaus.org/XML+Serialization)
