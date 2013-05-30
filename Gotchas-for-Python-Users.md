@@ -4,7 +4,7 @@ by Rodrigo B. de Oliveira
 
 It might come as no surprise to anyone but I'd better state it here anyway: **boo is not python**.
 
-It looks a lot like python and there's a reason for that: **we love python!** Specially The dirty hungarian phrasebook (smile)
+It looks a lot like python and there's a reason for that: **we love python!** Specially The dirty hungarian phrasebook :smile:
 
 ### General Tips
 
