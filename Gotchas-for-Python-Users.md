@@ -297,35 +297,32 @@ But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to s
 
 * [basic duck type example](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/duck-typing/duck-2.boo)
 * [Python-like class using IQuackFu](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/duck-typing/duck-5.boo)
-    Dynamic XML object example using IQuackFu
-    Dynamic Inheritance - fun with IQuackFu
-    System.Remoting, an alternative to IQuackFu in some cases: RealProxy example
+* [Dynamic XML object example using IQuackFu](https://github.com/bamboo/boo/blob/master/examples/duck-typing/XmlObject.boo)
+* [Dynamic Inheritance - fun with IQuackFu](http://docs.codehaus.org/pages/viewpage.action?pageId=13653)
+* System.Remoting, an alternative to IQuackFu in some cases: [RealProxy example](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/clr/RealProxy-1.boo)
 
-Things in Boo but Not Python
-
-    quickly compile boo script to standalone cross-platform exe
-    easy super(), and constructor automatically calls super() for you. If you don't have a constructor, one is created for you.
-
-    set class properties via the constructor (constructor doesn't have to handle them explicitly):
-
+**Things in Boo but Not Python**
+* quickly compile boo script to standalone cross-platform exe
+* easy super(), and constructor automatically calls super() for you. If you don't have a constructor, one is created for you.
+* set class properties via the constructor (constructor doesn't have to handle them explicitly):
+```boo
     x = MyClass(Property1:"value1", Property2:"value2")
-
-    Anonymous Closures- including multi-line closures:
-
+```
+* [Anonymous Closures](http://boo.codehaus.org/Closures) - including multi-line closures:
+```boo
     b = Button(Text:"Press Me")
     b.Click += def():
         MessageBox.Show("you clicked me")
+```
+* [Events](https://github.com/bamboo/boo/wiki/Language-guide:-events), [Callable Types](http://boo.codehaus.org/Callable+Types)
+* unless statement: print "good job" unless score < 75
+* built-in support for [Regular Expressions](http://boo.codehaus.org/Regular+Expressions)
+* timespan literals (example: t = 10ms)
+* [extensible compiler pipeline](http://boo.codehaus.org/Boo+Compiler)
+* custom [Syntactic Macros](https://github.com/bamboo/boo/wiki/Language-Guide:-Syntactic-Macros)
 
-    Events, Callable Types
-    unless statement: print "good job" unless score < 75
-    built-in support for Regular Expressions
-    timespan literals (example: t = 10ms)
-    extensible compiler pipeline
-    custom Syntactic Macros
-
-since boo is statically typed, you get:
-
-    static typing: "x as int" but you can just say "x" (x is an object)
+**since boo is statically typed, you get:**
+* static typing: "x as int" but you can just say "x" (x is an object)
     Interfaces, Enums
     private,public,protected,final,etc. variables & methods
     speed increases - without having to convert your code to a different language like C
