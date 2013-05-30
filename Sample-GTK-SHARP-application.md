@@ -136,5 +136,8 @@ Application.Run()
 
 The Screenshots
 
-Amazingly, this application runs under Windows and Linux – without recompiling! Who needs Java anymore? (wink)
+Amazingly, this application runs under Windows and Linux – without recompiling! Who needs Java anymore? (wink)  
+
+![The sample application running under Linux (no modifications required)](http://docs.codehaus.org/download/thumbnails/18179/ImageBrowserShot.png?version=1&modificationDate=1106872256139) ![My Unicorn](http://docs.codehaus.org/download/thumbnails/18179/pornBrowserScreen.png?version=1&modificationDate=1106872028607)
+
 
