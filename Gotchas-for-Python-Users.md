@@ -283,12 +283,13 @@ See [XML Serialization](http://boo.codehaus.org/XML+Serialization), especially t
 ### Things in Python But Not Boo
 **Importing and dynamic importing (_import_) of other python files**
 
-Not available in boo, but see examples/pipeline/AutoImport. You can only import compiled assemblies. The autoimport example compiles the other boo script to an assembly and then imports it.
+Not available in boo, but see [examples/pipeline/AutoImport](https://github.com/bamboo/boo/tree/master/examples/pipeline/AutoImport). You can only import compiled assemblies. The autoimport example compiles the other boo script to an assembly and then imports it.
 
-Note: To combine multiple boo scripts into one boo application, instead of importing one script from another script like in python, you would pass all your boo scripts to the compiler (booc) at the same time. See How To Compile boo scripts.
+**Note**: To combine multiple boo scripts into one boo application, instead of importing one script from another script like in python, you would pass all your boo scripts to the compiler (booc) at the same time. See [How To Compile](http://boo.codehaus.org/How+To+Compile) boo scripts.
 
-When creating more complex applications in boo that require multiple scripts, I recommend using the SharpDevelop IDE with the boo add-in on Windows, or else Nant, a .NET build tool similar to java's ant. On Linux, there is now a boo add-in for the MonoDevelop IDE.
-Dynamically modify class methods on the fly after creation
+When creating more complex applications in boo that require multiple scripts, I recommend using the [SharpDevelop IDE](http://www.icsharpcode.net/OpenSource/SD/) with the [boo add-in](http://boo.codehaus.org/Boo+AddIn+For+SharpDevelop) on Windows, or else [Nant](http://nant.sourceforge.net/), a .NET build tool similar to java's ant. On Linux, there is now a boo add-in for the MonoDevelop IDE.
+
+**Dynamically modify class methods on the fly after creation**
 
 The default classes in boo are statically typed. You cannot change or add methods to a class instance at runtime.
 
