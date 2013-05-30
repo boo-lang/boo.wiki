@@ -136,7 +136,7 @@ myObject.propertyName = propertyValue
 
 minus the clean syntax.
 
-So, there you have it - a clean, easy, extensible way to convert attributes to data structures and assign these data structures to their proper classes, a real world solution to a real world problem I was struggling with – yeah, that's right, something **useful **(wink)
+So, there you have it - a clean, easy, extensible way to convert attributes to data structures and assign these data structures to their proper classes, a real world solution to a real world problem I was struggling with – yeah, that's right, something **useful** (wink)
 
 ### Another way using Duck Typing
 
