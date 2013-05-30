@@ -293,7 +293,7 @@ When creating more complex applications in boo that require multiple scripts, I 
 
 The default classes in boo are statically typed. You cannot change or add methods to a class instance at runtime.
 
-But using duck typing there are ways to simulate the dynamic behavior of python classes. See the examples below, especially the 2nd and 3rd ones.
+But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to simulate the dynamic behavior of python classes. See the examples below, especially the 2nd and 3rd ones.
 
     basic duck type example
     Python-like class using IQuackFu
