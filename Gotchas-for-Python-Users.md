@@ -10,7 +10,8 @@ It looks a lot like python and there's a reason for that: **we love python!** Sp
 
 **Learn about .NET & Mono**
 
-The [.NET Framework](http://msdn.microsoft.com/en-US/vstudio/aa496123) (Windows) or [Mono](www.mono-project.com/Main_Page) (Linux,Windows,Mac) is required to run or compile boo programs.
+The [.NET Framework](http://msdn.microsoft.com/en-US/vstudio/aa496123) (Windows) or 
+[Mono](http://www.mono-project.com/Main_Page) (Linux,Windows,Mac) is required to run or compile boo programs.
 
 **.NET Assemblies**
 
@@ -69,7 +70,7 @@ Use a $ sign followed by the variable name or $ sign followed by the expression 
 
 You can triple quote strings too just like python.
 
-See [String Operations](http://docs.codehaus.org/display/BOO/String+Operations) for more info.
+See [String Operations](https://github.com/bamboo/boo/wiki/Language-Guide:-String-Operations) for more info.
 
 **Importing**
 
