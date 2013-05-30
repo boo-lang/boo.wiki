@@ -6,7 +6,7 @@ Here are some tutorials and other introductions to using boo:
 * [Boo Primer](https://github.com/bamboo/boo/wiki/Boo-Primer) - a reference/tutorial on programming concepts in boo, by Cameron Kenneth Knight
 * [Hello Boo](https://github.com/bamboo/boo/wiki/Hello-Boo:-A-beginner-tutorial) - a beginner tutorial - by Arron Washington
 * [Advanced Tutorial, Learning Boo Kung-Fu](https://github.com/bamboo/boo/wiki/Advanced-Tutorial,-Learning-Boo-Kung-Fu) - by Arron Washington
-* [Sample GTK-SHARP application](http://docs.codehaus.org/pages/viewpage.action?pageId=18179) - by Arron Washington
+* [Sample GTK-SHARP application](https://github.com/bamboo/boo/wiki/Sample-GTK-SHARP-application) - by Arron Washington
 * [Differences with Python](http://docs.codehaus.org/display/BOO/Gotchas+for+Python+Users)
 * [Differences with C#](http://docs.codehaus.org/display/BOO/Differences+with+Csharp)
 * [Boo as an embedded scripting language](http://docs.codehaus.org/display/BOO/Boo+as+an+embedded+scripting+language) - by Arron Washington
