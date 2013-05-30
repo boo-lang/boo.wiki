@@ -151,8 +151,8 @@ class MyClass:
          pass
 ```
 
-There is an advantage to doing it this way. In Boo, we can use docstrings for anything, including properties, fields, namespaces, and modules, as well as classes and functions. See tests/testcases/parser/docstrings_1.boo
-  <<<--- CAN'T FIND for a more complete example.
+There is an advantage to doing it this way. In Boo, we can use docstrings for anything, including properties, fields, namespaces, and modules, as well as classes and functions. See [tests/testcases/parser/docstrings_1.boo](https://github.com/bamboo/boo/blob/master/tests/testcases/parser/docstrings_1.boo)
+ for a more complete example.
 
 We can convert these docstrings into an XML format which the NDoc tool can then use to generate nicely formatted HTML documentation for your code. Or you can try the Monodoc approach instead. You pass it your compiled exe or dll, and write your user documentation externally and separately from your code. This lets you focus on making your code as simple and readable as possible, and not over-cluttering it with docstrings.
 
@@ -172,7 +172,7 @@ In Python, you might refer to a static field shared by all class instances using
 
 To create a static field or method like this that is shared by all class instances, use the static keyword: "static public y" or "static def mymethod():".
 
-**NOTE ** Any fields or constants you declare in a class are by default "protected" and not accessible from outside the class (methods or properties are by default public). Add a "public" modifier in front of the field to make it accessible, or else create a property instead (with a getter and setter, see example in later section).
+**NOTE** Any fields or constants you declare in a class are by default "protected" and not accessible from outside the class (methods or properties are by default public). Add a "public" modifier in front of the field to make it accessible, or else create a property instead (with a getter and setter, see example in later section).
 
 **Named parameters, Assignment Expressions, Set Properties via Constructor**
 
@@ -206,7 +206,7 @@ Instead of _str_ or _repr_, define a ToString() method in your class.
 
 See [Operator overloading](https://github.com/bamboo/boo/wiki/Language-Guide:-Operator-Overloading).
 
-**_call_ (Callable)**
+**_call_ (Callable)**  <<<--- NOT DISPLAYING PROPERLY
 
 In Python, you might override the _call_ method in a class to make it callable.
 
@@ -258,7 +258,7 @@ boo has attributes (see [.NET's docs on attributes](http://msdn.microsoft.com/en
 def mymethod():
 ```
 
-**_name, __class, __file_**
+**_name, __class, __file_**  **<<<--- NAME & FILE NOT DISPLAYING PROPERLY**
 
 See the .NET documentation under System.Reflection on Types and GetType. You can inspect a class for example like this:
 
@@ -269,7 +269,7 @@ for m in y.GetType().GetMembers():
 	print(m) //or m.Name for just the short name
 ```
 
-Instead of _file_, there are related options like:
+Instead of _file_, there are related options like:  **<<<---  FILE NOT DISPLAYING PROPERLY**
 
 ```boo
 Assembly.GetExecutingAssembly().Location
@@ -309,7 +309,7 @@ But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to s
 ```boo
     x = MyClass(Property1:"value1", Property2:"value2")
 ```
-* [Anonymous Closures](http://boo.codehaus.org/Closures) - including multi-line closures:
+* Anonymous [Closures](http://boo.codehaus.org/Closures) - including multi-line closures:
 ```boo
     b = Button(Text:"Press Me")
     b.Click += def():
