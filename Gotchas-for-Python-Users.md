@@ -56,7 +56,7 @@ print "and a macro statement"
 System.Console.WriteLine("...")
 ```
 
-See [Syntactic Macros](http://docs.codehaus.org/display/BOO/Syntactic+Macros) for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
+See [Syntactic Macros](https://github.com/bamboo/boo/wiki/Language-Guide:-Syntactic-Macros) for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
 
 **Embedding variables in a string**
 
