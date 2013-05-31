@@ -25,11 +25,11 @@ See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/
 
 **External Reviews & Tutorials**
 * [Dynamic .NET scripting with Boo](http://times.usefulinc.com/2005/03/26-boo) (including a Flash demonstration) - by Edd Dumbill
-* Boo! - nice intro to boo's features by Zef Hemel  <<<--- CAN'T FIND IT
+* Boo! - nice intro to boo's features by Zef Hemel  **<<<--- CAN'T FIND IT**
 * [The Boo Programming Language](http://stevedonovan.blogspot.ca/2005/05/boo-programming-language.html) - very in depth examples of things you can do in boo, by Steve Donovan
 * [Introduction to Boo: The synthesis of static and dynamic?](http://www.atug.com/andypatterns/boo.htm) - looks at how you get the best of both worlds by combining static typing and Duck Typing, by Andy Bulka
 * [Developing & Debugging visually in Boo](http://www.atug.com/andypatterns/booDevelTips.htm) - using the Microsoft debugger, by Andy Bulka
-* A Comparison of Ruby and Boo - by Kartik Vaddadi  <<<--- CAN'T FIND IT
+* A Comparison of Ruby and Boo - by Kartik Vaddadi  **<<<--- CAN'T FIND IT**
 * [Sample Silverlight Tetris](http://lazunin.com/stetris_en.html) in Boo (and IronPython) - by Vladimir Lazunin
 
 **Advanced / Specialized Tutorials**
@@ -40,5 +40,5 @@ See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/
 
 **Tutorials in Other Languages**
 * [Boo Primer in Traditional Chinese](http://zh.wikibooks.org/wiki/%E7%A8%8B%E5%BA%8F%E8%A8%AD%E8%A8%88:BOO) (繁體中文), translated by Yan-ren Tsai aka Elleryq.
-* Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen <<<--- CAN'T FIND IT
+* Boo Primer in Portuguese, translated by Cássio Rogério Eskelsen  **<<<--- CAN'T FIND IT**
 * [Boo... el fantasma de Python](http://dserpell.blogspot.ca/2005/04/boo-el-fantasma-de-python.html) (Español) - Post going over some examples of using boo.
