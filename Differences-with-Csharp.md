@@ -229,9 +229,8 @@ x = SWF.Form()
 doc = XmlDocument()
 ```
 <\td>
-<td> You can creates aliases for namespaces.
-
-Also use print instead of console.writeline. <\td> <\tr>
+<td> You can create aliases for namespaces. Also use print instead of console.writeline.
+<\td> <\tr>
 <tr><td>
 ```
 x++;
