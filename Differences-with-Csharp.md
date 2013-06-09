@@ -15,9 +15,8 @@ Here is a table noting some diffences between C# and boo, based on this table fr
 **Expressions**
 
 <table>
-<tr> C#|Boo|Remarks <\tr>
-<tr>
-<td>
+<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
+<tr><td>
 ```
 int x = 3;
 string y = "foo";
@@ -32,18 +31,16 @@ fbq = make_fbq()
 ```
 <\td>
 <td> Types are inferred, no semicolons needed <\td> <\tr>
-<tr>
-<td>
+<tr><td>
 ```
-C# CODE
+expr_1 = expr_2 = expr_3;
 ```
 <\td>
 <td>
 ```boo
-BOO CODE
+expr_1 = expr_2 = expr_3
 ```
-<\td>
-<td> REMARKS <\td> <\tr>
+<\td><\tr>
 <tr>
 <td>
 ```
