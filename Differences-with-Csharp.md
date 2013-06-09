@@ -14,371 +14,506 @@ Here is a table noting some diffences between C# and boo, based on this table fr
 
 **Expressions**
 
-C#|Boo|Remarks
------------------------------------------------- | --------------------------------------- | -------------
-    int x = 3;
-    string y = "foo";
-    FooBarQux fbq = make_fbq ();
-|
-    x = 3
-    y = "foo"
-    fbq = make_fbq()
-|
-Types are inferred, no semicolons needed
-
-
-
-expr_1 = expr_2 = expr_3;
-
-	
-
-expr_1 = expr_2 = expr_3
-
-Class c = new Class (params);
-
-	
-
-c = Class(params)
-
-	
-
-No "new" keyword required
-
-Class[] c = new Class [size]
-
-	
-
-c = array(Class, size)
-
-	
-
-See Lists and Arrays
-
-GenericClass<int> c = new GenericClass<int>();
-
-	
-
-c = GenericClass[of int]()
-
-	
-
-See Generics
-
-Type[] l = new Type[] { expr_1, expr_1,
-                      ..., expr_n }
-
-	
-
-l = (expr_1, expr_1,
-       ..., expr_n)
-
-	
-
-Types are inferred when you use arrays
-
-if (cond) return foo;
-do_something ();
-return bar;
-
-	
-
-if cond:
-    return foo
-//You can also say:
-return foo if cond
-do_something()
-return bar
-
-if (cond) answer = 42;
-
-	
-
-if cond:
-    answer = 42
-//or
-answer = 42 if cond
-
-if (!cond) answer = 42;
-
-	
-
-answer = 42 if not cond
-
-try ...
-catch (FooException e) { ... }
-catch (BarException e) { ... }
-
-	
-
-try:
-    ...
-except e as FooException:
-    ...
-except e as BarException:
-    ...
-
-try { foo (); bar (); }
-catch (Exception e) { baz (); }
-finally { qux (); }
-
-	
-
-try:
-    foo()
-    bar()
-except e:
-    baz()
-ensure:
-    qux()
-
-throw new System.ArgumentException ("foo");
-
-	
-
-raise System.ArgumentException("foo")
-
-	
-
-Use "raise" to generate an exception.
-
-type t = ((type) expr)
-
-	
-
-t = expr cast type
-//or
-//null if cast fails:
-t = expr as type
-
-	
-
-See Casting Types
-
-using System.Windows.Forms;
-Button button = control as Button;
-if (button != null) ...
-else ...
-
-	
-
-import System.Windows.Forms
-button = control as Button
-if button != null:
-    ...
-else:
-    ...
-
-using System;
-using SWF = System.Windows.Forms;
-using System.Xml;
-...
-Console.WriteLine ("foo");
-SWF.Form x = new SWF.Form ();
-XmlDocument doc = new XmlDocument ();
-
-	
-
-import System
-import System.Windows.Forms as SWF
-import System.Xml
-
-print "foo"
-x = SWF.Form()
-doc = XmlDocument()
-
-	
-
-You can creates aliases for namespaces.
-Also use print instead of console.writeline.
-
-x++;
-++x;
-
-	
-
-x++
-++x
-
-readonly int X = 2;
-const int Y = 3;
-
-	
-
-final X = 2
-static final Y = 3
-
-	
-
-Read-only and constant fields.
-Type definitions
-
-C#
-	
-
-Boo
-	
-
-Remarks
-
-static int foo (int x, string y)
-{ ... }
-
-	
-
-static def foo(x as int, y as string) as int:
-    ...
-
-	
-
-Use "def" for methods and functions.
-Types are declared with the "as" keyword like VB.
-
-class Foo : Bar {
-public Foo (int x) : base (x) { ... }
-}
-
-	
-
-class Foo (Bar):
-    def constructor(x as int):
-        super(x)
-        ...
-
-	
-
-Illustrates a class with a superclass and
-a constructor
-
-class Foo {
-int x;
-}
-
-	
-
-class Foo:
-    x as int
-
-	
-
-a class with a field
-
-class Foo {
-readonly int x;
-}
-
-	
-
-class Foo:
-    final x as int
-
-	
-
-or else a "const" keyword may be added to boo
-
-class C : I1, I2 {
-void I1.m () { ... }
-void I2.m () { ... }
-}
-
-	
-
-class C (I1, I2):
-    def I1.m():
-        ...
-    def I2.m():
-        ...
-
-	
-
-Implementing two interfaces that have
-the same named method.
-
-using System.Runtime.CompilerServices;
- class C {
-public object this [int i] { ... }
-[CSharp.IndexerName("MyItem")]
-public int this [string name] { ... }
-}
-
-	
-
-import System.Reflection
-
-[DefaultMember("MyItem")]
-class A:
-	private _val = (1,2,3,4)
-
-	MyItem(index as long) as int:
-		get:
-			return _val[index]
-		set:
-			_val[index] = value
-
-a = A()
-print a[2]
-a[2] = 10
-print a[2]
-
-	
-
-Use the DefaultMember attribute.
-
-char c = 'a';
-
-	
-
-c = char('a')
-
-	
-
-char() builtin
-
-float v = 1.0f;
-
-	
-
-f = 1.0f
-//or
-f as single = 1.0
-
-	
-
-Uses "single" instead of "float"
-Miscellaneous Differences and Similarities
-
-C#
-	
-
-Boo
-	
-
-Remarks
-
-// A comment.
-/* A possibly multiline
-comment. */
-
-	
-
-// A comment.
-/* A possibly multiline
-comment. */
-# Another comment
-
-	
-
-C++ style commenting plus Python # comments.
-
-@"foo\bar"
-
-	
-
-"""foo\bar"""
-
-	
-
-Quoted string literals.
-Triple-quoted strings can span multiple lines, too.
+<table>
+<tr> C#|Boo|Remarks <\tr>
+<tr>
+<td>
+```
+int x = 3;
+string y = "foo";
+FooBarQux fbq = make_fbq ();
+```
+<\td>
+<td>
+```boo
+x = 3
+y = "foo"
+fbq = make_fbq()
+```
+<\td>
+<td> Types are inferred, no semicolons needed <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+
+</table>
 
 	
 
