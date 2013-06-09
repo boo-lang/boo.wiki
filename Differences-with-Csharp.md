@@ -16,24 +16,17 @@ Here is a table noting some diffences between C# and boo, based on this table fr
 
 C#|Boo|Remarks
 ------------------------------------------------ | --------------------------------------- | -------------
-```
-int x = 3;
-string y = "foo";
-FooBarQux fbq = make_fbq ();
-```
+    int x = 3;
+    string y = "foo";
+    FooBarQux fbq = make_fbq ();
 |
-```boo
- x = 3
-y = "foo"
-fbq = make_fbq()
-```
+    x = 3
+    y = "foo"
+    fbq = make_fbq()
 |
 Types are inferred, no semicolons needed
 
 
-	
-
-Types are inferred, no semicolons needed
 
 expr_1 = expr_2 = expr_3;
 
