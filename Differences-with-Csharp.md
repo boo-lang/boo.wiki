@@ -41,30 +41,29 @@ expr_1 = expr_2 = expr_3;
 expr_1 = expr_2 = expr_3
 ```
 <\td><\tr>
-<tr>
-<td>
+<tr><td>
 ```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
+Class c = new Class (params);
 ```
 <\td>
 <td>
 ```boo
-BOO CODE
+c = Class(params)
 ```
 <\td>
-<td> REMARKS <\td> <\tr>
+<td> No "new" keyword required <\td> <\tr>
+<tr><td>
+```
+Class[] c = new Class [size]
+```
+<\td>
+<td>
+```boo
+c = array(Class, size)
+```
+<\td>
+<td> See 	
+<a href="https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays <\td> <\tr>
 <tr>
 <td>
 ```
