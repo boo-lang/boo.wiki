@@ -246,18 +246,6 @@ x++
 <\td><\tr>
 <tr><td>
 ```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
 readonly int X = 2;
 const int Y = 3;
 ```
@@ -268,7 +256,7 @@ final X = 2
 static final Y = 3
 ```
 <\td>
-<td> Read-only and constant fields. <\td> <\tr>
+<td> Read-only and constant fields.<\td> <\tr>
 <\table>
 
 
