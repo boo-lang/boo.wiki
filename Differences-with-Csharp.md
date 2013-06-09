@@ -67,6 +67,185 @@ c = array(Class, size)
 <tr>
 <td>
 ```
+GenericClass<int> c = new GenericClass<int>();
+```
+<\td>
+<td>
+```boo
+c = GenericClass[of int]()
+```
+<\td>
+<td> See <a href="http://boo.codehaus.org/Generics"> Generics <\td> <\tr>
+<tr><td>
+```
+Type[] l = new Type[] { expr_1, expr_1,
+                      ..., expr_n }
+```
+<\td>
+<td>
+```boo
+l = (expr_1, expr_1,
+       ..., expr_n)
+```
+<\td>
+<td> Types are inferred when you use arrays <\td> <\tr>
+<tr><td>
+```
+if (cond) return foo;
+do_something ();
+return bar;
+```
+<\td>
+<td>
+```boo
+if cond:
+    return foo
+//You can also say:
+return foo if cond
+do_something()
+return bar
+```
+<\td><\tr>
+<tr><td>
+```
+if (cond) answer = 42;
+```
+<\td>
+<td>
+```boo
+if cond:
+    answer = 42
+//or
+answer = 42 if cond
+```
+<\td><\tr>
+<tr><td>
+```
+if (!cond) answer = 42;
+```
+<\td>
+<td>
+```boo
+answer = 42 if not cond
+```
+<\td><\tr>
+<tr><td>
+```
+try ...
+catch (FooException e) { ... }
+catch (BarException e) { ... }
+```
+<\td>
+<td>
+```boo
+try:
+    ...
+except e as FooException:
+    ...
+except e as BarException:
+    ...
+```
+<\td><\tr>
+<tr><td>
+```
+try { foo (); bar (); }
+catch (Exception e) { baz (); }
+finally { qux (); }
+```
+<\td>
+<td>
+```boo
+try:
+    foo()
+    bar()
+except e:
+    baz()
+ensure:
+    qux()
+```
+<\td><\tr>
+<tr><td>
+```
+throw new System.ArgumentException ("foo");
+```
+<\td>
+<td>
+```boo
+raise System.ArgumentException("foo")
+```
+<\td>
+<td> Use "raise" to generate an exception. <\td> <\tr>
+<tr><td>
+```
+type t = ((type) expr)
+```
+<\td>
+<td>
+```boo
+t = expr cast type
+//or
+//null if cast fails:
+t = expr as type
+```
+<\td>
+<td> See <a href="http://boo.codehaus.org/Casting+Types"> Casting Types <\td> <\tr>
+<tr><td>
+```
+using System.Windows.Forms;
+Button button = control as Button;
+if (button != null) ...
+else ...
+```
+<\td>
+<td>
+```boo
+import System.Windows.Forms
+button = control as Button
+if button != null:
+    ...
+else:
+    ...
+```
+<\td><\tr>
+<tr><td>
+```
+using System;
+using SWF = System.Windows.Forms;
+using System.Xml;
+...
+Console.WriteLine ("foo");
+SWF.Form x = new SWF.Form ();
+XmlDocument doc = new XmlDocument ();
+```
+<\td>
+<td>
+```boo
+import System
+import System.Windows.Forms as SWF
+import System.Xml
+
+print "foo"
+x = SWF.Form()
+doc = XmlDocument()
+```
+<\td>
+<td> You can creates aliases for namespaces.
+
+Also use print instead of console.writeline. <\td> <\tr>
+<tr><td>
+```
+x++;
+++x;
+```
+<\td>
+<td>
+```boo
+x++
+++x
+```
+<\td><\tr>
+<tr><td>
+```
 C# CODE
 ```
 <\td>
@@ -79,161 +258,22 @@ BOO CODE
 <tr>
 <td>
 ```
-C# CODE
+readonly int X = 2;
+const int Y = 3;
 ```
 <\td>
 <td>
 ```boo
-BOO CODE
+final X = 2
+static final Y = 3
 ```
 <\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
+<td> Read-only and constant fields. <\td> <\tr>
+<\table>
+
+
+<table>
+<tr><td>
 ```
 C# CODE
 ```
