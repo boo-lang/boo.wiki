@@ -1,14 +1,14 @@
 This page notes some differences between C# and boo.
-C# to Boo Converter
+### C# to Boo Converter
 
 The easiest way to see how code in boo differs from C# is to use the C# to boo converter included in the [Boo AddIn For SharpDevelop](http://boo.codehaus.org/Boo+AddIn+For+SharpDevelop).
 
-The converter is also accessible online via a webform here: [http://developer.sharpdevelop.net/codeconvert.net][]
+The converter is also accessible online via a webform here: http://developer.sharpdevelop.net/codeconvert.net
 
 While viewing a C# file in SharpDevelop, you can select from the menu: Tools -> Convert C# to boo. Or you can convert an entire C# project at once by right-clicking on the project icon and selecting: Convert -> C# to boo. Note, however, the converter is still new and in development.
 
 The converter will convert C# to legal boo code, but it will not show you the simplest way to write that code. For example, instead of "System.Console.WriteLine(error) ", in boo you can simply say "print x". And many times the type will be declared "x as int" when it is unnecessary since the type can be inferred by the boo compiler: "x = 3" or "m = MyClass()".
-C# vs. Boo Syntax Examples
+### C# vs. Boo Syntax Examples
 
 Here is a table noting some diffences between C# and boo, based on this table from the [Nemerle ](http://www.nemerle.org/About) programming language site. See also the [C# language specification](http://docs.go-mono.com/index.aspx?tlink=root:/ecmaspec).
 
