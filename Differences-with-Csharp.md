@@ -259,283 +259,214 @@ static final Y = 3
 <\table>
 
 
+
+**Type definitions**
+
 <table>
+<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
 <tr><td>
 ```
-C# CODE
+static int foo (int x, string y)
+{ ... }
 ```
 <\td>
 <td>
 ```boo
-BOO CODE
+static def foo(x as int, y as string) as int:
+    ...
 ```
 <\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
+<td> Use "def" for methods and functions.
 
+Types are declared with the "as" keyword like VB. <\td> <\tr>
+<tr><td>
+```
+class Foo : Bar {
+public Foo (int x) : base (x) { ... }
+}
+```
+<\td>
+<td>
+```boo
+class Foo (Bar):
+    def constructor(x as int):
+        super(x)
+        ...
+```
+<\td>
+<td> Illustrates a class with a superclass and a constructor <\td> <\tr>
+<tr>
+<td>
+```
+class Foo {
+int x;
+}
+```
+<\td>
+<td>
+```boo
+class Foo:
+    x as int
+```
+<\td>
+<td> a class with a field <\td> <\tr>
+<tr>
+<td>
+```
+class Foo {
+readonly int x;
+}
+```
+<\td>
+<td>
+```boo
+class Foo:
+    final x as int
+```
+<\td>
+<td> or else a "const" keyword may be added to boo <\td> <\tr>
+<tr>
+<td>
+```
+class C : I1, I2 {
+void I1.m () { ... }
+void I2.m () { ... }
+}
+```
+<\td>
+<td>
+```boo
+class C (I1, I2):
+    def I1.m():
+        ...
+    def I2.m():
+        ...
+```
+<\td>
+<td> Implementing two interfaces that have
+
+the same named method. <\td> <\tr>
+<tr>
+<td>
+```
+using System.Runtime.CompilerServices;
+ class C {
+public object this [int i] { ... }
+[CSharp.IndexerName("MyItem")]
+public int this [string name] { ... }
+}
+```
+<\td>
+<td>
+```boo
+import System.Reflection
+
+[DefaultMember("MyItem")]
+class A:
+	private _val = (1,2,3,4)
+
+	MyItem(index as long) as int:
+		get:
+			return _val[index]
+		set:
+			_val[index] = value
+
+a = A()
+print a[2]
+a[2] = 10
+print a[2]
+```
+<\td>
+<td> Use the DefaultMember attribute. <\td> <\tr>
+<tr>
+<td>
+```
+char c = 'a';
+```
+<\td>
+<td>
+```boo
+c = char('a')
+```
+<\td>
+<td> char() builtin <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+float v = 1.0f;
+```
+<\td>
+<td>
+```boo
+f = 1.0f
+//or
+f as single = 1.0
+```
+<\td>
+<td> REMARKS <\td> <\tr>
+<tr>
+<td>
+```
+C# CODE
+```
+<\td>
+<td>
+```boo
+BOO CODE
+```
+<\td>
+<td> Uses "single" instead of "float" <\td> <\tr>
+<\table>
+
+
+**Miscellaneous Differences and Similarities**
+
+<table>
+<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
+<tr>
+<td>
+```
+// A comment.
+/* A possibly multiline
+comment. */
+```
+<\td>
+<td>
+```boo
+// A comment.
+/* A possibly multiline
+comment. */
+# Another comment
+```
+<\td>
+<td> C++ style commenting plus Python # comments<\td> <\tr>
+<tr>
+<td>
+```
+@"foo\bar"
+```
+<\td>
+<td>
+```boo
+"""foo\bar"""
+```
+<\td>
+<td> Quoted string literals.
+
+Triple-quoted strings can span multiple lines, too.<\td> <\tr>
+REMARKS <\td> <\tr>
 </table>
 
 	
