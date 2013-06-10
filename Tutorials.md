@@ -9,7 +9,7 @@ Here are some tutorials and other introductions to using boo:
 * [Sample GTK-SHARP application](https://github.com/bamboo/boo/wiki/Sample-GTK-SHARP-application) - by Arron Washington
 * [Differences with Python](https://github.com/bamboo/boo/wiki/Gotchas-for-Python-Users)
 * [Differences with C#](https://github.com/bamboo/boo/wiki/Differences-with-Csharp)
-* [Boo as an embedded scripting language](http://docs.codehaus.org/display/BOO/Boo+as+an+embedded+scripting+language) - by Arron Washington
+* [Boo as an embedded scripting language](https://github.com/bamboo/boo/wiki/Boo-as-an-embedded-scripting-language) - by Arron Washington
 * [A basic guide to unit tests in Boo](http://docs.codehaus.org/display/BOO/Unit+Testing+and+You%2C+a+guide)
 
 **External Documentation:**
