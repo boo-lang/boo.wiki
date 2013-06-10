@@ -10,7 +10,7 @@ Here are some tutorials and other introductions to using boo:
 * [Differences with Python](https://github.com/bamboo/boo/wiki/Gotchas-for-Python-Users)
 * [Differences with C#](https://github.com/bamboo/boo/wiki/Differences-with-Csharp)
 * [Boo as an embedded scripting language](https://github.com/bamboo/boo/wiki/Boo-as-an-embedded-scripting-language) - by Arron Washington
-* [A basic guide to unit tests in Boo](http://docs.codehaus.org/display/BOO/Unit+Testing+and+You%2C+a+guide)
+* [A basic guide to unit tests in Boo](https://github.com/bamboo/boo/wiki/Unit-Testing-and-You,-a-guide)
 
 **External Documentation:**
 * [The Book of Boo](http://mysite.mweb.co.za/residents/sdonovan/boo-book.html) (lightbulb) - an editable book of docs on boo, started by Steve Donovan
