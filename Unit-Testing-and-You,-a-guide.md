@@ -1,9 +1,11 @@
+by betson betson 
+
 Unit tests are a way of ensuring the "correctness" of a program's behavior along side making sure that particular chunks of the program do not "regress" and cease functioning as expected. In a complex application where many functions depend on the bug-free performance of another, it is vital to make sure things behave as expected--and if they don't, you should be alerted immediately!
 
-A good unit testing framework for the .NET platform (on which Boo runs!) is NUnit.
+A good unit testing framework for the .NET platform (on which Boo runs!) is [NUnit](http://www.nunit.org/).
 
 Here's a basic unit test in Boo using NUnit.
-
+```boo
 import NUnit.Framework from "nunit.framework"
 
 [TestFixture]
@@ -17,7 +19,7 @@ class SampleFixture:
 	[Test]
 	def FailTest():
 		assert 0 == 1
-
+```
 The TestFixture attribute marks a class as containing tests to be run by NUnit.
 
 The Test attribute marks methods as being methods to be run when the test fixture (SampleFixture) is being tested. This is an important attribute, because there are helper methods we might not want to be considered as tests.
