@@ -13,7 +13,6 @@ The converter will convert C# to legal boo code, but it will not show you the si
 Here is a table noting some diffences between C# and boo, based on this table from the [Nemerle ](http://www.nemerle.org/About) programming language site. See also the [C# language specification](http://docs.go-mono.com/index.aspx?tlink=root:/ecmaspec).
 
 **Expressions**
-
 <table>
 <tr> <th> C# </th> <th> Boo </th> <th> Remarks </th> </tr>
 <tr><td>
@@ -229,7 +228,8 @@ x = SWF.Form()
 doc = XmlDocument()
 ```
 </td>
-<td> You can create aliases for namespaces. Also use print instead of console.writeline. </td> </tr>
+<td> You can create aliases for namespaces.
+<br><br> Also use print instead of console.writeline. </td> </tr>
 <tr><td>
 ```
 x++;
@@ -276,8 +276,7 @@ static def foo(x as int, y as string) as int:
 ```
 </td>
 <td> Use "def" for methods and functions.
-
-Types are declared with the "as" keyword like VB. </td> </tr>
+<br><br>Types are declared with the "as" keyword like VB. </td> </tr>
 <tr><td>
 ```
 class Foo : Bar {
@@ -439,12 +438,12 @@ comment. */
 ```
 </td>
 <td> Quoted string literals.
-
-Triple-quoted strings can span multiple lines, too.</td> </tr>
+<br><br> Triple-quoted strings can span multiple lines, too.</td> </tr>
 </table>
 	
 ### Other Notes on Differences Between C# and Boo
-These are some early notes from looking at the [C# language specification](http://docs.go-mono.com/index.aspx?tlink=root:/ecmaspec).
+These are some early notes from looking at the [C# language specification](http://docs.go-mono.com/index.aspx?tlink=root:/ecmaspec).  
+
 **Assigning multiple variables at once**
 
 In C#, you can assign a value to two variables at once like so:
@@ -464,6 +463,7 @@ firstname, lastname = @/ /.Split(name)
 print firstname, lastname
 ```
 Also note in boo you can use the "print" statement instead of System.Console.WriteLine.
+
 **Buffer overflow checking**
 
 You can turn off overflow checking in boo like so:
@@ -542,8 +542,9 @@ a, b = Swap(a, b)
 Boo doesn't have do..while or do..until loops like C# or VB.NET.
 
 You can emulate them with "while true" loops.
+
 **unsafe code**
-```
+```boo
 static void WriteLocations(byte[] arr) {
       unsafe {
          fixed (byte* pArray = arr) {
