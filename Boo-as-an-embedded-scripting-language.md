@@ -1,4 +1,4 @@
-by betson betson 
+by Arron Washington
 
 ### Scripting support in a hurry.
 
