@@ -15,87 +15,87 @@ Here is a table noting some diffences between C# and boo, based on this table fr
 **Expressions**
 
 <table>
-<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
+<tr> <th> C# </th> <th> Boo </th> <th> Remarks </th> </tr>
 <tr><td>
 ```
 int x = 3;
 string y = "foo";
 FooBarQux fbq = make_fbq ();
 ```
-<\td>
+</td>
 <td>
 ```boo
 x = 3
 y = "foo"
 fbq = make_fbq()
 ```
-<\td>
-<td> Types are inferred, no semicolons needed <\td> <\tr>
+</td>
+<td> Types are inferred, no semicolons needed </td> </tr>
 <tr><td>
 ```
 expr_1 = expr_2 = expr_3;
 ```
-<\td>
+</td>
 <td>
 ```boo
 expr_1 = expr_2 = expr_3
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 Class c = new Class (params);
 ```
-<\td>
+</td>
 <td>
 ```boo
 c = Class(params)
 ```
-<\td>
-<td> No "new" keyword required <\td> <\tr>
+</td>
+<td> No "new" keyword required </td> </tr>
 <tr><td>
 ```
 Class[] c = new Class [size]
 ```
-<\td>
+</td>
 <td>
 ```boo
 c = array(Class, size)
 ```
-<\td>
+</td>
 <td> See 	
-<a href="https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays <\td> <\tr>
+<a href="https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays </td> </tr>
 <tr>
 <td>
 ```
 GenericClass<int> c = new GenericClass<int>();
 ```
-<\td>
+</td>
 <td>
 ```boo
 c = GenericClass[of int]()
 ```
-<\td>
-<td> See <a href="http://boo.codehaus.org/Generics"> Generics <\td> <\tr>
+</td>
+<td> See <a href="http://boo.codehaus.org/Generics"> Generics </td> </tr>
 <tr><td>
 ```
 Type[] l = new Type[] { expr_1, expr_1,
                       ..., expr_n }
 ```
-<\td>
+</td>
 <td>
 ```boo
 l = (expr_1, expr_1,
        ..., expr_n)
 ```
-<\td>
-<td> Types are inferred when you use arrays <\td> <\tr>
+</td>
+<td> Types are inferred when you use arrays </td></tr>
 <tr><td>
 ```
 if (cond) return foo;
 do_something ();
 return bar;
 ```
-<\td>
+</td>
 <td>
 ```boo
 if cond:
@@ -105,12 +105,12 @@ return foo if cond
 do_something()
 return bar
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 if (cond) answer = 42;
 ```
-<\td>
+</td>
 <td>
 ```boo
 if cond:
@@ -118,24 +118,24 @@ if cond:
 //or
 answer = 42 if cond
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 if (!cond) answer = 42;
 ```
-<\td>
+</td>
 <td>
 ```boo
 answer = 42 if not cond
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 try ...
 catch (FooException e) { ... }
 catch (BarException e) { ... }
 ```
-<\td>
+</td>
 <td>
 ```boo
 try:
@@ -145,14 +145,14 @@ except e as FooException:
 except e as BarException:
     ...
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 try { foo (); bar (); }
 catch (Exception e) { baz (); }
 finally { qux (); }
 ```
-<\td>
+</td>
 <td>
 ```boo
 try:
@@ -163,23 +163,23 @@ except e:
 ensure:
     qux()
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 throw new System.ArgumentException ("foo");
 ```
-<\td>
+</td>
 <td>
 ```boo
 raise System.ArgumentException("foo")
 ```
-<\td>
-<td> Use "raise" to generate an exception. <\td> <\tr>
+</td>
+<td> Use "raise" to generate an exception. </td> </tr>
 <tr><td>
 ```
 type t = ((type) expr)
 ```
-<\td>
+</td>
 <td>
 ```boo
 t = expr cast type
@@ -187,8 +187,8 @@ t = expr cast type
 //null if cast fails:
 t = expr as type
 ```
-<\td>
-<td> See <a href="http://boo.codehaus.org/Casting+Types"> Casting Types <\td> <\tr>
+</td>
+<td> See <a href="http://boo.codehaus.org/Casting+Types"> Casting Types </td> </tr>
 <tr><td>
 ```
 using System.Windows.Forms;
@@ -196,7 +196,7 @@ Button button = control as Button;
 if (button != null) ...
 else ...
 ```
-<\td>
+</td>
 <td>
 ```boo
 import System.Windows.Forms
@@ -206,7 +206,7 @@ if button != null:
 else:
     ...
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 using System;
@@ -217,7 +217,7 @@ Console.WriteLine ("foo");
 SWF.Form x = new SWF.Form ();
 XmlDocument doc = new XmlDocument ();
 ```
-<\td>
+</td>
 <td>
 ```boo
 import System
@@ -228,64 +228,63 @@ print "foo"
 x = SWF.Form()
 doc = XmlDocument()
 ```
-<\td>
-<td> You can create aliases for namespaces. Also use print instead of console.writeline.
-<\td> <\tr>
+</td>
+<td> You can create aliases for namespaces. Also use print instead of console.writeline. </td> </tr>
 <tr><td>
 ```
 x++;
 ++x;
 ```
-<\td>
+</td>
 <td>
 ```boo
 x++
 ++x
 ```
-<\td><\tr>
+</td></tr>
 <tr><td>
 ```
 readonly int X = 2;
 const int Y = 3;
 ```
-<\td>
+</td>
 <td>
 ```boo
 final X = 2
 static final Y = 3
 ```
-<\td>
-<td> Read-only and constant fields.<\td> <\tr>
-<\table>
+</td>
+<td> Read-only and constant fields. </td></tr>
+</table>
 
 
 
 **Type definitions**
 
 <table>
-<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
+<tr> <th> C# </th> <th> Boo </th> <th> Remarks </th> </tr>
 <tr><td>
 ```
 static int foo (int x, string y)
 { ... }
 ```
-<\td>
+</td>
 <td>
 ```boo
 static def foo(x as int, y as string) as int:
     ...
 ```
-<\td>
+</td>
 <td> Use "def" for methods and functions.
 
-Types are declared with the "as" keyword like VB. <\td> <\tr>
+Types are declared with the "as" keyword like VB. </td> </tr>
 <tr><td>
 ```
 class Foo : Bar {
 public Foo (int x) : base (x) { ... }
 }
 ```
-<\td>
+</td>
 <td>
 ```boo
 class Foo (Bar):
@@ -293,8 +292,8 @@ class Foo (Bar):
         super(x)
         ...
 ```
-<\td>
-<td> Illustrates a class with a superclass and a constructor <\td> <\tr>
+</td>
+<td> Illustrates a class with a superclass and a constructor </td> </tr>
 <tr>
 <td>
 ```
@@ -302,14 +301,14 @@ class Foo {
 int x;
 }
 ```
-<\td>
+</td>
 <td>
 ```boo
 class Foo:
     x as int
 ```
-<\td>
-<td> a class with a field <\td> <\tr>
+</td>
+<td> a class with a field </td> </tr>
 <tr>
 <td>
 ```
@@ -317,14 +316,14 @@ class Foo {
 readonly int x;
 }
 ```
-<\td>
+</td>
 <td>
 ```boo
 class Foo:
     final x as int
 ```
-<\td>
-<td> or else a "const" keyword may be added to boo <\td> <\tr>
+</td>
+<td> or else a "const" keyword may be added to boo </td> </tr>
 <tr>
 <td>
 ```
@@ -333,7 +332,7 @@ void I1.m () { ... }
 void I2.m () { ... }
 }
 ```
-<\td>
+</td>
 <td>
 ```boo
 class C (I1, I2):
@@ -342,10 +341,10 @@ class C (I1, I2):
     def I2.m():
         ...
 ```
-<\td>
+</td>
 <td> Implementing two interfaces that have
 
-the same named method. <\td> <\tr>
+the same named method. </td> </tr>
 <tr>
 <td>
 ```
@@ -356,7 +355,7 @@ public object this [int i] { ... }
 public int this [string name] { ... }
 }
 ```
-<\td>
+</td>
 <td>
 ```boo
 import System.Reflection
@@ -376,65 +375,41 @@ print a[2]
 a[2] = 10
 print a[2]
 ```
-<\td>
-<td> Use the DefaultMember attribute. <\td> <\tr>
+</td>
+<td> Use the DefaultMember attribute. </td> </tr>
 <tr>
 <td>
 ```
 char c = 'a';
 ```
-<\td>
+</td>
 <td>
 ```boo
 c = char('a')
 ```
-<\td>
-<td> char() builtin <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> REMARKS <\td> <\tr>
+</td>
+<td> char() builtin </td> </tr>
 <tr>
 <td>
 ```
 float v = 1.0f;
 ```
-<\td>
+</td>
 <td>
 ```boo
 f = 1.0f
 //or
 f as single = 1.0
 ```
-<\td>
-<td> REMARKS <\td> <\tr>
-<tr>
-<td>
-```
-C# CODE
-```
-<\td>
-<td>
-```boo
-BOO CODE
-```
-<\td>
-<td> Uses "single" instead of "float" <\td> <\tr>
-<\table>
+</td>
+<td> Uses "single" instead of "float" </td> </tr>
+</table>
 
 
 **Miscellaneous Differences and Similarities**
 
 <table>
-<tr> <th> C# <\th> <th> Boo <\th> <th> Remarks <\th> <\tr>
+<tr> <th> C# </th> <th> Boo </th> <th> Remarks </th> </tr>
 <tr>
 <td>
 ```
@@ -442,7 +417,7 @@ BOO CODE
 /* A possibly multiline
 comment. */
 ```
-<\td>
+</td>
 <td>
 ```boo
 // A comment.
@@ -450,23 +425,22 @@ comment. */
 comment. */
 # Another comment
 ```
-<\td>
-<td> C++ style commenting plus Python # comments<\td> <\tr>
+</td>
+<td> C++ style commenting plus Python # comments</td> </tr>
 <tr>
 <td>
 ```
 @"foo\bar"
 ```
-<\td>
+</td>
 <td>
 ```boo
 """foo\bar"""
 ```
-<\td>
+</td>
 <td> Quoted string literals.
 
-Triple-quoted strings can span multiple lines, too.<\td> <\tr>
-REMARKS <\td> <\tr>
+Triple-quoted strings can span multiple lines, too.</td> </tr>
 </table>
 
 	
