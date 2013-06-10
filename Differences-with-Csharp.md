@@ -442,37 +442,32 @@ comment. */
 
 Triple-quoted strings can span multiple lines, too.</td> </tr>
 </table>
-
 	
-
-	
-
-Other Notes on Differences Between C# and Boo
-
-These are some early notes from looking at the C# language specification.
-Assigning multiple variables at once
+### Other Notes on Differences Between C# and Boo
+These are some early notes from looking at the [C# language specification](http://docs.go-mono.com/index.aspx?tlink=root:/ecmaspec).
+**Assigning multiple variables at once**
 
 In C#, you can assign a value to two variables at once like so:
-
+```
 int a, b = 1
-
+```
 In boo, however, "a, b" refers to a sequence. So you would instead use:
-
+```boo
 a = b = 1
-
-Note also declaring the type is unnecessary because of boo's Type Inference.
+```
+Note also declaring the type is unnecessary because of boo's [Type Inference](http://boo.codehaus.org/Type+Inference).
 
 Use "a, b" when unpacking multiple values. For example:
-
+```boo
 name = "First Last"
 firstname, lastname = @/ /.Split(name)
 print firstname, lastname
-
+```
 Also note in boo you can use the "print" statement instead of System.Console.WriteLine.
-Buffer overflow checking
+**Buffer overflow checking**
 
 You can turn off overflow checking in boo like so:
-
+```boo
 try:
     checked:
         i = 100000
@@ -488,26 +483,26 @@ unchecked:
     j += 1000000000
     j += 1000000000
     print "didn't overflow j: $j"
-
-Variable number of parameters.
-
+```
+**Variable number of parameters.**
+```boo
 static void F(params int[] args) {
       Console.WriteLine("# of arguments: {0}", args.Length);
       for (int i = 0; i < args.Length; i++)
       Console.WriteLine("\targs[{0}] = {1}", i, args[i]);
    }
-
+```
 Boo uses syntax similar to python:
-
+```boo
 def F(*args as (int)):
     print "# of arguments: $(len(args))"
     for arg in args:
         print arg
-
-By reference and output parameters.
+```
+**By reference and output parameters.**
 
 In C# you can pass types to functions by reference using "ref" or "out" keywords.
-
+```
 static void Swap(ref int a, ref int b) {
       int t = a;
       a = b;
@@ -515,9 +510,9 @@ static void Swap(ref int a, ref int b) {
    }
    ....
      Swap(ref x, ref y);
-
+```
 Boo supports the "ref" keyword, too, but not "out", which is unnecessary in boo.
-
+```boo
 def Swap(ref a as int, ref b as int):
       t = a
       a = b
@@ -525,30 +520,30 @@ def Swap(ref a as int, ref b as int):
 x = 1
 y = 2
 Swap(x,y)
-
+```
 Note though that in this particular sample, you can swap two values more easily like so:
-
+```boo
 x = 1
 y = 2
 
 x, y = y, x
 print x, y //-> 2 1
-
+```
 As a more general alternative to by reference parameters, in boo you can also return multiple values from a function instead:
-
+```boo
 def Swap(a as int, b as int):
     return b, a
 
 a, b = Swap(a, b)
-
-Things in C# but not Boo
-do..while loop
+```
+### Things in C# but not Boo
+**do..while loop**
 
 Boo doesn't have do..while or do..until loops like C# or VB.NET.
 
 You can emulate them with "while true" loops.
-unsafe code
-
+**unsafe code**
+```
 static void WriteLocations(byte[] arr) {
       unsafe {
          fixed (byte* pArray = arr) {
@@ -562,4 +557,4 @@ static void WriteLocations(byte[] arr) {
          }
       }
    }
-
+```
