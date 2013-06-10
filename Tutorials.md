@@ -18,7 +18,7 @@ Here are some tutorials and other introductions to using boo:
 * [Boo Succinctly Revealed](https://docs.google.com/file/d/0B8oSXKT4_sy7ZERmYnozaFlTY2M/edit) - by Rolly Noel
 
 **Sample Code**
-* [Cookbook](http://docs.codehaus.org/display/BOO/Cookbook) - numerous code samples covering topics like using databases, etc.
+* [Cookbook](https://github.com/bamboo/boo/wiki/Cookbook) - numerous code samples covering topics like using databases, etc.
 * [Applications](http://docs.codehaus.org/display/BOO/Applications) - applications built with boo
 
 See also the boo scripts in the [examples folder](https://github.com/bamboo/boo/tree/master/examples) included with boo. There are also many illustrative samples under [tests/testcases](https://github.com/bamboo/boo/tree/master/tests/testcases), especially in the [integration](https://github.com/bamboo/boo/tree/master/tests/testcases/integration) subfolder.
