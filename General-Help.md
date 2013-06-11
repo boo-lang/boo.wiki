@@ -36,7 +36,7 @@ ASP.NET is the standard, but see also:
 
 The standard Windows API, but you can call it from Linux as well, using Mono's Managed.Windows.Forms project. Here are some code snippets and tutorials on using Windows.Forms:
 
-* [Windows Forms Quickstart tutorial](http://samples.gotdotnet.com/quickstart/winforms/) - tutorials and code snippets for using every type of control
+* [Windows Forms Quickstart tutorial](http://msdn.microsoft.com/en-us/library/aa308989%28v=vs.71%29.aspx) - tutorials and code snippets for using every type of control
 * [Code for Windows Forms Controls](http://msdn.microsoft.com/library/default.asp?url=/library/en-us/vbcon/html/vboricodeexamplesforwindowsformscontrols.asp) - also has examples of using just about every control
 * [Windows Forms FAQ](http://www.syncfusion.com/FAQ/WinForms/default.asp)
 * [Using .NET Windows Forms Controls](http://www.informit.com/articles/printerfriendly.asp?p=414984&rl=1) - article going over basic usage of each of the main form controls
