@@ -31,15 +31,15 @@ ASP.NET is the standard, but see also:
 * [Castle ](http://www.castleproject.org/projects/)and its MonoRail and Brail projects
 * [Maverick.NET](http://mavnet.sourceforge.net/)
 
-Developing Desktop GUI Applications
-Windows.Forms
+### Developing Desktop GUI Applications
+**Windows.Form**s
 
 The standard Windows API, but you can call it from Linux as well, using Mono's Managed.Windows.Forms project. Here are some code snippets and tutorials on using Windows.Forms:
 
-    Windows Forms Quickstart tutorial - tutorials and code snippets for using every type of control
-    Code for Windows Forms Controls - also has examples of using just about every control
-    Windows Forms FAQ
-    Using .NET Windows Forms Controls - article going over basic usage of each of the main form controls
+* Windows Forms Quickstart tutorial - tutorials and code snippets for using every type of control
+* Code for Windows Forms Controls - also has examples of using just about every control
+* Windows Forms FAQ
+* Using .NET Windows Forms Controls - article going over basic usage of each of the main form controls
 
 The easiest way to create windows forms with boo is to use SharpDevelop. It has a form designer with support for boo, if you use the new version. If you use an older version or another C# form designer, you can convert the C# generated code to boo automatically.
 GTK#
