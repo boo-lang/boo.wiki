@@ -80,7 +80,7 @@ WX.NET and QT#
 * * SVG#
 * * Diagram.NET
 * Plotting / Charts
-* * [NPlot](http://netcontrols.org/nplot/wiki/)
+* * [NPlot](http://sourceforge.net/projects/nplot/)
 * * [ZedGraph](http://zedgraph.sourceforge.net/)
 * Graph Libs / Graph Drawing
 * * [QuickGraph](http://www.codeproject.com/cs/miscctrl/quickgraph.asp)
