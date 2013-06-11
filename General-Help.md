@@ -84,7 +84,7 @@ WX.NET and QT#
 * * [ZedGraph](http://zedgraph.sourceforge.net/)
 * Graph Libs / Graph Drawing
 * * [QuickGraph](http://www.codeproject.com/cs/miscctrl/quickgraph.asp)
-* * [Netron](http://netron.sourceforge.net/)
+* * [Netron](http://sourceforge.net/projects/netron/)
 * * [DiaCanvas#](http://diacanvas.sourceforge.net/csharp.php)
 
 ### 3D, Game Development
