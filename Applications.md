@@ -27,4 +27,4 @@ This page itemizes free and commercial applications written in boo. For informat
 * [Boo Reflector](http://ayende.com/blog/578/reflector-plugin-for-boos-langauge) - by Ayende Rahien is an addin for the [Reflector](http://www.red-gate.com/products/dotnet-development/reflector/) tool to decompile assemblies to boo code.
 * BooRules (zip file) by Michael Rose is a rules engine using the rete algorithm from Pychinko.
 * boox - A simple boo sourc editor found in the extra folders. boox was built on earlier boo version in .Net 1.1.
-* [CodeInjection Library](http://codedojo.blogspot.ca/2005/11/codeinjection-uploaded-to-boo-contrib.html) - by Mario Gutierrez. See these notes and these notes for some more info.
+* [CodeInjection Library](http://codedojo.blogspot.ca/2005/11/codeinjection-uploaded-to-boo-contrib.html) - by Mario Gutierrez. See [these notes](http://codedojo.blogspot.ca/2005/10/boo-as-template-compiler.html) and [these notes](http://codedojo.blogspot.ca/2005/11/codeinjection-uploaded-to-boo-contrib.html) for some more info.
