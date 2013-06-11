@@ -87,28 +87,29 @@ The [Database Recipes](http://docs.codehaus.org/display/BOO/Database+Recipes) pa
 * * [Netron](http://netron.sourceforge.net/)
 * * [DiaCanvas#](http://diacanvas.sourceforge.net/csharp.php)
 
-3D, Game Development
+### 3D, Game Development
+* For OpenGL and SDL, use:
+* * [Tao Framework](http://www.mono-project.com/Tao) - for examples see [OpenGL 3D Samples](http://docs.codehaus.org/display/BOO/Opengl+3D+Samples).
+* * [SDL.NET](http://cs-sdl.sourceforge.net/)
 
-    For OpenGL and SDL, use:
-        Tao Framework - for examples see OpenGL 3D Samples.
-        SDL.NET
+* For DirectX, you need to download the DirectX SDK from Microsoft and use the Managed DirectX API. See:
+* * [Managed DirectX Resources](http://www.thezbuffer.com/)
+* * [Managed World](http://members.gamedev.net/managedworld/home.html)
 
-    For DirectX, you need to download the DirectX SDK from Microsoft and use the Managed DirectX API. See:
-        Managed DirectX Resources
-        Managed World
+* Game Engines
+* * [RealmForge ](http://realmforge.com/)- OpenGL and DirectX can be used interchangeably
+* * [Irrlicht ](http://irrlicht.sourceforge.net/)- has .NET bindings, can also use OpenGl or DirectX
+* * [Ovorp ](http://ovorp.bryanlivingston.com/default.aspx/Ovorp/SuaMaeEhUmaVadia!!!.html)- 2D game engine
 
-    Game Engines
-        RealmForge - OpenGL and DirectX can be used interchangeably
-        Irrlicht - has .NET bindings, can also use OpenGl or DirectX
-        Ovorp - 2D game engine
+* Physics
+* * [ODE.NET](http://odedotnet.sourceforge.net/)
 
-    Physics
-        ODE.NET
+Please add any game programming tips or samples you have to this site or the [boo page](http://content.gpwiki.org/index.php/Boo) at the game programming wiki.
 
-Please add any game programming tips or samples you have to this site or the boo page at the game programming wiki.
-Others
+### Others
+* [IndyProject ](http://www.indyproject.org/)- networking libs for doing ftp, soap, http, smtp, pop, nntp, etc.
+* Netspell
 
-    IndyProject - networking libs for doing ftp, soap, http, smtp, pop, nntp, etc.
-    Netspell
+***
 
-See also: GnomeFiles for some Mono apps and libs, CSharp-Source for open source .NET libraries and apps, and CodeProject for many useful .NET tutorials and code samples.
+See also: [GnomeFiles ](http://gnomefiles.org/)for some Mono apps and libs, [CSharp-Source](http://csharp-source.net/) for open source .NET libraries and apps, and [CodeProject ](http://www.codeproject.com/)for many useful .NET tutorials and code samples.
