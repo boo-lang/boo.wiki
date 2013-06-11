@@ -60,34 +60,32 @@ Another item now available on Windows is the Gecko Runtime Engine (GRE, here is 
 
 **See also**
 WX.NET and QT#
+
 ### Databases
+* [ADO.NET](http://docs.codehaus.org/display/BOO/ADO.NET) - the standard API for working with relational databases, see also [Database Recipes](http://docs.codehaus.org/display/BOO/Database+Recipes) and [Database Design](http://docs.codehaus.org/display/BOO/Database+Design).
+* Most relational database engines have interfaces to .NET/Mono, such as SQLite, MySQL, MS SQL Server, MS Access, Firebird...
+The [Database Recipes](http://docs.codehaus.org/display/BOO/Database+Recipes) page also shows examples of non-SQL-based database engines such as db4o.
 
-    ADO.NET - the standard API for working with relational databases, see also Database Recipes and Database Design.
-    Most relational database engines have interfaces to .NET/Mono, such as SQLite, MySQL, MS SQL Server, MS Access, Firebird...
-    The Database Recipes page also shows examples of non-SQL-based database engines such as db4o.
+### Math / Statistics
+* [dnAnalytics](http://www.dnanalytics.net/)
+* [Math.NET](http://nmath.sourceforge.net/wiki/index.php/Main_Page)
+* Sharp3D.Math
 
-Math / Statistics
-
-    dnAnalytics
-    Math.NET
-    Sharp3D.Math
-
-Graphics
-
-    Generate PDF reports
-        SharpPDF
-        Report.NET
-    Structured Graphics
-        Piccolo.NET
-        SVG#
-        Diagram.NET
-    Plotting / Charts
-        NPlot
-        ZedGraph
-    Graph Libs / Graph Drawing
-        QuickGraph
-        Netron
-        DiaCanvas#
+### Graphics
+* Generate PDF reports
+* * [SharpPDF](http://sourceforge.net/projects/sharppdf/)
+* * [Report.NET](http://report.sourceforge.net/)
+* Structured Graphics
+* * [Piccolo.NET](http://www.cs.umd.edu/hcil/piccolo/)
+* * SVG#
+* * Diagram.NET
+* Plotting / Charts
+* * [NPlot](http://netcontrols.org/nplot/wiki/)
+* * [ZedGraph](http://zedgraph.sourceforge.net/)
+* Graph Libs / Graph Drawing
+* * [QuickGraph](http://www.codeproject.com/cs/miscctrl/quickgraph.asp)
+* * [Netron](http://netron.sourceforge.net/)
+* * [DiaCanvas#](http://diacanvas.sourceforge.net/csharp.php)
 
 3D, Game Development
 
