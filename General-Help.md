@@ -93,7 +93,7 @@ WX.NET and QT#
 * * [SDL.NET](http://cs-sdl.sourceforge.net/)
 
 * For DirectX, you need to download the DirectX SDK from Microsoft and use the Managed DirectX API. See:
-* * [Managed DirectX Resources](http://www.thezbuffer.com/)
+* * [Managed DirectX Resources](http://www.chadvernon.com/blog/resources/managed-directx-2/)
 * * [Managed World](http://members.gamedev.net/managedworld/home.html)
 
 * Game Engines
