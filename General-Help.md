@@ -51,7 +51,7 @@ The easiest way to create windows forms with boo is to use SharpDevelop. It has 
 
 **GTK# on Windows**  
 There are two versions of GTK# that run on Windows.
-* One runs in .NET 1.1 (here is the [installer](http://forge.novell.com/modules/xfmod/project/?gtks-inst4win))
+* One runs in .NET 1.1 (here is the [installer](http://www.mono-project.com/Gtk-Sharp_Installer_for_.NET_Framework))
 * the other runs in Mono, and is included in the combined [Mono installer](http://www.mono-project.com/Downloads) for Windows.
 
 Note though, to compile apps that use the GTK# runtime for .NET 1.1, you may need to download the [.NET 1.1 SDK](http://www.microsoft.com/downloads/details.aspx?familyid=9b3a2ca6-3647-4070-9f41-a333c6b9181d&displaylang=en) to get them to compile.
