@@ -43,13 +43,13 @@ The standard Windows API, but you can call it from Linux as well, using Mono's M
 
 The easiest way to create windows forms with boo is to use SharpDevelop. It has a form designer with support for boo, if you use the new version. If you use an older version or another C# form designer, you can convert the C# generated code to boo automatically.
 
-**GTK#**
+**GTK#**  
 [GTK#](http://www.mono-project.com/GtkSharp) is the GUI API used in the GNOME project for Linux, but you can use it on Windows and Mac OS X too, see these articles:
 * We have a [tutorial ](http://docs.codehaus.org/pages/viewpage.action?pageId=18179)on creating a sample GTK# application with the Glade GUI designer.
 * [Cross platform GUI comes to .NET](http://www.oreillynet.com/pub/wlg/5390)
 * [How to Write a Basic Gtk# Program with Mono](http://www.onlamp.com/pub/a/onlamp/excerpt/MonoTDN_chap1/?page=last&x-showcontent=text&x-maxdepth=0)
 
-**GTK# on Windows**
+**GTK# on Windows**  
 There are two versions of GTK# that run on Windows.
 * One runs in .NET 1.1 (here is the [installer](http://forge.novell.com/modules/xfmod/project/?gtks-inst4win))
 * the other runs in Mono, and is included in the combined [Mono installer](http://www.mono-project.com/Downloads) for Windows.
