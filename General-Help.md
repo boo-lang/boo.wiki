@@ -16,7 +16,7 @@ See also these resources:
 Below are some resources for developing .NET/Mono applications (primarily the open source and free resources), as well as tutorials.
 
 ### IDEs - Integrated Development Environments
-* (lightbulb)[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) - free, open source, includes a forms designer/GUI builder. Windows only. SharpDevelop supports boo fully.
+* ![lightbulb](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/lightbulb_on.png)[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) - free, open source, includes a forms designer/GUI builder. Windows only. SharpDevelop supports boo fully.
 * [MonoDevelop ](http://monodevelop.com/)- Works with Mono on Linux or Mac. Peter Johanson has created a boo add-in for MonoDevelop.
 * [Nant ](http://sourceforge.net/projects/nant/)- an XML-based build tool based on Java's ant build tool. Used to build boo itself.
 * Visual Studio 2010 (and there is a free Express version of VS 2010 too). The standard commercial IDE used on Windows. People are interested in creating a boo plugin for VS.
@@ -36,34 +36,31 @@ ASP.NET is the standard, but see also:
 
 The standard Windows API, but you can call it from Linux as well, using Mono's Managed.Windows.Forms project. Here are some code snippets and tutorials on using Windows.Forms:
 
-* Windows Forms Quickstart tutorial - tutorials and code snippets for using every type of control
-* Code for Windows Forms Controls - also has examples of using just about every control
-* Windows Forms FAQ
-* Using .NET Windows Forms Controls - article going over basic usage of each of the main form controls
+* [Windows Forms Quickstart tutorial](http://samples.gotdotnet.com/quickstart/winforms/) - tutorials and code snippets for using every type of control
+* [Code for Windows Forms Controls](http://msdn.microsoft.com/library/default.asp?url=/library/en-us/vbcon/html/vboricodeexamplesforwindowsformscontrols.asp) - also has examples of using just about every control
+* [Windows Forms FAQ](http://www.syncfusion.com/FAQ/WinForms/default.asp)
+* [Using .NET Windows Forms Controls](http://www.informit.com/articles/printerfriendly.asp?p=414984&rl=1) - article going over basic usage of each of the main form controls
 
 The easiest way to create windows forms with boo is to use SharpDevelop. It has a form designer with support for boo, if you use the new version. If you use an older version or another C# form designer, you can convert the C# generated code to boo automatically.
-GTK#
 
-GTK# is the GUI API used in the GNOME project for Linux, but you can use it on Windows and Mac OS X too, see these articles:
+**GTK#**
+[GTK#](http://www.mono-project.com/GtkSharp) is the GUI API used in the GNOME project for Linux, but you can use it on Windows and Mac OS X too, see these articles:
+* We have a [tutorial ](http://docs.codehaus.org/pages/viewpage.action?pageId=18179)on creating a sample GTK# application with the Glade GUI designer.
+* [Cross platform GUI comes to .NET](http://www.oreillynet.com/pub/wlg/5390)
+* [How to Write a Basic Gtk# Program with Mono](http://www.onlamp.com/pub/a/onlamp/excerpt/MonoTDN_chap1/?page=last&x-showcontent=text&x-maxdepth=0)
 
-    We have a tutorial on creating a sample GTK# application with the Glade GUI designer.
-    Cross platform GUI comes to .NET
-    How to Write a Basic Gtk# Program with Mono
-
-GTK# on Windows
-
+**GTK# on Windows**
 There are two versions of GTK# that run on Windows.
+* One runs in .NET 1.1 (here is the [installer](http://forge.novell.com/modules/xfmod/project/?gtks-inst4win))
+* the other runs in Mono, and is included in the combined [Mono installer](http://www.mono-project.com/Downloads) for Windows.
 
-    One runs in .NET 1.1 (here is the installer)
-    the other runs in Mono, and is included in the combined Mono installer for Windows.
+Note though, to compile apps that use the GTK# runtime for .NET 1.1, you may need to download the [.NET 1.1 SDK](http://www.microsoft.com/downloads/details.aspx?familyid=9b3a2ca6-3647-4070-9f41-a333c6b9181d&displaylang=en) to get them to compile.
 
-Note though, to compile apps that use the GTK# runtime for .NET 1.1, you may need to download the .NET 1.1 SDK to get them to compile.
+Another item now available on Windows is the Gecko Runtime Engine (GRE, here is the [installer](http://forge.novell.com/modules/xfcontent/downloads.php/monowin32/GRE%20for%20Gecko-Sharp/)). This lets you embed the Mozilla browser engine in your GTK# app as a WebControl.
 
-Another item now available on Windows is the Gecko Runtime Engine (GRE, here is the installer). This lets you embed the Mozilla browser engine in your GTK# app as a WebControl.
-See also
-
+**See also**
 WX.NET and QT#
-Databases
+### Databases
 
     ADO.NET - the standard API for working with relational databases, see also Database Recipes and Database Design.
     Most relational database engines have interfaces to .NET/Mono, such as SQLite, MySQL, MS SQL Server, MS Access, Firebird...
