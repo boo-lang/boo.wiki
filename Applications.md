@@ -14,17 +14,17 @@ This page itemizes free and commercial applications written in boo. For informat
 * BooTE (zip file, MIT license) - Boo template engine by Michael Hansen. BooTE is meant to be like Erb for Ruby and includes an application for compiling view scripts (or echoing the result). When compiled, unknown variable references are changed into lookups in a dictionary that can be optionally passed into the engine.
 * [Stub](http://sourceforge.net/projects/stub/) - String templating engine written in boo by Matt McElheny. See this [description](https://groups.google.com/forum/?hl=en&fromgroups#!msg/boolang/6dwWcrnSf7g/hKIuTYQEqt0J).
 * [Kvark's Reality Interface](http://code.google.com/p/kri/) - by Dmitry Malyshev, an OpenGL 3.x game engine.
-* [Renraku OS](https://github.com/daeken/RenrakuOS) - by Cody Brocious, a managed research kernel for x86. Updates on the author's blog.
+* [Renraku OS](https://github.com/daeken/RenrakuOS) - by Cody Brocious, a managed research kernel for x86. Updates on the author's [blog](http://daeken.com/).
 
 **Commercial**
 * Trelliswerk has .NET Scripting Excel Edition, FlowStation Desktop Edition, and other products in development that use boo.
-* Unity is a game engine that supports scripting in boo and other languages. See the whitepaper.
+* [Unity](http://unity3d.com/) is a game engine that supports scripting in boo and other languages. See the whitepaper.
 
 **No Longer Active**
-* BooGame - a game engine by Rob Loach
+* [BooGame ](http://boogame.sourceforge.net/)- a game engine by Rob Loach
 * Boodle - by Arron Washington, Mike Hansen and others is a standalone interactive boo interpreter, similar to Python's IDLE.
 * Boo Explorer IDE (boox) - a development IDE, included with boo in the extras folder.
-* Boo Reflector - by Ayende Rahien is an addin for the Reflector tool to decompile assemblies to boo code.
+* [Boo Reflector](http://ayende.com/blog/578/reflector-plugin-for-boos-langauge) - by Ayende Rahien is an addin for the Reflector tool to decompile assemblies to boo code.
 * BooRules (zip file) by Michael Rose is a rules engine using the rete algorithm from Pychinko.
 * boox - A simple boo sourc editor found in the extra folders. boox was built on earlier boo version in .Net 1.1.
-* CodeInjection Library - by Mario Gutierrez. See these notes and these notes for some more info.
+* [CodeInjection Library](http://codedojo.blogspot.ca/2005/11/codeinjection-uploaded-to-boo-contrib.html) - by Mario Gutierrez. See these notes and these notes for some more info.
