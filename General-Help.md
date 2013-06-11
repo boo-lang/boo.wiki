@@ -56,7 +56,7 @@ There are two versions of GTK# that run on Windows.
 
 Note though, to compile apps that use the GTK# runtime for .NET 1.1, you may need to download the [.NET 1.1 SDK](http://www.microsoft.com/downloads/details.aspx?familyid=9b3a2ca6-3647-4070-9f41-a333c6b9181d&displaylang=en) to get them to compile.
 
-Another item now available on Windows is the Gecko Runtime Engine (GRE, here is the [installer](http://forge.novell.com/modules/xfcontent/downloads.php/monowin32/GRE%20for%20Gecko-Sharp/)). This lets you embed the Mozilla browser engine in your GTK# app as a WebControl.
+Another item now available on Windows is the [Gecko Runtime Engine (GRE)] (https://developer.mozilla.org/en/docs/GRE). This lets you embed the Mozilla browser engine in your GTK# app as a WebControl.
 
 **See also**
 WX.NET and QT#
