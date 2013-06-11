@@ -99,7 +99,7 @@ WX.NET and QT#
 * Game Engines
 * * [RealmForge ](http://realmforge.com/)- OpenGL and DirectX can be used interchangeably
 * * [Irrlicht ](http://irrlicht.sourceforge.net/)- has .NET bindings, can also use OpenGl or DirectX
-* * [Ovorp ](http://ovorp.bryanlivingston.com/default.aspx/Ovorp/SuaMaeEhUmaVadia!!!.html)- 2D game engine
+* * [Ovorp ](http://sourceforge.net/projects/ovorp/)- 2D game engine
 
 * Physics
 * * [ODE.NET](http://odedotnet.sourceforge.net/)
