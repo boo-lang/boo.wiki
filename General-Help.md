@@ -3,37 +3,33 @@ by dholton dholton
 These are pages with general help on developing applications for .NET and Mono, and other topics not specific to boo itself but useful for a boo developer.
 
 ### General Info about .NET and Mono
-
 .NET is Microsoft's application framework and runtime engine. Most people using Windows XP have .NET version 1.1, but the 2.0 version was released in the fall of 2005. Boo now supports .NET 4.0.
 
 There is also an open source clone of .NET called [Mono](http://www.mono-project.com/Main_Page), that runs on Linux, Mac OS X, and Windows. It is derived from the open [Common Language Infrastructure](http://www.ecma-international.org/publications/standards/Ecma-335.htm) (CLI) specification used by .NET.
 
 See also these resources:
-
-    The [.NET Development](http://msdn.microsoft.com/en-us/library/ff361664.aspx) page at MSDN
-    Inside the .NET Framework
-    .NET Class Library
-    The Code Project - samples and tutorials
+* The [.NET Development](http://msdn.microsoft.com/en-us/library/ff361664.aspx) page at MSDN
+* [Inside the .NET Framework](http://msdn.microsoft.com/en-us/library/a4t23ktk%28v=vs.71%29.aspx)
+* [.NET Class Library](http://msdn.microsoft.com/en-us/library/gg145045.aspx)
+* [The Code Project](http://www.codeproject.com/kb/dotnet/) - samples and tutorials
 
 Below are some resources for developing .NET/Mono applications (primarily the open source and free resources), as well as tutorials.
-IDEs - Integrated Development Environments
 
-    (lightbulb)SharpDevelop - free, open source, includes a forms designer/GUI builder. Windows only. SharpDevelop supports boo fully.
-    MonoDevelop - Works with Mono on Linux or Mac. Peter Johanson has created a boo add-in for MonoDevelop.
-    Nant - an XML-based build tool based on Java's ant build tool. Used to build boo itself.
-    Visual Studio 2010 (and there is a free Express version of VS 2010 too). The standard commercial IDE used on Windows. People are interested in creating a boo plugin for VS.
-    Monolipse There is a boo addin for Eclipse called monolipse. monolipse originated as another project named booclipse but has been expanded to support other EMCA languages such as C#.
-    SciBoo - by Steve Donovan, a ScintillaNET based editor.
-    Smulton - by Peter Borg. A Mac OS X text editor. An add-in for Boo support is authored by Grant Morgan from the Unity3d.com team. With the Smultron command window you can automatically execute your boo code without leaving the editor.
+### IDEs - Integrated Development Environments
+* (lightbulb)[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) - free, open source, includes a forms designer/GUI builder. Windows only. SharpDevelop supports boo fully.
+* [MonoDevelop ](http://monodevelop.com/)- Works with Mono on Linux or Mac. Peter Johanson has created a boo add-in for MonoDevelop.
+* [Nant ](http://sourceforge.net/projects/nant/)- an XML-based build tool based on Java's ant build tool. Used to build boo itself.
+* Visual Studio 2010 (and there is a free Express version of VS 2010 too). The standard commercial IDE used on Windows. People are interested in creating a boo plugin for VS.
+* [Monolipse ](http://sourceforge.net/projects/monolipse/)There is a boo addin for Eclipse called monolipse. monolipse originated as another project named booclipse but has been expanded to support other EMCA languages such as C#.
+* [SciBoo ](http://home.mweb.co.za/sd/sdonovan/sciboo.html)- by Steve Donovan, a ScintillaNET based editor.
+* [Smulton ](http://www.peterborgapps.com/smultron/)- by Peter Borg. A Mac OS X text editor. An [add-in](http://docs.codehaus.org/download/attachments/19601/boo.plist) for Boo support is authored by Grant Morgan from the Unity3d.com team. With the Smultron command window you can automatically execute your boo code without leaving the editor.
 
-Web Development
-
-See the ASP.NET page and tutorials.
+### Web Development
+See the [ASP.NET](http://docs.codehaus.org/display/BOO/ASP.NET) page and tutorials.
 
 ASP.NET is the standard, but see also:
-
-    Castle and its MonoRail and Brail projects
-    Maverick.NET
+* [Castle ](http://www.castleproject.org/projects/)and its MonoRail and Brail projects
+* [Maverick.NET](http://mavnet.sourceforge.net/)
 
 Developing Desktop GUI Applications
 Windows.Forms
