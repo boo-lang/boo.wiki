@@ -68,7 +68,7 @@ WX.NET and QT#
 
 ### Math / Statistics
 * [dnAnalytics](http://www.dnanalytics.net/)
-* [Math.NET](http://www.math.net/)
+* [Math.NET](http://www.mathdotnet.com/)
 * Sharp3D.Math
 
 ### Graphics
