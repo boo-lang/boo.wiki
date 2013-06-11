@@ -4,7 +4,7 @@ This page itemizes free and commercial applications written in boo. For informat
 
 **Free / Open Source**
 * [db4o boo browser](http://db4oboobrowser.sourceforge.net/) - by Rodrigo B. de Oliveira - a browser for the db4objects native object database engine
-* [Brail](http://ayende.com/blog) - by Ayende Rahien is a template/view engine for the MonoRail web framework.
+* [Brail](http://ayende.com/blog/2139/brail-update-fixing-ambigiousmatchexception-for-lazy-loaded-classes) - by Ayende Rahien is a template/view engine for the MonoRail web framework.
 * [Specter Framework](http://specter.sourceforge.net/) - by Andrew Davey, Cedric Vivier - a behavior-driven development framework for the CLI.
 * [boobs](http://code.google.com/p/boo-build-system/) - by Georges Benatti  - a build system written in Boo, inspired by Rake.
 * [Goomba](http://boo.codehaus.org/Part+20+-+Structure+of+a+Boo+Project) - by ckknight, Botty, and aCiD2 is a boo IRC bot used.
