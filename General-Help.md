@@ -94,7 +94,7 @@ WX.NET and QT#
 
 * For DirectX, you need to download the DirectX SDK from Microsoft and use the Managed DirectX API. See:
 * * [Managed DirectX Resources](http://www.chadvernon.com/blog/resources/managed-directx-2/)
-* * [Managed World](http://members.gamedev.net/managedworld/home.html)
+* * [Managed World](http://geekswithblogs.net/jolson/Default.aspx)
 
 * Game Engines
 * * [RealmForge ](http://realmforge.com/)- OpenGL and DirectX can be used interchangeably
