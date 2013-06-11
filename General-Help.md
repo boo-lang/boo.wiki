@@ -1,13 +1,16 @@
+by dholton dholton 
+
 These are pages with general help on developing applications for .NET and Mono, and other topics not specific to boo itself but useful for a boo developer.
-General Info about .NET and Mono
+
+### General Info about .NET and Mono
 
 .NET is Microsoft's application framework and runtime engine. Most people using Windows XP have .NET version 1.1, but the 2.0 version was released in the fall of 2005. Boo now supports .NET 4.0.
 
-There is also an open source clone of .NET called Mono, that runs on Linux, Mac OS X, and Windows. It is derived from the open Common Language Infrastructure (CLI) specification used by .NET.
+There is also an open source clone of .NET called [Mono](http://www.mono-project.com/Main_Page), that runs on Linux, Mac OS X, and Windows. It is derived from the open [Common Language Infrastructure](http://www.ecma-international.org/publications/standards/Ecma-335.htm) (CLI) specification used by .NET.
 
 See also these resources:
 
-    The .NET Development page at MSDN
+    The [.NET Development](http://msdn.microsoft.com/en-us/library/ff361664.aspx) page at MSDN
     Inside the .NET Framework
     .NET Class Library
     The Code Project - samples and tutorials
