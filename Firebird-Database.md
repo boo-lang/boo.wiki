@@ -8,4 +8,4 @@ An alternative to MySQL. Can be run as a standalone server, or embedded with you
 * http://www.firebirdsql.org/
 * http://www.dotnetfirebird.org/
 * http://www.go-mono.com/firebird.html
-* http://www.codeproject.com/useritems/EmbeddedFirebird.asp
+* http://www.codeproject.com/Articles/9445/Embedded-Firebird-Full-Featured-Embedded-Database
