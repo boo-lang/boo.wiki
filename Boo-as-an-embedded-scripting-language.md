@@ -6,7 +6,7 @@ Occasionally, we developers need to do something zany like expose a part of our 
 
 This document is designed to show you just how to do that either through the Boo.Lang.Compiler API which give you much more control on how the code gets compiled and generated or through the simpler, higher level, Boo.Lang.Interpreter API.
 
-* [Scripting with the Boo.Lang.Compiler API](http://docs.codehaus.org/display/BOO/Scripting+with+the+Boo.Lang.Compiler+API)
+* [Scripting with the Boo.Lang.Compiler API](https://github.com/bamboo/boo/wiki/Scripting-with-the-Boo.Lang.Compiler-API)
 * [Scripting with the Boo.Lang.Interpreter API](http://docs.codehaus.org/display/BOO/Scripting+with+the+Boo.Lang.Interpreter+API)
 
 ### "The End"
