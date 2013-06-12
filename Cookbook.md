@@ -1,8 +1,7 @@
 
-
 The boo Cookbook is filled with recipes on how to do interesting things in boo
 
-*     [Database Recipes](http://docs.codehaus.org/display/BOO/Database+Recipes) — Examples of working with databases from boo.
+*     [Database Recipes](https://github.com/bamboo/boo/wiki/Database-Recipes) — Examples of working with databases from boo.
 *     [Datatype Recipes](http://docs.codehaus.org/display/BOO/Datatype+Recipes) — An assortment of recipes for working with data types.
 *     [Graphic Recipes](http://docs.codehaus.org/display/BOO/Graphic+Recipes) — Recipes for working the forms and 3D API's such as Direct X, OpenGL, and wx.Net
 *     [Hello World Recipes](http://docs.codehaus.org/display/BOO/Hello+World+Recipes) — How many ways can you say Hello World?
