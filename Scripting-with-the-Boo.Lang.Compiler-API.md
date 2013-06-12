@@ -55,7 +55,7 @@ This method, of course, is not as interesting as using another language entirely
 Let's see how we do it in C#:
 
 **runBoo.cs**
-```boo
+```
 using System;
 using System.Text;
 using System.Reflection;
