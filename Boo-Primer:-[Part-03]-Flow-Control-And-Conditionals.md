@@ -2,7 +2,7 @@
 
 **Definition: if statement** - A control statement that contains one or more Boolean expressions whose results determine whether to execute other statements within the If statement.
 
-An `if` statemnt allows you to travel down multiple logical paths, depending on a condition given. If the condition given is `true`, the block of code associated with it will be run.
+An `if` statement allows you to travel down multiple logical paths, depending on a condition given. If the condition given is `true`, the block of code associated with it will be run.
 
 ### if statement
 
