@@ -58,7 +58,7 @@ Thread.Sleep(50ms) while ie.Busy
 document = ie.Document
 print "$(document.title) is $(document.fileSize) bytes long."
 ```
-See also how the example would look [without duck typing](http://docs.codehaus.org/display/BOO/without+duck+typing).
+See also how the example would look [without duck typing](https://github.com/bamboo/boo/wiki/without-duck-typing).
 
 ### Implicit Duck Typing Option (-ducky)
 You can replace "ie as duck" in the internet explorer example with "ie" and still have it run if you turn on the implicit duck typing option. See also the examples in the [tests/testcases/ducky/](https://github.com/bamboo/boo/tree/master/tests/testcases/ducky) folder.
@@ -85,4 +85,4 @@ See
 The -ducky option now automatically treats any class that implements the IQuackFu interface as a duck type too.
 
 ### CLS Compliance
-Your compiled assembly will still be CLS compliant (usable from other languages) if you use duck types. "Duck" is only a virtual type during the compile process. Duck types are converted into regular, CLS-compliant "object" types in the assembly. Again, see what the IE example looks like [without duck typing](http://docs.codehaus.org/display/BOO/without+duck+typing) to get an idea of how the compiler converts your code. Also, IQuackFu is a regular interface. Not special at all except to the boo compiler.
+Your compiled assembly will still be CLS compliant (usable from other languages) if you use duck types. "Duck" is only a virtual type during the compile process. Duck types are converted into regular, CLS-compliant "object" types in the assembly. Again, see what the IE example looks like [without duck typing](https://github.com/bamboo/boo/wiki/without-duck-typing) to get an idea of how the compiler converts your code. Also, IQuackFu is a regular interface. Not special at all except to the boo compiler.
