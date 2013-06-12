@@ -65,7 +65,7 @@ You can replace "ie as duck" in the internet explorer example with "ie" and stil
 
 You can set this option in various ways depending on which tool you are using:
 * For the booi.exe and booc.exe command line tools, add a "-ducky" option when running those tools on the command line.
-* In the Boo [Interactive Interpreter](http://docs.codehaus.org/display/BOO/Interactive+Interpreter), implicit duck typing is turned on by default. You can turn it off by typing "interpreter.Ducky = false".
+* In the Boo [Interactive Interpreter](https://github.com/bamboo/boo/wiki/Interactive-Interpreter), implicit duck typing is turned on by default. You can turn it off by typing "interpreter.Ducky = false".
 * In the [Boo AddIn For SharpDevelop](https://github.com/bamboo/boo/wiki/Boo-AddIn-For-SharpDevelop) its off by default, but you'll see a "duck typing by default" option by selecting from the menu Project -> Project Options, selecting the Compiling tab, and then clicking on the configurations for your debug and release builds.
 
 What this option does is basically make anything that is of type "object" be of type "duck" instead.
