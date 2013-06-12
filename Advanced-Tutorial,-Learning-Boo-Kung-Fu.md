@@ -12,7 +12,7 @@ The color attribute has to be converted to a type of System.Drawing.Color, but n
 
 And there was: Boo.
 
-My inital implementation of attributes-to-data structures was over 70 lines (warning) long, and I hadn't even scratched the surface yet. Using my ultimate Boo fighting technique however, I produced something similar to the following code (this is just an example, sans error checking and junk). It took me about 25 minutes to write it up while doing the article, so it ain't half bad, says me.
+My inital implementation of attributes-to-data structures was over 70 lines![warning](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/warning.png) (warning) long, and I hadn't even scratched the surface yet. Using my ultimate Boo fighting technique however, I produced something similar to the following code (this is just an example, sans error checking and junk). It took me about 25 minutes to write it up while doing the article, so it ain't half bad, says me.
 
 ```boo
 import System.Reflection
@@ -136,13 +136,13 @@ myObject.propertyName = propertyValue
 
 minus the clean syntax.
 
-So, there you have it - a clean, easy, extensible way to convert attributes to data structures and assign these data structures to their proper classes, a real world solution to a real world problem I was struggling with – yeah, that's right, something **useful** (wink)
+So, there you have it - a clean, easy, extensible way to convert attributes to data structures and assign these data structures to their proper classes, a real world solution to a real world problem I was struggling with – yeah, that's right, something **useful**![wink](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/wink.png) (wink)
 
 ### Another way using Duck Typing
 
 Note that there was another way to solve this design problem using a most excellent feature of Boo called [Duck Typing](http://docs.codehaus.org/display/BOO/Duck+Typing) and its interface, "IQuackFu," but that's another story for another day, my children.
 
-See XML Object for an example.  <<<---COULDN'T FIND
+See XML Object for an example.  **<<<---COULDN'T FIND**
 
 ### Another way using XML Serialization
 
