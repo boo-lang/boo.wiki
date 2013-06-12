@@ -64,7 +64,7 @@ for name in names:
     # name is typed string since we are iterating a string array
     print name.Trim()  # Trim is cool, name is a string
 ```
-This works even when with unpacking:
+This works even when with **unpacking**:
 ```boo
 a = ( (1, 2), (3, 4) )
 
