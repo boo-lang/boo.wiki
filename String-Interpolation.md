@@ -33,7 +33,7 @@ print('Now is $(date.Now).') # outputs: Now is $(date.Now).
 
 ### String Formatting
 
-Boo also has the "**%**" (modulus) operator as shorthand for .NET/Mono's string.Format method. This is a little more similar to Python's string interpolation, too.
+Boo also has the " **%** " (modulus) operator as shorthand for .NET/Mono's string.Format method. This is a little more similar to Python's string interpolation, too.
 ```boo
 s = "Right now it is {0}.  Say hi to {1}."
 print s % (date.Now, "Mary")
@@ -55,7 +55,7 @@ last = "H"
 age = 2
 print "$first $last is {0:00} years old." % (age,)
 //--> Reed H is 02 years old.
-````
+```
 Another way is to pass formatting codes to the ToString method:
 ```boo
 print age.ToString("00")
