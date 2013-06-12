@@ -1,7 +1,7 @@
 by Rodrigo B. de Oliveira
 
 ### Duck Typing
-Boo is a statically typed language, like Java or C#. This means your boo applications will run about as fast as those coded in other statically typed languages for .NET or Mono. But using a statically typed language sometimes constrains you to an inflexible and verbose coding style, with the sometimes necessary type declarations (like "x as int", but this is not often necessary due to boo's [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)) and sometimes necessary type casts (see [Casting Types](http://docs.codehaus.org/display/BOO/Casting+Types)). Boo's support for [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference) and eventually generics help here, but...
+Boo is a statically typed language, like Java or C#. This means your boo applications will run about as fast as those coded in other statically typed languages for .NET or Mono. But using a statically typed language sometimes constrains you to an inflexible and verbose coding style, with the sometimes necessary type declarations (like "x as int", but this is not often necessary due to boo's [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)) and sometimes necessary type casts (see [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)). Boo's support for [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference) and eventually generics help here, but...
 
 Sometimes it is appropriate to give up the safety net provided by static typing. Maybe you just want to explore an API without worrying too much about method signatures or maybe you're creating code that talks to external components such as COM objects. Either way the choice should be yours not mine.
 
@@ -10,7 +10,7 @@ Along with the normal types like object, int, string...boo has a special type ca
 If you declare an object as type duck or cast to type duck (or turn on the implicit duck typing option, see below), then boo will not try to resolve any methods or operations you call on that object at compile time. Instead it will convert those operations into methods that do not resolve until runtime. So at compile time it simply trusts that you know what you are doing ("it walks like a duck so it must be a duck"). This is easier to understand by looking at some examples.
 
 ### Illustrative Example: Static vs Duck Types
-This code illustrates some things you can do with duck types that you can't with static types (unless you add in casting, see [Casting Types](http://docs.codehaus.org/display/BOO/Casting+Types)).
+This code illustrates some things you can do with duck types that you can't with static types (unless you add in casting, see [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)).
 ```boo
 static1 as int  //type is fixed to be an integer
 dynamic1 as duck //can be anything
