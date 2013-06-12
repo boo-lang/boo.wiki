@@ -140,7 +140,7 @@ So, there you have it - a clean, easy, extensible way to convert attributes to d
 
 ### Another way using Duck Typing
 
-Note that there was another way to solve this design problem using a most excellent feature of Boo called [Duck Typing](http://docs.codehaus.org/display/BOO/Duck+Typing) and its interface, "IQuackFu," but that's another story for another day, my children.
+Note that there was another way to solve this design problem using a most excellent feature of Boo called [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing) and its interface, "IQuackFu," but that's another story for another day, my children.
 
 See XML Object for an example.  **<<<---COULDN'T FIND**
 
