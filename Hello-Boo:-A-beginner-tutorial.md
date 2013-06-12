@@ -6,7 +6,7 @@ This tutorial assumes you have basic computing knowledge and are comfortable wit
 
 Things required:  
 Boo.  
-A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio  /aa496123), or [Mono](http://www.mono-project.com/Main_Page) on Linux.
+A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio/aa496123.aspx), or [Mono](http://www.mono-project.com/Main_Page) on Linux.
 Your favorite text editor.  
 Being comfortable with the command-line, for now.  
 Free time.
