@@ -61,7 +61,7 @@ print "$(document.title) is $(document.fileSize) bytes long."
 See also how the example would look [without duck typing](http://docs.codehaus.org/display/BOO/without+duck+typing).
 
 ### Implicit Duck Typing Option (-ducky)
-You can replace "ie as duck" in the internet explorer example with "ie" and still have it run if you turn on the implicit duck typing option. See also the examples in the https://github.com/bamboo/boo/tree/master/tests/testcases/ducky folder.
+You can replace "ie as duck" in the internet explorer example with "ie" and still have it run if you turn on the implicit duck typing option. See also the examples in the [tests/testcases/ducky/](https://github.com/bamboo/boo/tree/master/tests/testcases/ducky) folder.
 
 You can set this option in various ways depending on which tool you are using:
 * For the booi.exe and booc.exe command line tools, add a "-ducky" option when running those tools on the command line.
