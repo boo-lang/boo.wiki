@@ -78,7 +78,7 @@ Regular [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference) is s
 
 See
 
-* [Dynamic Inheritance - fun with IQuackFu](http://docs.codehaus.org/pages/viewpage.action?pageId=13653)
+* [Dynamic Inheritance - fun with IQuackFu](https://github.com/bamboo/boo/wiki/Dynamic-Inheritance---fun-with-IQuackFu)
 * [duck-5.boo](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/duck-typing/duck-5.boo)
 * [XmlObject.boo](https://github.com/bamboo/boo/blob/master/examples/duck-typing/XmlObject.boo)
 
