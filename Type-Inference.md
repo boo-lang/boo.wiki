@@ -112,9 +112,9 @@ a = array(g) # a is inferred to be (int) since g delivers ints
 
 print a[0] + a[-1]  # int sum
 ```
-![warning](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/warning.png) ### A Word of Caution About Interfaces
+### A Word of Caution About Interfaces![warning](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/warning.png) 
 
-When implementing interfaces it's important to explicitliy declare the signature of a method, property or event. The compiler will look only for exact matches.
+When implementing interfaces it's important to explicitly declare the signature of a method, property or event. The compiler will look only for exact matches.
 
 In the example below the class will be considered abstract since it does not provide an implementation with the correct signature:
 ```boo
@@ -131,7 +131,7 @@ class EvenThoseTears(IMeMineIMeMineIMeMine):
 
 e = EvenThoseTears()
 ```
-![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) Ok. So where do I have to declare types then?
+### Ok. So where do I have to declare types then?![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png)
 
 Let's say when.
 
