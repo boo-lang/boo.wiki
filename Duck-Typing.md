@@ -72,7 +72,7 @@ What this option does is basically make anything that is of type "object" be of 
 
 Turning on the ducky option allows you to more quickly test out code, and makes coding in boo feel much more like coding in Python. However, it slows down the speed of your application due to not using static typing. So when you are done testing, you may wish to turn the ducky option back off and add in various type declarations and casts. See [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types).
 
-Regular [Type Inference](http://docs.codehaus.org/display/BOO/Type+Inference) is still in effect even when the ducky option is turned on, so if you declare "x = 4", then x is still an int. This allows your code to still be convertible to run without the ducky option by adding in the appropriate type declarations and casts.
+Regular [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference) is still in effect even when the ducky option is turned on, so if you declare "x = 4", then x is still an int. This allows your code to still be convertible to run without the ducky option by adding in the appropriate type declarations and casts.
 
 ### Advanced: intercept duck typed method calls using IQuackFu
 
