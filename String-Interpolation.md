@@ -66,5 +66,5 @@ print age.ToString("00")
 Here are some related resources on .NET string formatting:
 
 * http://www.codeproject.com/books/0735616485.asp
-* http://www.stevex.org/dottext/articles/158.aspx
-* http://www.csharpfriends.com/quickstart/howto/doc/format.aspx
+* http://msdn.microsoft.com/en-us/library/dwhawy9k.aspx
+* http://msdn.microsoft.com/en-us/library/8kb3ddd4.aspx
