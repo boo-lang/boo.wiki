@@ -1,11 +1,11 @@
+by Bill Wood
+
 Boo's IQuackFu interface enables adding behavior to a class at runtime. This example
 
-shows how to add dynamic inheritance to boo, also called mixin programming or delegation
-
-.
+shows how to add [dynamic inheritance](http://www.hephy.at/user/stamfest/OOFAQ/oo-faq-S-1.10.html) to boo, also called [mixin programming](http://c2.com/cgi/wiki?MixIn) or [delegation](http://c2.com/cgi/wiki?DifferentStylesOfDelegation).
 
 The following Mixup class can be used to add new class behavior to an object at runtime. First, the code for Mixup:
-
+```boo
 // Bill Wood, Nov 2004
 import System.Reflection
 
@@ -69,9 +69,9 @@ class Mixup (IQuackFu):
 
 	def constructor():
 		mixup(self)
-
+```
 Mixup can be instantiated directly:
-
+```boo
 class Test:
 	def say(s):
 		print(s)
@@ -84,9 +84,9 @@ z.say("${z.Count}, ${z.Pop()}, ${z.Count}")	// Output: 1, hi from z, 0
 print z isa List		// not REALLY a list, just has List behavior
 z.unmixup(l)		// remove List behavior
 z.Push("hi")	// System.NullReferenceException: Method Push not found in class Mixup
-
+```
 Or, it can be subclassed:
-
+```boo
 class X(Mixup):				// X subclasses Mixup
 	private _list = []
 	def constructor():
@@ -97,4 +97,4 @@ class X(Mixup):				// X subclasses Mixup
 x as duck = X()
 x.Push("hi from x")
 print x.Pop(), x.Pop(), x.Pop()	// hi from x 9 8
-
+```
