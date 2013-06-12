@@ -168,9 +168,8 @@ Let's say when.
     def CreateInstance(progid):
         type = System.Type.GetTypeFromProgID(progid)
         return type()
-
-***
-
+```
+```boo
     ie as duck = CreateInstance("InternetExplorer.Application")
     ie.Visible = true
     ie.Navigate("http://boo.codehaus.org/Type+Inference")
