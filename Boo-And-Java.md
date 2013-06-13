@@ -8,7 +8,7 @@ This example shows how to run booish from java:
 * http://blogs.codehaus.org/people/bamboo/archives/000887_booish_meets_java.html      <<<--- CAN'T FIND IT
 
 ### Accessing java libraries from boo  
-**Java Vector sample:**
+**Java Vector sample:**  
 This uses IKVM's IKVM.GNU.CLASSPATH.dll which wraps java's standard libraries:
 ```boo
 //testjavavector.boo
@@ -17,7 +17,7 @@ v = Vector()
 v.add("Hello")
 print v
 ```
-**Java.AWT sample:**
+**Java.AWT sample:**  
 This AWT example still needs some work. I don't think Java's Swing will work with IKVM though. However, there is an open source clone of Swing called [SwingWT](http://swingwt.sourceforge.net/) that will work with IKVM.
 ```boo
 //testawt.boo (needs work)
