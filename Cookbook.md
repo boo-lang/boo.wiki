@@ -10,5 +10,5 @@ The boo Cookbook is filled with recipes on how to do interesting things in boo
 *     [Other Languages](https://github.com/bamboo/boo/wiki/Other-Languages) — Recipes for integrating boo with other languages.
 *     [Searching and Sorting Recipes](https://github.com/bamboo/boo/wiki/Searching-and-Sorting-Recipes) — A list of needed recipes for searcing and sorting in Boo.
 *     [Shortcuts ](https://github.com/bamboo/boo/wiki/Shortcuts)— Dessert recipes that make you boo coding life sweeter.
-*     [String Recipes](http://docs.codehaus.org/display/BOO/String+Recipes) — Helpful recipes for string manipulation in boo.
+*     [String Recipes](https://github.com/bamboo/boo/wiki/String-Recipes) — Helpful recipes for string manipulation in boo.
 
