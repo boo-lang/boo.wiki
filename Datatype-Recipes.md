@@ -7,4 +7,4 @@ by Bryan Kelly
 * Multimethods in boo Page: Ninety-Nine Bottles of Beer
 * Self-reference a callable constructor argument
 * Treat Parameter as Sequence
-* XML Serialization
+* [XML Serialization](https://github.com/bamboo/boo/wiki/XML-Serialization)
