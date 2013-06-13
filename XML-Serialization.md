@@ -86,6 +86,7 @@ For more info on XML Serialization in .NET and Mono, see these tutorials:
 * [XML Serialization in the .NET Framework](http://msdn.microsoft.com/en-us/library/ms950721.aspx)
 * [How to Serialize a Hashtable](http://blogs.msdn.com/b/adam/archive/2010/09/10/how-to-serialize-a-dictionary-or-hashtable-in-c.aspx).
     (you can serialize a hashtable using binary instead of xml, see below)
+
 ### Non-XML (Binary) Serialization
 This is useful when you really just want to store and retrieve an object like a dictionary/hashtable, and you don't need to use XML.
 ```boo
