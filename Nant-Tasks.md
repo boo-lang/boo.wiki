@@ -6,7 +6,7 @@ Compiles boo programs.
 ### Parameters
 <table>
 <tr><td> target </td><td> Output type, one of **library**, **exe**, **winexe.** Optional. Default: 
-**exe.**
+<b> **exe.** </b>
 </td></tr>
 <tr><td> output </td><td> The output assembly. **Required**. </td></tr>
 <tr><td> pipeline </td><td> AssemblyQualifiedName for the CompilerPipeline type to use. Optional. </td></tr>
