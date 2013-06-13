@@ -552,10 +552,9 @@ print x
 
 //or if one line matters:
 print( [[r[col] for r as duck in arr] for col in range(len(arr[0]))])
-
-Recipe 1.17 - Creating Lists of Lists Without Sharing References
-
- 
+```
+**Recipe 1.17 - Creating Lists of Lists Without Sharing References**
+```boo
 //Dont use macro when first character is left-bracket.  Causes callable does not support slicing error.
 print( [0]*5)  
 multi = [[0] * 5]*3
