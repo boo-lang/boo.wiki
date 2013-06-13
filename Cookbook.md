@@ -9,6 +9,6 @@ The boo Cookbook is filled with recipes on how to do interesting things in boo
 *     [Odds and Ends](https://github.com/bamboo/boo/wiki/Odds-and-Ends) — Those recipes that didn't have a home in one of the cookbook collections.
 *     [Other Languages](https://github.com/bamboo/boo/wiki/Other-Languages) — Recipes for integrating boo with other languages.
 *     [Searching and Sorting Recipes](https://github.com/bamboo/boo/wiki/Searching-and-Sorting-Recipes) — A list of needed recipes for searcing and sorting in Boo.
-*     [Shortcuts ](http://docs.codehaus.org/display/BOO/Shortcuts)— Dessert recipes that make you boo coding life sweeter.
+*     [Shortcuts ](https://github.com/bamboo/boo/wiki/Shortcuts)— Dessert recipes that make you boo coding life sweeter.
 *     [String Recipes](http://docs.codehaus.org/display/BOO/String+Recipes) — Helpful recipes for string manipulation in boo.
 
