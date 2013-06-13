@@ -1,5 +1,6 @@
-Some basic compatibility:
-
+Added by Sean McKay
+### Some basic compatibility:
+```boo
 namespace Boo.Compatibility.Python
 class Dict(Hash):
     def constructor():
@@ -18,9 +19,9 @@ class Dict(Hash):
         else:
             self[key] = default
             return default
-
-Recipe 1.1: Swap values without a temporary variable:
-
+```
+**Recipe 1.1: Swap values without a temporary variable:**
+```boo
 a = 4
 b = 5
 c = 6
@@ -32,20 +33,18 @@ print a, b, c
 a, b, c = b, c, a		
 
 print a, b, c
-
-Recipe 1.2: Construct a Dictionary without excessive quoting
-
-    
+```
+**Recipe 1.2: Construct a Dictionary without excessive quoting**
+```boo   
 /*Recipe welcome
 
 data = {'red':1, 'green':2, 'blue':3}  #"excessive quoting"
 data = makedict((red=1, green=2, blue=3)) //Gives warnings about unused variables
 print data["red"]
 */
-
-Recipe 1.3: Getting a Value safely from a Dictionary
-
- 
+```
+**Recipe 1.3: Getting a Value safely from a Dictionary**
+```boo 
 d = {'key':'value'}
 
 //DIFF FROM PYTHON ---> Contains or ContainsKey instead of has_key
@@ -60,10 +59,9 @@ else:
 print d['key'] or 'not found'
 
 //DIFF FROM PYTHON ---> No nested fxns
-
-Recipe 1.4: Adding an Entry to a Dictionary
-
- 
+```
+**Recipe 1.4: Adding an Entry to a Dictionary**
+```boo
 def addword1(theIndex as Hash, word, pagenumber):
 	// As of 1/7/05 , autocompletion doesn't work on theIndex in SharpDevelop
 	if theIndex.ContainsKey(word): 
@@ -97,10 +95,9 @@ addword1(theIndex, "keys", 1)
 addword2(theIndex, "job", 2)
 //DIFF FROM Python ---> Hash instead of dict
 //DIFF FROM Python ---> Able to declare types of variables.
-
-Recipe 1.5:Associating Multiple Values with Each Key in a Dictionary
-
- 
+```
+**Recipe 1.5:Associating Multiple Values with Each Key in a Dictionary**
+```boo 
 //Recipe 1.5:Associating Multiple Values with Each Key in a Dictionary
 key = "email"
 value = "jbob@bob.net"
@@ -120,10 +117,9 @@ if not d2.ContainsKey(key):
 	d2[key] = {}
 (d2[key] as Hash)[value] = 1
 print d2[key]		
-
-Recipe 1.6: Dispatching Using a Dictionary
-
- 
+```
+**Recipe 1.6: Dispatching Using a Dictionary**
+```boo
 //DIFFERENCE FROM PYTHON --> Referencing global or module variables not allowed.
 //Globals class per Doug Holton feedback.
 class Globals:
@@ -155,10 +151,9 @@ for word in ["cat", "bear", "cat", "dog"]:
 	functionToCall(animals)
 	#Or
 	(tokenDict[word] as callable)(animals)
-
-Recipe 1.7 : Collecting a Bunch of Named Items
-
- 
+```
+**Recipe 1.7 : Collecting a Bunch of Named Items**
+```boo
 //Modified from Bill Woods Expando example at http://svn.boo.codehaus.org/boo/trunk/tests/testcases/integration/duck-5.boo?view=auto
 import System
 
@@ -190,11 +185,9 @@ else:
 	point.isok = false
 print point.isok		
 */
-        
-
-Recipe 1.8: Finding the Intersection of Two Dictionaries
-
- 
+```
+**Recipe 1.8: Finding the Intersection of Two Dictionaries**
+```boo 
 #Bad way..
 /*
 def badslowway(some_dict as Hash, another_dict as Hash):
@@ -257,10 +250,9 @@ def time(fun as callable, n):
 
 for f as callable in [simpleway,listcompway]: //,filterway,badslowway]:
     time(f,10000)
-
-Recipe 1.9: Assigning and Testing with One Statement.
-
- 
+```
+**Recipe 1.9: Assigning and Testing with One Statement.**
+```boo
 //In python the following isn't easy:
 //If x=fxn():
 //	doSomething()
@@ -274,7 +266,7 @@ else:
    print "Failed"
 
 //returns "Passed"
-
+```
 Recipe 1.10: Using List Comprehensions instead of map and filter.
 
  
