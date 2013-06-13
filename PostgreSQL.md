@@ -1,7 +1,7 @@
-by Marcos Sanchez Provencio (see this note).
+by Marcos Sanchez Provencio (see ).
 
-You need the Npgsql data provider (included with Mono).
-
+You need the [Npgsql](http://gborg.postgresql.org/project/npgsql/projdisplay.php) data provider (included with Mono).
+```boo
 import Npgsql
 
 connectionString = "Server=tequila;Database=tutos;USER ID=marcos"
@@ -15,12 +15,12 @@ while reader.Read():
     FirstName = reader["firstname"]
     LastName = reader["lastname"]
     print "Name: $FirstName $LastName"
-
+```
 Compiling and running:
-
+```boo
 marcos@quina:~/src/boo/bin $ ./booc.exe -r:Npgsql.dll  ../examples/pruebaPostgreSQL.boo
 marcos@quina:~/src/boo/bin $ ./pruebaPostgreSQL.exe
 Name: Marcos Sanchez Provencio
 Name: Ernesto Molina Carron
-
-See also Database Recipes and ADO.NET resources.
+```
+See also [Database Recipes](https://github.com/bamboo/boo/wiki/Database-Recipes) and [ADO.NET](https://github.com/bamboo/boo/wiki/ADO.NET) resources.
