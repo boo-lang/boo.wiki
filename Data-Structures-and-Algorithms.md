@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-Attached to this page is a zip file (datastructures-and-algorithms.zip) containing some code converted from the online book [Data Structures and Algorithms with Object-Oriented Design Patterns](http://www.brpreiss.com/books/opus6/), by Bruno R. Preiss.
+Attached to this page is a zip file ([datastructures-and-algorithms.zip](http://docs.codehaus.org/download/attachments/22795/datastructures-and-algorithms.zip?version=1&modificationDate=1111951238040)) containing some code converted from the online book [Data Structures and Algorithms with Object-Oriented Design Patterns](http://www.brpreiss.com/books/opus6/), by Bruno R. Preiss.
 
 He has versions of the book that are coded with C#, Python, Java, C++, and Ruby.
 
