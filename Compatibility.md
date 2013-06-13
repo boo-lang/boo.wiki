@@ -267,9 +267,8 @@ else:
 
 //returns "Passed"
 ```
-Recipe 1.10: Using List Comprehensions instead of map and filter.
-
- 
+**Recipe 1.10: Using List Comprehensions instead of map and filter.**
+```boo
 //Differences:
 //Python provides some builtins to do functional programming: map, filter.
 //Boo provides only a map builtin.
@@ -294,11 +293,9 @@ print "Return only the squares of evens"
 results = [square(x) for x in (1,3,5,6) if x % 2 == 0]
 for r in results:
 	print r
-
-Recipe 1.11: Unzipping Simple List Like Objects.
-
- 
-
+```
+**Recipe 1.11: Unzipping Simple List Like Objects.**
+```boo
 //A recipe to provide the unzip counterpart to the zip builtin.
 
 /********************************************************************
@@ -335,10 +332,9 @@ def unzip(p as List, n as int) as List:
 
 x = unzip(['a','b','c','d','e'],3)
 print x
-
-Recipe 1.12: Flattening a nested sequence
-
- 
+```
+**Recipe 1.12: Flattening a nested sequence**
+```boo
 import System.Collections
 
 def flatten(sequence as List, isScalar as callable, result as List) as List:
@@ -403,11 +399,9 @@ print flatten3([[[[1]]],[2],3,[[4,5]]]) //-> [1,2,3,4,5]
 y as List= [[1,2],2,3,[4,5]]
 print flatten(y,isScalar,[])
 print flattenWithGenerators(y,isScalar)
-
-Recipe 1.13: Looping in Parallel over Index and Sequence Items
-
- 
-
+```
+**Recipe 1.13: Looping in Parallel over Index and Sequence Items**
+```boo
 //Looping over a list and knowing the index of a particular item.
 import System.Reflection
 
@@ -443,10 +437,9 @@ for item, index in zip(sequence, indices):
 //is approximately equivalent to this (C):
 for index in range(len(sequence)):
 	something(sequence[index], index)
-
-Recipe 1.14: Loop through every item of multiple lists
-
- 
+```
+**Recipe 1.14: Loop through every item of multiple lists**
+```boo
 //To loop through multiple lists .. one element at a time..
 
 
@@ -484,10 +477,9 @@ print "Generators: Expressions"
 for x,y in ((a[i],b[i]) for i in range(a.Count)):
 	print x,y
 //Exception at the last one.
-
-Recipe 1.15 Spanning a Range Defined by Floats
-
- 
+```
+**Recipe 1.15 Spanning a Range Defined by Floats**
+```boo
 def frange(start as double, end as double, inc as double):
 //A range-like function that does accept float increments...
 	assert inc>0, "Increment must be greater than 0."
@@ -548,10 +540,9 @@ print "frange2: "
 print frange2(-5,5,1.7)
 print "frangei: "
 print frangei(-5,5,1.7)
-
-Recipe 1.16:
-
- 
+```
+**Recipe 1.16 Transposing Two-Dimensional Arrays**
+```boo
 //Recipe 1.16 - Transposing Two-Dimensional Arrays
 arr = [[1,2,3], [4,5,6],[7,8,9],[10,11,12]]
 
@@ -581,4 +572,4 @@ print multilist
 i = multilist[0]
 i[0] = -999999
 print multilist //Note that the data is protected.
-
+```
