@@ -1,11 +1,10 @@
-OpenGL 3D samples
+Added by dholton dholton
+### OpenGL 3D samples
 
-These samples use the Tao Framework for OpenGL on .NET and Mono.
-
-
+These samples use the [Tao Framework](http://www.mono-project.com/Tao) for OpenGL on .NET and Mono.
 Tao is constantly changing (and moving), so these samples may be out of date.
-Redbook.Cube example in boo
-
+### Redbook.Cube example in boo
+```boo
 //cube.boo
 //when compiling with booc, add references to
 //Tao.OpenGl.dll and Tao.FreeGlut.dll
@@ -57,11 +56,11 @@ Glut.glutDisplayFunc(Display)
 Glut.glutKeyboardFunc(Keyboard)
 Glut.glutReshapeFunc(Reshape)
 Glut.glutMainLoop()
+```
+### NeHe Example
 
-NeHe Example
-
-This is a port of the base code sample from the NeHe OpenGL tutorials site. It uses the Tao Framework's SimpleOpenGlControl.
-
+This is a port of the base code sample from the NeHe OpenGL tutorials [site](http://nehe.gamedev.net/). It uses the Tao Framework's SimpleOpenGlControl.
+```boo
 /*
 nehe.boo
 
@@ -192,4 +191,4 @@ if res == DialogResult.Yes:
 
 form.Show()
 form.Run()
-
+```
