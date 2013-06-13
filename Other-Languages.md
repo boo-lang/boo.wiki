@@ -3,7 +3,7 @@ Added by Bryan Kelly
 
 In addition to these recipes, information on differences between Boo and other languages can found at the following:
 * [Differences with Python](https://github.com/bamboo/boo/wiki/Gotchas-for-Python-Users)
-* [Differences with C](https://github.com/bamboo/boo/wiki/Differences-with-Csharp)
+* [Differences with C#](https://github.com/bamboo/boo/wiki/Differences-with-Csharp)
 
 ADO.NET
 ASP.NET
