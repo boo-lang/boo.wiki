@@ -5,7 +5,7 @@ You can use [IKVM](http://www.ikvm.net/) to access your boo assemblies from java
 [IKVM](http://www.ikvm.net/) is an open source java runtime for .NET and Mono. It has tools to create .NET dlls that wrap java classes and libraries (ikvmc) or conversely, create a stub java class that wraps a .NET dll or exe (ikvmstub). So you can call .NET (boo) functions from java or vice versa.
 ### Accessing boo assemblies from java
 This example shows how to run booish from java:
-* http://blogs.codehaus.org/people/bamboo/archives/000887_booish_meets_java.html   <<<--- CAN'T FIND IT
+* http://blogs.codehaus.org/people/bamboo/archives/000887_booish_meets_java.html      <<<--- CAN'T FIND IT
 
 ### Accessing java libraries from boo  
 **Java Vector sample:**
