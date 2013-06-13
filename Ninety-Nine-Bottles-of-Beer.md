@@ -1,7 +1,9 @@
+Added by dholton dholton
+
 See http://www.99-bottles-of-beer.net/
 
 Simple version:
-
+```boo
 import System.Threading
 
 def getbottle(n as int):
@@ -21,9 +23,9 @@ while true:
 	print "$b on the wall."
 	print
 	Thread.Sleep(1000)
-
+```
 OOP version:
-
+```boo
 import System.Threading
 
 class Bottle:
@@ -72,4 +74,4 @@ while true:
 	print Bottle.State, "on the wall!"
 	print
 	Thread.Sleep(1000)
-
+```
