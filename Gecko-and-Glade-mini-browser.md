@@ -4,6 +4,7 @@ In this example we'll use Glade# to construct the GUI of the application, and th
 
 ![Notice](http://docs.codehaus.org/images/icons/emoticons/information.png) **Notice**  
 * **To make Gecko# application run and detect Mozilla's libraries, you have to make sure that MOZILLA_FIVE_HOME directory is in the LD_LIBARY_PATH**
+
 ### First step - Create GUI in Glade
 
 The design of the GUI is entirely up to you, all you need is a few buttons for basic actions, like Back,Forward,Refresh and etc, and a placeholder for Mozilla's Webcontrol.
