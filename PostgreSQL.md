@@ -1,4 +1,4 @@
-by Marcos Sanchez Provencio (see ).
+by Marcos Sanchez Provencio (see [this note](http://groups-beta.google.com/group/boolang/browse_frm/thread/fb1b766304f3365e)).
 
 You need the [Npgsql](http://gborg.postgresql.org/project/npgsql/projdisplay.php) data provider (included with Mono).
 ```boo
