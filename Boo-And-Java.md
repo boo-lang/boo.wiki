@@ -6,7 +6,7 @@ You can use [IKVM](http://www.ikvm.net/) to access your boo assemblies from java
 ### Accessing boo assemblies from java
 This example shows how to run booish from java:
 * http://blogs.codehaus.org/people/bamboo/archives/000887_booish_meets_java.html
-### Accessing java libraries from boo
+### Accessing java libraries from boo  
 **Java Vector sample:**
 This uses IKVM's IKVM.GNU.CLASSPATH.dll which wraps java's standard libraries:
 ```boo
