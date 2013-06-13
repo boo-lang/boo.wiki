@@ -5,12 +5,10 @@ Added by Rodrigo B. de Oliveira
 Compiles boo programs.
 ### Parameters
 <table>
-<tr><td> target </td><td> Output type, one of **library**, **exe**, **winexe.** Optional. Default: 
-<b> exe</b>.
-</td></tr>
-<tr><td> output </td><td> The output assembly. **Required**. </td></tr>
+<tr><td> target </td><td> Output type, one of **library**, **exe**, **winexe.** Optional. Default: <b> exe</b>.</td></tr>
+<tr><td> output </td><td> The output assembly. <b>Required</b>. </td></tr>
 <tr><td> pipeline </td><td> AssemblyQualifiedName for the CompilerPipeline type to use. Optional. </td></tr>
-<tr><td> tracelevel </td><td> Enables compiler tracing, useful for debugging the compiler, one of: Off, Error, Warning, Info, Verbose. Optional. Default: **Off**. </td></tr>
+<tr><td> tracelevel </td><td> Enables compiler tracing, useful for debugging the compiler, one of: Off, Error, Warning, Info, Verbose. Optional. Default: <b>Off</b>. </td></tr>
 </table>
 ### Nested elements
 * <sources>: source files.
