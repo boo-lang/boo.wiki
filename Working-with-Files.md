@@ -1,7 +1,6 @@
-Here are some samples of working with files
-
-in boo and .NET/Mono.
-
+Added by Bryan Kelly
+### Here are some samples of working with files in boo and .NET/Mono.
+```boo
 import System.IO
 import System.Reflection
 
@@ -39,10 +38,9 @@ except e:
 rsppath = Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "boo.rsp")
 
 print Path.GetFileNameWithoutExtension(rsppath)
-
+```
 See also:
-
-    The File Class
-    The Path Class
-    C# Input/Output Classes Simplified
-    Working with Files in C#
+* [The File Class](http://msdn.microsoft.com/en-us/library/system.io.file.aspx)
+* [The Path Class](http://msdn.microsoft.com/en-us/library/system.io.path.aspx)
+* [C# Input/Output Classes Simplified](http://www.ondotnet.com/pub/a/dotnet/2002/08/05/io.html?page=1)
+* [Working with Files in C#](http://www.codeguru.com/Csharp/Csharp/cs_syntax/anandctutorials/article.php/c5861/)
