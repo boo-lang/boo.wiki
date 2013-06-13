@@ -1,12 +1,13 @@
-Boo has built-in support for regular expression literals.
+Added by dholton dholton
 
+### Boo has built-in support for regular expression literals.
 
-You surround the regular expression with / /,
-  or @/ / for more complex expressions that contain whitespace.
+You surround the regular expression with / /,  
+  or @/ / for more complex expressions that contain whitespace.  
  Boo even has an =~ operator like Perl.
 
 Here are some samples of using regular expressions in boo:
-
+```boo
 //pattern matching using perl's match operator (=~)
 samplestring = "Here is foo"
 if samplestring =~ /foo/:
@@ -51,21 +52,19 @@ if samplestring =~ "foo":
 //can simply prefix the expression with "not":
 if not samplestring =~ /badfoo/:
        print "no match"
+```
+**Specifying regex options**
 
-
-Specifying regex options
-
-One limitation of using built-in support for regular expressions is that you can't use non-standard regex options like regex compiled.
+One limitation of using built-in support for regular expressions is that you can't use non-standard [regex options](http://msdn.microsoft.com/en-us/library/443e8hc7%28v=VS.100%29.aspx) like regex compiled.
 
 Actually there is a way to use the ignore case option. Add a (?i) to the beginnning of your regex pattern like so:
-
+```boo
 pattern = /(?i)google/
 print "google" =~ pattern
 print "Google" =~ pattern
-
-
+```
 But in other cases you may want to just use the .NET Regex class explicitly:
-
+```boo
 import System.Text.RegularExpressions
 
 samplestring = "Here is foo"
@@ -78,12 +77,11 @@ if samplestring =~ re:
 //another using Match
 if re.IsMatch(samplestring):
  print "we matched"
-
-
-Regex Replace method
+```
+**Regex Replace method**
 
 This would be an equivalent to using perl's switch/replace statement: s/foo/bar/g.
-
+```boo
 import System.Text.RegularExpressions
 
 text = "four score and seven years ago"
@@ -111,12 +109,11 @@ print t4 //-> Four Score And Seven Years Ago
 phonenumber = "5551234567"
 phonenumber = /(\d{3})(\d{3})(\d{4})/.Replace(phonenumber, "($1) $2-$3")
 print phonenumber //-> (555) 123-4567
-
-
-regex primitive type
+```
+**regex primitive type**
 
 Also note, Boo has a built-in primitive type called "regex" (lowercase) that means the same thing as the .NET Regex class. So you can do for example:
-
+```boo
 import System.Text.RegularExpressions
 
 re = /foo(bar)/
@@ -132,11 +129,9 @@ print re2 isa regex
 //(You'll need an import statement for RegexOptions)
 re3 = regex("FOO", RegexOptions.IgnoreCase | RegexOptions.Compiled)
 print re3 isa regex
-
-
+```
 See also:
-
-    Using Regular Expressions in .NET
-    .NET Framework Regular Expressions
-    The Regular Expression Library has hundreds of user-contributed regex samples.
-    txt2regex - command line to assist with constructing regular expressions
+* [Using Regular Expressions in .NET](http://www.regular-expressions.info/dotnet.html)
+* [.NET Framework Regular Expressions](http://msdn.microsoft.com/en-us/library/hs600312%28v=VS.100%29.aspx)
+* The [Regular Expression Library](http://regexlib.com/) has hundreds of user-contributed regex samples.
+* [txt2regex](http://txt2regex.sourceforge.net/) - command line to assist with constructing regular expressions
