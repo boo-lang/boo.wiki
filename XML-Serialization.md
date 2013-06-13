@@ -132,5 +132,5 @@ for key in d3.Keys:
 	print key, ":", d3[key]
 ```
 **See also:**
-* Encrypt a String for ideas about how you might serialize to a CryptoStream
+* [Encrypt a String for ideas about how you might serialize to a CryptoStream](https://github.com/bamboo/boo/wiki/Encrypt-a-String)
 * [Encrypting data in network connections](http://www2.sys-con.com/itsg/virtualcd/dotnet/archives/0106/blum/index.html)
