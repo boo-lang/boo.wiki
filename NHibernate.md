@@ -1,13 +1,17 @@
-Object-Relational Mapper
+by dholton dholton
 
-NHibernate is a port of the Java Hibernate object relational mapper (ORM).
+**Object-Relational Mapper**
 
-ORMs translate your classes and objects into SQL commands for storing those objects and retrieving them from a relational database. Gentle.NET is another such ORM for .NET and Mono.
-Code Sample
+[NHibernate](http://nhforge.org/) is a port of the Java Hibernate object relational mapper (ORM).
+ORMs translate your classes and objects into SQL commands for storing those objects and retrieving them from a relational database. [Gentle.NET](https://github.com/bamboo/boo/wiki/Gentle.NET-ORM) is another such ORM for .NET and Mono.
 
-By Hans-Christian Holm (see this note).
+**Code Sample**
 
-The DLLs from nHibernate and the PostgreSQL .NET provider (Npgsql) are needed to run this sample.
+By Hans-Christian Holm (see [this note](http://groups-beta.google.com/group/boolang/browse_frm/thread/3d428ff4b6189bce/f3edf251be68df2d#f3edf251be68df2d)).
+
+The DLLs from nHibernate and the PostgreSQL .NET provider ([Npgsql](http://gborg.postgresql.org/project/npgsql/projdisplay.php)) are needed to run this sample.
+
+***
 
 The example uses a PostgreSQL server on localhost with a "person" table in the "test" database, but should work with any common database system.
 
@@ -16,7 +20,7 @@ nHibernate examples often use the mapping files (*.hbm.xml) as embedded resource
 In nHibernate, there is a contributed library (net2hbm) that allows you to use attributes to declare mappings instead of xml files, but it's rather new and undocumented right now. It's based on the similar attributing technique in (Java) Hibernate.
 
 BooHibTest.boo:
-
+```boo
 namespace BooHibTest
 
 import System.Text.RegularExpressions
@@ -49,9 +53,9 @@ for p as Person in xnames:
 # update DB, close
 sess.Flush()
 sess.Close()
-
+```
 BooHibTest.hbm.xml:
-
+```boo
 <?xml version="1.0" encoding="utf-8" ?>
 <hibernate-mapping xmlns="urn:nhibernate-mapping-2.0">
 
@@ -63,9 +67,9 @@ BooHibTest.hbm.xml:
  </class>
 
 </hibernate-mapping>
-
+```
 BooHibTest,exe,config:
-
+```boo
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
 
@@ -103,11 +107,11 @@ BooHibTest,exe,config:
   </nhibernate>
 
 </configuration>
-
+```
 Compile and run:
-
+```boo
 booc -r:NHibernate.dll BooHibTest.boo ./BooHibTest.exe
-
+```
 See Also
 
-Gentle.NET ORM and other Database Recipes.
+[Gentle.NET ORM](https://github.com/bamboo/boo/wiki/Gentle.NET-ORM) and other [Database Recipes](https://github.com/bamboo/boo/wiki/Database-Recipes).
