@@ -7,5 +7,5 @@ In addition to these recipes, information on differences between Boo and other l
 
 [ADO.NET](https://github.com/bamboo/boo/wiki/ADO.NET)  
 ASP.NET  
-Boo And Java  
+[Boo And Java](https://github.com/bamboo/boo/wiki/Boo-And-Java)  
 [Using IronPython From Boo](https://github.com/bamboo/boo/wiki/Using-IronPython-From-Boo)
