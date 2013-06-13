@@ -3,7 +3,7 @@ Added by Bryan Kelly
 ### Dessert recipes that make your boo coding life sweeter.
 * Compatibility
 * Getting Boo Version
-* Merge Boo.Lang.dll into your exe or dll
+* [Merge Boo.Lang.dll into your exe or dll](https://github.com/bamboo/boo/wiki/Merge-Boo.Lang.dll-into-your-exe-or-dll)
 * [Nant Scripting Language](https://github.com/bamboo/boo/wiki/Nant-Scripting-Language)
 
 User icon: Add a picture of yourself
