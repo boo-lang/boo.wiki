@@ -1,6 +1,7 @@
 Added by Rodrigo B. de Oliveira
 
 ## <booc>
+
 Compiles boo programs.
 ### Parameters
 <table>
