@@ -27,7 +27,7 @@ There are also other advanced options for ILMerge that control features like ass
 
 **Gotchas**
 
-Note though, by adding multiple modules together into one dll, it does change how you can use that dll from boo (see BOO-413).  ** <<<--- CAN'T FIND IT**  
+Note though, by adding multiple modules together into one dll, it does change how you can use that dll from boo **(see BOO-413). <<<--- CAN'T FIND IT**  
 If you have a library with a standalone function ("def sayit(m as string):"), then compile it to a dll, you can import that dll from another boo script and simply call "sayit("hi")". But, if you use ILMerge and combine that dll with boo.lang.dll, that will no longer work. You have to find out the module name and refer to it explicitly, like "SomeModule.sayit("hi")". This may also not be very desirable, so be sure to test your app or library after using ILMerge.
 
 **Incorporating this into boo**
