@@ -1,5 +1,7 @@
-An example showing how to encrypt and decrypt a string using a password.
+by dholton dholton
 
+### An example showing how to encrypt and decrypt a string using a password.
+```boo
 //encrypt.boo
 
 import System.Security.Cryptography
@@ -52,7 +54,6 @@ print "encrypted:", enc
 dec = decrypt(enc, "mypasswd")
 print "decrypted:", dec
 print "bad password:", decrypt(enc, "badpassword")
-
+```
 See also:
-
-    AES for Crypto Interop between Java and .NET
+* [AES for Crypto Interop between Java and .NET](http://jignesh2882.wordpress.com/2009/07/17/aes-interop-between-net-java-and-php/)
