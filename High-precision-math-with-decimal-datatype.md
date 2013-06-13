@@ -1,9 +1,7 @@
-This example
+Added by Bill Wood
 
-shows how to generate the "golden ratio" to 28 digits of precision using the decimal datatype and a Fibonacci Sequence generator function
-
-.
-
+This example shows how to generate the "golden ratio" to 28 digits of precision using the decimal datatype and a Fibonacci Sequence generator function
+```boo
 // shows use of infinite fibonacci sequence with decimal datatype to generate golden ratio to 28 digits
 
 def fib():
@@ -23,9 +21,9 @@ for f in fib():
 
 print "error factor less than $diff on $(i)th iteration"
 print "golden ratio = $ratio"
-
+```
 Output:
-
+```boo
 error factor less than 0.0000000000000000000000000001 on 72th iteration
 golden ratio = 1.6180339887498948482045868344
-
+```
