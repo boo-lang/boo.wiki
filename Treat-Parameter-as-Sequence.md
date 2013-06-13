@@ -1,11 +1,10 @@
+Added by dholton dholton
+
 Sometimes you may want to handle one or more items passed to a method.
 
 Usually method overloading to handle each specific case is sufficient. But here is an example for
-
 treating a parameter as a sequence of items, even if only one item was passed
-
-.
-
+```boo
 import System.Collections
 
 def seq(x):
@@ -31,4 +30,4 @@ abc(1,["test1","test2"],2)
 abc(1,2,3)
 abc(1,[2,3,4],5)
 abc(1,(2,3,4),5)
-
+```
