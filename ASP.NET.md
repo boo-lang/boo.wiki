@@ -28,12 +28,12 @@ To run these (on Windows) you need to install [nant](http://nant.sf.net/) to com
 
 Now edit the examples\asp.net\default.build file and change the path to CassiniWebServer.exe (or else add C:\Cassini to your PATH environment variable). You may also want to add nant to your PATH if you have not already.
 
-    ![information](http://docs.codehaus.org/images/icons/emoticons/information.png) **Setting the PATH environment in Windows**
+![information](http://docs.codehaus.org/images/icons/emoticons/information.png) **Setting the PATH environment in Windows**
 * Right click My Computer, select Properties, click the Advanced tab, then the Environment Variables button. Under user variables, select Path then click Edit. Add a semicolon ; to the end of the string, followed by C:\Cassini or whichever path you are adding. Add ";C:\nant\bin" too if that is where you installed nant.
 
 Then type "nant" on the command line to compile it and "nant run" to run it.
 
-    ![information](http://docs.codehaus.org/images/icons/emoticons/information.png) **Using the Windows Command Line**
+![information](http://docs.codehaus.org/images/icons/emoticons/information.png) **Using the Windows Command Line**
 * If you are unfamiliar with using the Windows command line, to open the command line tool go to the Start menu and choose Run, then enter cmd.exe. Then cd (change directory) into the folder with the asp.net examples and type nant and then nant run.
 
 * Alternatively, if you install the "Open Command Window Here" powertoy from Microsoft, you can just right click the asp.net folder and select open command here.
