@@ -11,9 +11,9 @@ Compiles boo programs.
 <tr><td> tracelevel </td><td> Enables compiler tracing, useful for debugging the compiler, one of: Off, Error, Warning, Info, Verbose. Optional. Default: <b>Off</b>. </td></tr>
 </table>
 ### Nested elements
-* <sources>: source files.
-* <references>: assembly references.
-* <resources>: embedded resources.
+* \<sources>: source files.
+* \<references>: assembly references.
+* \<resources>: embedded resources.
 ### Examples
 **Compiling a library**
 ```
