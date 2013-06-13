@@ -45,9 +45,9 @@ Compiles boo programs.
    <sources basedir="src/booi">
       <include name="*.boo" />
    </sources>
-</booc>
+\<booc\>
 ```
-## <boo>
+## /<boo>
 Runs embedded boo programs.
 ### Parameters
 None.
