@@ -1,6 +1,6 @@
 Added by Rodrigo B. de Oliveira
 
-## <booc>
+**<booc>**
 
 Compiles boo programs.
 ### Parameters
