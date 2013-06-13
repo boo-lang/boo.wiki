@@ -8,7 +8,7 @@ For general information about learning to use relational databases in .NET and M
 * [Gentle.NET ORM](https://github.com/bamboo/boo/wiki/Gentle.NET-ORM) — Gentle.NET lets you work with relational databases without using SQL directly.
 * [NHibernate](https://github.com/bamboo/boo/wiki/NHibernate) — NHibernate is a port of the Java Hibernate object relational mapper (ORM).
 * [Oracle](https://github.com/bamboo/boo/wiki/Oracle)
-* PostgreSQL
+* [PostgreSQL](https://github.com/bamboo/boo/wiki/PostgreSQL)
 * SQLite Database — SQLite is a small database engine that has become very popular.
 
 You can also store objects to a file using simple serialization (with or without using XML).
