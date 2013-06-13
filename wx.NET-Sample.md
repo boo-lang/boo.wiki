@@ -1,13 +1,11 @@
-Here is
+Added by dholton dholton
 
-sample boo code for using the wx.NET GUI framework
-
-. By Angel Ignacio Colmenares.
+Here is sample boo code for using the [wx.NET](http://wxnet.sourceforge.net/) GUI framework. By Angel Ignacio Colmenares.
 
 It requires wx-cc.dll and wx.NET.dll.
 
 (Please check the indenting on this code if you run or alter it, it was just copied and pasted from Google.)
-
+```boo
 import wx from "wx.NET"
 import System
 import System.Drawing from System.Drawing
@@ -55,4 +53,4 @@ class main():
                 app.Run()
 
 main() 
-
+```
