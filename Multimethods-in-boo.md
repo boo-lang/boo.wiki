@@ -1,13 +1,13 @@
-These examples demonstrate the
+by Bill Wood
 
-use of duck typing to implement multimethods
+These examples demonstrate the use of duck typing to implement [multimethods](http://en.wikipedia.org/wiki/Multimethods)
 
-(also called multiple dispatch). With multimethods, the decision about which method to call is deferred until runtime based on the actual runtime types of the arguments to the method. The Dylan and Nice programming languages implement it by default, boo lets the programmer decide when to use it via duck typing.
+(also called [multiple dispatch](http://en.wikipedia.org/wiki/Multiple_dispatch)). With multimethods, the decision about which method to call is deferred until runtime based on the actual runtime types of the arguments to the method. The Dylan and Nice programming languages implement it by default, boo lets the programmer decide when to use it via duck typing.
 
 Multimethods are useful when the correct method to call cannot be determined at compile time because the runtime argument types are not known. Two examples are shown - multiple dispatch of static methods and multiple dispatch of instance methods.
 
-The inspiration for the first example was taken from Visitor Pattern Versus Multimethods and demonstrates multiple dispatch of a static class method.
-
+The inspiration for the first example was taken from [Visitor Pattern Versus Multimethods](http://nice.sourceforge.net/visitor.html) and demonstrates multiple dispatch of a static class method.
+```boo
 abstract class Expression:
     pass
 
@@ -34,9 +34,9 @@ a = IntExp(value: 3)
 b = IntExp(value: 4)
 e = AddExp(e1: a, e2: b)
 PP.prettyPrint(e)
-
+```
 The next example shows how a class which collects integers (IntCollector) can be extended with minimal effort to sift through lists too (MyListIntCollector) and demonstrates multiple dispatch of an instance method.
-
+```bo
 class IntCollector:
     stuff = []
     def collect(o as object):
@@ -62,13 +62,13 @@ s.collect(12.1)
 s.collect("hi")
 s.collect([1,2,3,"hello",3.1416,3.8])
 s.dump()
-
+```
 The output of s.dump() is:
-
+```
 10
 12
 1
 2
 3
 4
-
+```
