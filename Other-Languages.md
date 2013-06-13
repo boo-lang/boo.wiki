@@ -5,7 +5,7 @@ In addition to these recipes, information on differences between Boo and other l
 * [Differences with Python](https://github.com/bamboo/boo/wiki/Gotchas-for-Python-Users)
 * [Differences with C#](https://github.com/bamboo/boo/wiki/Differences-with-Csharp)
 
-ADO.NET
+[ADO.NET](https://github.com/bamboo/boo/wiki/ADO.NET)  
 ASP.NET
 Boo And Java
 Using IronPython From Boo
