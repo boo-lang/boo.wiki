@@ -22,7 +22,7 @@ See the boo asp.net samples under the examples/asp.net folder.
 
 To run these (on Windows) you need to install [nant](http://nant.sf.net/) to compile the examples, and the free [Cassini web server](http://ultidev.com/download/cassinidownload.aspx) to run the examples.
 
-    ![warning](http://docs.codehaus.org/images/icons/emoticons/warning.png) **Properly Installing Cassini**
+![warning](http://docs.codehaus.org/images/icons/emoticons/warning.png) **Properly Installing Cassini**
 * After you download Cassini and run the installer to install it to C:\Cassini, you also need to add Cassini.dll to the .NET Global Assembly Cache (GAC). Otherwise, you'll get an error when you run Cassini that the port cannot be used.
 * To do this, go to Control Panel -> Administrative Tools -> Microsoft .NET Framework 1.1 Configuration. Click the Assembly Cache item on the left, then click the "Add an Assembly to the Assembly Cache" link and add the Cassini.dll from your Cassini folder.
 
