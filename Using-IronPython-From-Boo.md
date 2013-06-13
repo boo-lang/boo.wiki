@@ -1,7 +1,9 @@
+Added by dholton dholton
+
 If you are more familiar with the python standard classes and objects, such as strings and dictionaries, you can use them via IronPython.
 
 In your boo project, add a reference to the IronPython.dll included with IronPython, and then you can use code like this:
-
+```boo
 import IronPython.Objects //for Dict, Str
 import IronPython.Modules.__builtin__ //for eval
 
@@ -31,9 +33,9 @@ try:
 	print "result of \"${pythonsrc}\" is:", result, "(type:", result.GetType(), ")"
 except e:
 	print "Error:", e.Message
-
+```
 Running full python scripts is not working:
-
+```boo
 import IronPython.Objects //for Dict, Str
 import IronPython.Modules //sys
 import IronPython.Modules.__builtin__ //for eval
@@ -54,4 +56,4 @@ p = Parser.fromString(pythonsrc)
 stmt = p.parseStmt()
 code as FrameCode = SnippetMaker.generate(stmt, "input")
 code.Run(topframe)
-
+```
