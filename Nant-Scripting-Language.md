@@ -2,22 +2,22 @@ Added by Rodrigo B. de Oliveira
 
 This example shows how to use boo to enrich your nant build files.  
 boo includes some [nant tasks](https://github.com/bamboo/boo/wiki/Nant-Tasks), more specifically, the boo task allows you to embed boo code directly into your nant build files. The nice thing is that the code has access to the entire nant object model through the Project reference.
-Hello, world!
-
+### Hello, world!
+```boo
 <boo>
 print("Hello from boo task!")
 print("Framework directory: $(Project.TargetFramework.FrameworkAssemblyDirectory)")
 </boo>
-
-Printing all the properties
-
+```
+### Printing all the properties
+```boo
 <boo>
 for p as System.Collections.DictionaryEntry in Project.Properties:
    print("$(p.Key): $(p.Value)")
 </boo>
-
-Creating a .resources file with an image list
-
+```
+### Creating a .resources file with an image list
+```boo
 <target name="create-resources" depends="init">
 
    <boo>
@@ -53,4 +53,4 @@ Creating a .resources file with an image list
    </boo>
 
 </target>
-
+```
