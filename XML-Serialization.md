@@ -1,8 +1,8 @@
-Here is an example based on the Advanced Tutorial, Learning Boo Kung-Fu.
+by dholton dholton
 
-
+Here is an example based on the [Advanced Tutorial, Learning Boo Kung-Fu](https://github.com/bamboo/boo/wiki/Advanced-Tutorial,-Learning-Boo-Kung-Fu).  
 Note, you have to compile this to an exe and then run it. It won't work in booi, because types in dynamically generated assemblies can't be serialized apparently.
-
+```boo
 import System.Xml from System.Xml
 import System.Drawing from System.Drawing
 import System.ComponentModel
@@ -81,17 +81,15 @@ print "\nDESERIALIZED EXAMPLE:"
 print newninja
 
 For more info on XML Serialization in .NET and Mono, see these tutorials:
-
-    Introducing XML Serialization
-    XML Serialization in C#
-    XML Serialization in the .NET Framework
-    How to Serialize a Hashtable (and a Date).
+* [Introducing XML Serialization](http://msdn.microsoft.com/en-us/library/182eeyhh%28v=VS.100%29.aspx)
+* [XML Serialization in C#](http://dotnet.dzone.com/articles/serializing-and-deserializing)
+* [XML Serialization in the .NET Framework](http://msdn.microsoft.com/en-us/library/ms950721.aspx)
+* [How to Serialize a Hashtable](http://blogs.msdn.com/b/adam/archive/2010/09/10/how-to-serialize-a-dictionary-or-hashtable-in-c.aspx).
     (you can serialize a hashtable using binary instead of xml, see below)
-
-Non-XML (Binary) Serialization
-
+```
+### Non-XML (Binary) Serialization
 This is useful when you really just want to store and retrieve an object like a dictionary/hashtable, and you don't need to use XML.
-
+```boo
 import System.IO
 import System.Runtime.Serialization.Formatters.Binary
 
@@ -132,8 +130,9 @@ savetofile(d, filename)
 d3 as Hash = loadfromfile(filename)
 for key in d3.Keys:
 	print key, ":", d3[key]
+```
 
 See also:
 
     Encrypt a String for ideas about how you might serialize to a CryptoStream
-    Encrypting data in network connections
+    [Encrypting data in network connections](http://www2.sys-con.com/itsg/virtualcd/dotnet/archives/0106/blum/index.html)
