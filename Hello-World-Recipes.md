@@ -1,11 +1,11 @@
 Added by Rodrigo B. de Oliveira
-### How many ways can you say Hello World?
+## How many ways can you say Hello World?
 This example shows console, WinForms and Gtk versions of "Hello, world!".
-**Console**
+### Console
 ```boo
 print "Hello, world!"
 ```
-**WinForms**
+### WinForms
 ```boo
 import System.Windows.Forms
 
@@ -14,7 +14,7 @@ f.Controls.Add(Button(Text: "Click Me!", Dock: DockStyle.Fill))
 
 Application.Run(f)
 ```
-**Gtk#**
+### Gtk#
 ```boo
 import Gtk from "gtk-sharp"
 
