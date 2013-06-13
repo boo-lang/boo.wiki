@@ -9,26 +9,22 @@ Compiles boo programs.
 <tr><td> pipeline </td><td> AssemblyQualifiedName for the CompilerPipeline type to use. Optional. </td></tr>
 <tr><td> tracelevel </td><td> Enables compiler tracing, useful for debugging the compiler, one of: Off, Error, Warning, Info, Verbose. Optional. Default: **Off**. </td></tr>
 </table>
-
-Nested elements
-
-<sources>: source files.
-
-<references>: assembly references.
-
-<resources>: embedded resources.
-Examples
-Compiling a library
-
+### Nested elements
+* <sources>: source files.
+* <references>: assembly references.
+* <resources>: embedded resources.
+### Examples
+**Compiling a library**
+```
 <booc target="library"
          output="build/StyleChecker.dll">
    <sources basedir=".">
       <includes name="StyleChecker.boo" />
    </sources>
 </booc>
-
-Using a different pipeline
-
+```
+**Using a different pipeline**
+```
 <booc target="exe"
          output="build/Example.exe"
          pipeline="StyleChecker.StyleCheckerPipeline, StyleChecker">
@@ -36,9 +32,9 @@ Using a different pipeline
       <includes name="Example.boo" />
    </sources>
 </booc>
-
-Tracing
-
+```
+**Tracing**
+```
 <booc
          target="exe"
          output="build/booi.exe"
@@ -48,13 +44,10 @@ Tracing
       <include name="*.boo" />
    </sources>
 </booc>
-
-<boo>
-
+```
+## <boo>
 Runs embedded boo programs.
-Parameters
-
+### Parameters
 None.
-Nested elements
-
+### Nested elements
 None.
