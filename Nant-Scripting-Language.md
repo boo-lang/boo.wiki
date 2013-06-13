@@ -1,9 +1,6 @@
-This example
+Added by Rodrigo B. de Oliveira
 
-shows how to use boo to enrich your nant build files
-
-.
-
+This example shows how to use boo to enrich your nant build files.  
 boo includes some nant taks, more specifically, the boo task allows you to embed boo code directly into your nant build files. The nice thing is that the code has access to the entire nant object model through the Project reference.
 Hello, world!
 
