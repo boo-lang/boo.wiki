@@ -14,6 +14,7 @@ Compiles boo programs.
 * \<sources>: source files.
 * \<references>: assembly references.
 * \<resources>: embedded resources.
+
 ### Examples
 **Compiling a library**
 ```
