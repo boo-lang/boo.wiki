@@ -12,32 +12,3 @@ For general information about learning to use relational databases in .NET and M
 * SQLite Database — SQLite is a small database engine that has become very popular.
 
 You can also store objects to a file using simple serialization (with or without using XML).
-LikeBe the first to like this
-Labels
-
-    None
-    Edit Labels
-
-8 Child Pages
-Page: Bamboo Prevalence Page: db4objects Page: Firebird Database Page: Gentle.NET ORM Page: NHibernate Page: Oracle Page: PostgreSQL Page: SQLite Database
-1 Comment
-Hide/Show Comments
-
-    User icon: tonyaswanson23
-
-    May 17, 2010
-    Tonya Swanson
-
-    Cars and houses are expensive and not everyone is able to buy it. But, <a href="http://lowest-rate-loans.com/topics/mortgage-loans">www.lowest-rate-loans.com</a> was invented to support different people in such kind of hard situations.
-        Permalink
-        Like
-
-User icon: Add a picture of yourself
-Write a comment…
-
-Powered by a free Atlassian Confluence Open Source Project License granted to Codehaus. Evaluate Confluence today.
-
-    Powered by Atlassian Confluence 4.2.2, the Enterprise Wiki
-     ·  Report a bug
-     ·  Atlassian News
-
