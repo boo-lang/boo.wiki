@@ -79,7 +79,7 @@ newninja as Ninja = s.Deserialize( reader )
 reader.Close()
 print "\nDESERIALIZED EXAMPLE:"
 print newninja
-
+```
 For more info on XML Serialization in .NET and Mono, see these tutorials:
 * [Introducing XML Serialization](http://msdn.microsoft.com/en-us/library/182eeyhh%28v=VS.100%29.aspx)
 * [XML Serialization in C#](http://dotnet.dzone.com/articles/serializing-and-deserializing)
