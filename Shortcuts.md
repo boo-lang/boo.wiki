@@ -4,7 +4,7 @@ Added by Bryan Kelly
 * Compatibility
 * Getting Boo Version
 * Merge Boo.Lang.dll into your exe or dll
-* Nant Scripting Language
+* [Nant Scripting Language](https://github.com/bamboo/boo/wiki/Nant-Scripting-Language)
 
 User icon: Add a picture of yourself
 Write a comment…
