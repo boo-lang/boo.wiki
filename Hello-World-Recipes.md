@@ -1,21 +1,21 @@
-How many ways can you say Hello World?
-
+Added by Rodrigo B. de Oliveira
+### How many ways can you say Hello World?
 This example shows console, WinForms and Gtk versions of "Hello, world!".
-Console
-
+**Console**
+```boo
 print "Hello, world!"
-
-WinForms
-
+```
+**WinForms**
+```boo
 import System.Windows.Forms
 
 f = Form(Text: "Hello, boo!")
 f.Controls.Add(Button(Text: "Click Me!", Dock: DockStyle.Fill))
 
 Application.Run(f)
-
-Gtk#
-
+```
+**Gtk#**
+```boo
 import Gtk from "gtk-sharp"
 
 Application.Init()
@@ -31,4 +31,4 @@ window.DeleteEvent += def():
 window.Add(Button("Click Me!"))
 window.ShowAll()
 Application.Run()
-
+```
