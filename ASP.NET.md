@@ -38,7 +38,7 @@ Then type "nant" on the command line to compile it and "nant run" to run it.
 
 * Alternatively, if you install the "Open Command Window Here" powertoy from Microsoft, you can just right click the asp.net folder and select open command here.
 
-Press start in Cassini and then go to http://localhost:8088/   You should see this page:
+Press start in Cassini and then go to [http://localhost:8088](http://localhost:8088).   You should see this page:
 
 ![Directory Listing](http://docs.codehaus.org/download/attachments/19602/aspnet-screenshot1.jpg?version=1&modificationDate=1110242540134)
 
