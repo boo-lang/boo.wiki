@@ -6,6 +6,6 @@ by Bryan Kelly
 * [Martin Fowler's closure examples in boo](https://github.com/bamboo/boo/wiki/Martin-Fowler%27s-closure-examples-in-boo)
 * [Multimethods in boo](https://github.com/bamboo/boo/wiki/Multimethods-in-boo)
 * [Ninety-Nine Bottles of Beer](https://github.com/bamboo/boo/wiki/Ninety-Nine-Bottles-of-Beer)
-* Self-reference a callable constructor argument
+* [Self-reference a callable constructor argument](https://github.com/bamboo/boo/wiki/Self-reference-a-callable-constructor-argument)
 * Treat Parameter as Sequence
 * [XML Serialization](https://github.com/bamboo/boo/wiki/XML-Serialization)
