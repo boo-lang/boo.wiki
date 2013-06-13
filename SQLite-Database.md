@@ -1,19 +1,18 @@
-SQLite is a small database engine that has become very popular.
+by dholton dholton
 
+[SQLite](http://www.sqlite.org/) is a small database engine that has become very popular.
 The database is stored as a local file, and you can embed the SQLite engine with your app using one of the libraries below.
 Here are three different libraries you can use to access SQLite databases from .NET or Mono:
+* Mono includes a [SQLite interface](http://www.go-mono.com/sqlite.html), but it does not yet support ADO.NET's DataAdapter class.
+* The [SQLite.NET](https://github.com/praeclarum/sqlite-net) wrapper works with Windows .NET, however it does not follow the standard ADO.NET api.
+* (recommended) The [Finisar ADO.NET Provider for SQLite](http://sourceforge.net/projects/adodotnetsqlite) complies with the [ADO.NET](https://github.com/bamboo/boo/wiki/ADO.NET) API.
 
-    Mono includes a SQLite interface, but it does not yet support ADO.NET's DataAdapter class.
+See [this tutorial](http://www.eggheadcafe.com/articles/20040714.asp) on using SQLite from a .NET app.
 
-    The SQLite.NET wrapper works with Windows .NET, however it does not follow the standard ADO.NET api.
-
-    (recommended) The Finisar ADO.NET Provider for SQLite complies with the ADO.NET API.
-
-See this tutorial on using SQLite from a .NET app.
-Sample Code
+**Sample Code**
 
 Here is a sample using Mono's SQLite interface. It is a boo port of the Mono SQLite test case. Note, this code has not been tested, it may contain syntax errors. It is for illustration purposes only. Also, the DataAdapter section at the bottom will not work anyway.
-
+```boo
 //Sqlite example (DataAdapter part doesn't work)
 //Requires Mono.Data.SqliteClient.dll which is included with Mono.
 
@@ -70,4 +69,4 @@ for myTable as DataTable in dataset.Tables:
 		dbcmd.Dispose()
 		dbcon.Close()
 		print 'Done.'
-
+```
