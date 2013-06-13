@@ -1,9 +1,7 @@
-Below are
+Added by Bill Wood
 
-boo versions of the examples in Martin Fowler's blog on closures
-
-:
-
+Below are [boo](https://github.com/bamboo/boo/wiki) versions of the examples in Martin Fowler's [blog on closures](http://martinfowler.com/bliki/Closure.html):
+```boo
 class emp:
 	public isManager = false
 	public name = ""
@@ -29,4 +27,4 @@ highPaid2 = paidMore(150)
 john = emp(name: "John")
 john.salary = 200
 print highPaid2(john)
-
+```
