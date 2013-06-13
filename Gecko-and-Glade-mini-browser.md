@@ -1,29 +1,28 @@
-Mini browser in less than 100 lines
-
-Mini browser in less than 100 lines
-
+Added by Eli Yukelzon
+### Mini browser in less than 100 lines
 In this example we'll use Glade# to construct the GUI of the application, and then use Gecko# to add the actual browser component.
 
-To make Gecko# application run and detect Mozilla's libraries, you have to make sure that MOZILLA_FIVE_HOME directory is in the LD_LIBARY_PATH
-First step - Create GUI in Glade
+![Notice](http://docs.codehaus.org/images/icons/emoticons/information.png) **Notice**  
+* **To make Gecko# application run and detect Mozilla's libraries, you have to make sure that MOZILLA_FIVE_HOME directory is in the LD_LIBARY_PATH**
+### First step - Create GUI in Glade
 
 The design of the GUI is entirely up to you, all you need is a few buttons for basic actions, like Back,Forward,Refresh and etc, and a placeholder for Mozilla's Webcontrol.
 For each button prepare a Clicked signals, and write down their names. We'll write handlers for them later on.
 
 You can find my Glade generated at the end of the article.
-Second step - Write the code
+### Second step - Write the code
 
 Basic idea of constructing Glade application is as follows:
 
-    create a class
-    on it's constructor:
-        call Application.Init()
-        loads the GUI xml, and connects it's signals to handlers in the code
-        add any additional controls if needed
-        call Application.Run()
+1. create a class
+1. on it's constructor:
+* * call Application.Init()
+* * loads the GUI xml, and connects it's signals to handlers in the code
+* * add any additional controls if needed
+* * call Application.Run()
 
 So, here's the code:
-
+```boo
 # Simple Mozilla base Browser - booRowser
 # by Eli Yukelzon <reflog@gmail.com>
 # Based on examples from MonoDoc
@@ -112,9 +111,9 @@ public class GladeApp:
 
 # construct a glade class
 GladeApp ([])
-
+```
 And here's the Glade-generated GUI file:
-
+```boo
 <?xml version="1.0" standalone="no"?> <!--*- mode: xml -*-->
 <!DOCTYPE glade-interface SYSTEM "http://glade.gnome.org/glade-2.0.dtd">
 
@@ -322,19 +321,18 @@ And here's the Glade-generated GUI file:
 </widget>
 
 </glade-interface>
-
-Step three: Running
+```
+### Step three: Running
 
 Since, we've specified the list of assemblies that need to be referenced in the import section, all the is left now is to run the application:
-
+```boo
 mono booi.exe browser.boo 
-
+```
 Or even compile it into executable, and then run it:
-
- 
+```boo 
 mono booc.exe browser.boo 
 mono browser.exe
-
+```
 That's it! Have fun boo-ing!
 
 Eli Yukelzon
