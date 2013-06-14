@@ -3,7 +3,7 @@ Added by dholton dholton
 See the [Async attribute](https://github.com/bamboo/boo/tree/master/examples/attributes/Async) in the examples folder included with boo.
 
 Below is an updated version of this attribute that could be included with Boo.Lang.Useful:
-``boo
+```boo
 #region license
 // Copyright (c) 2005, Sorin Ionescu
 // All rights reserved.
