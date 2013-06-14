@@ -1,7 +1,9 @@
-For a good discussion on coding conventions in general take a look at this page.
+Added by Rodrigo B. de Oliveira
+
+For a good discussion on coding conventions in general take a look at [this page](http://c2.com/cgi/wiki?CodingConvention).
 
 The following conventions must be followed by any code committed to our repository (which also means that the source files already in the repository do serve as good examples).
-Naming
+### Naming
 
 Type, method and property names use Pascal case. Interface names are prefixed with a capital I as in IAstAttribute.
 
