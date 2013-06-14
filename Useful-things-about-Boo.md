@@ -1,29 +1,30 @@
-Boo.Lang.Useful - an assembly rife with things beautiful and useful yet not quite core to the Boo language. Welcome to this introductory guide, where we will plumb its murky depths in search of adventure on the high seas and delicious pirate treasures.
-What's so Useful about this Useful assembly?!
+Added by betson betson
 
+Boo.Lang.Useful - an assembly rife with things beautiful and useful yet not quite core to the Boo language. Welcome to this introductory guide, where we will plumb its murky depths in search of adventure on the high seas and delicious pirate treasures.
+### What's so Useful about this Useful assembly?!
 Boo.Lang.Useful is meant for user contributions to Boo in Boo - sometimes you have a really good idea for a great addition to Boo, but it just isn't "core" for the language. Enter, Boo.Lang.Useful: an assembly based primarily of user contributions for stuff that is extremely helpful but not quite core. If you want to contribute, please go to JIRA and open a new issue in the "Boo.Lang.Useful" component, and attach a patch for your component. Please follow the Coding Conventions page for submissions.
 
 Here are some of the out-standing features already available ...
-Useful.IO
-TextFile (class)
-Summary
+### Useful.IO
+### TextFile (class)
+**Summary**
 
 This class is used as a quick and dirty to enumerate through the lines in a text file as if it were any other object that implemented the IEnumerable interface. It is useful for quickly grokking information in newline-delimited (\n, or \r\n) formats. It is also useful for editing a file's contents with a short, sweet, and simple API.
 
 The static methods ReadFile() and WriteFile() are used to respectively read the entire contents of a file to a string, and write the contents of a string to a file.
-Example:
+**Example:**
 
 text.txt
-
+```
 Hello, world!
 How are you today?
 
 Not well, eh? Well, that's a shame.
 
 Get well soon.
-
+```
 textReader.boo
-
+```boo
 """ Prints (x2):
 Hello, world!
 How are you today?
@@ -40,8 +41,8 @@ for line in TextFile("text.txt"):
 contents = TextFile.ReadFile("text.txt")
 print contents
 TextFile.WriteFile("text-newfile.txt", contents)
-
-forEachFileIn (function)
+```
+### forEachFileIn (function)
 Summary
 
 eachFile accepts two parameters: a string containing a directory that will act as root, and a function that will be executed for each file in the root directory and all of the root directory's subdirectories. This function is recursive.
