@@ -30,7 +30,9 @@ average 5x improvement that psyco tends to bring (Python 2.3)
 The C++ version, compiled under Visual Studio .Net 2003 for the Win32 runtime, is no faster than boo and much slower than C# 2.0, raising the question of what optimizations Microsoft has applied in .Net 2.0?
 
 The benchmark code is reproduced below for [boo][booCode], C#, C++, Java, and Python. Run the benchmark with the command line "mbtest 1500 1000". 1500 is the height and width of a square of Mandelbrot pixels to calculate, 1000 is the number of iterations to run on each pixel before giving up and assigning a color of 0.
+
 [booCode]: https://github.com/bamboo/boo/wiki/Boo-double-precision-benchmark/
+**boo version**
 ```boo
 /*
  * boo version - Mandelbrot Benchmark by Bill Wood
@@ -84,7 +86,8 @@ def main(argv as (string)):
 
 main(argv)
 ```
-
+**C# version**
+```
 /*
  * C# version - Mandelbrot Benchmark by Bill Wood
  */
@@ -142,7 +145,10 @@ namespace MBTest
             }
         }
 }
+```
 
+**Java version**
+```java
 /*
  * Java version - Mandelbrot Benchmark by Bill Wood
  */
@@ -195,7 +201,10 @@ public class mbtest {
     }
 
 }
+```
 
+**Python version**
+```python
 """
   Python version - Mandelbrot benchmark by Bill Wood
 
@@ -250,7 +259,10 @@ def Main():
 Main()
 
 #include "stdafx.h"
+```
 
+**C++ version**
+```C++
 /*
  *  C++ version - Mandelbrot benchmark by Bill Wood
  */
@@ -303,4 +315,4 @@ int _tmain(int argc, _TCHAR* argv[])
 //  for (ix = 0; ix < size; ix++)
 //    printf("%d ", buf[ix]);
 }
-
+```
