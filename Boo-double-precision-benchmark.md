@@ -1,80 +1,21 @@
+Added by Bill Wood
+
 This is a comparative double precision benchmark in C#, C++, Java, Python, and Boo.
 
 It computes a piece of the Mandelbrot set. The times to complete the benchmark on a 1.7GHz Pentium M IBM T41p running Windows XP Professional SP1:
-
-Language / runtime
-	
-
-Normalized time
-	
-
-Actual time (secs)
-
-Visual C# 2005 Express beta / .Net 2.0 beta
-	
-
-.64
-	
-
-6.44
-
-boo 0.4.5 / .Net 2.0 beta
-	
-
-.64
-	
-
-6.44 (star)
-
-Visual C++ 2005 Express beta / Win32
-	
-
-.66
-	
-
-6.68 (star)
-
-Visual Studio .Net 2003 C++ / Win32
-	
-
-1
-	
-
-10.12 (approx)
-
-boo 0.4.3 / .Net 1.1
-	
-
-1
-	
-
-10.12
-
-SharpDevelop C# / .Net 1.1
-	
-
-1.03
-	
-
-10.43
-
-Sun Java 1.4.1_01
-	
-
-1.22
-	
-
-12.3 (approx)
-
-ActivePython 2.3.2
-	
-
-89.31
-	
-
-903.79
-
-(star) - Benchmark values extrapolated from normalized times.
+<table>
+<th><td> Language / runtime </td><td> Normalized time </td><td> Actual time (secs) </td></th>
+<tr><td> Visual C# 2005 Express beta / .Net 2.0 betae </td><td> .64e </td><td> 6.44 </td></tr>
+<tr><td> boo 0.4.5 / .Net 2.0 beta </td><td> .64 </td><td> 6.44![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) </td></tr>
+<tr><td> Visual C++ 2005 Express beta / Win32 </td><td> .66 </td><td> 6.68![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) </td></tr>
+<tr><td> Visual Studio .Net 2003 C++ / Win32 </td><td> 1 </td><td> 10.12 (approx) </td></tr>
+<tr><td> boo 0.4.3 / .Net 1.1 </td><td> 1 </td><td> 10.12 </td></tr>
+<tr><td> SharpDevelop C# / .Net 1.1 </td><td> 1.03 </td><td> 10.43 </td></tr>
+<tr><td> Sun Java 1.4.1_01 </td><td> 1.22 </td><td> 12.3 (approx) </td></tr>
+<tr><td> 
+ActivePython 2.3.2 </td><td> 89.31 </td><td> 903.79 </td></tr>
+<table>
+![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) - Benchmark values extrapolated from normalized times.
 
 Boo's static typing speeds it up dramatically over Python. Avery Andrews at Australian National University reports a 5x Python speedup using psyco:
 
