@@ -94,6 +94,7 @@ The Singleton attribute automates the implementation of the Singleton design pat
 If you want to initalize certain objects, create a parameter-less constructor (this will be made protected and will be called by the Singleton attribute).
 
 For more information about the singleton design pattern, check out [this article](http://msdn.microsoft.com/en-us/library/ee817670.aspx).
+
 **Example.**
 ```boo
 /*
