@@ -1,3 +1,6 @@
+Added by dholton dholton
+
+```boo
 #region license
 // Copyright (c) 2005, Sorin Ionescu
 // All rights reserved.
@@ -151,4 +154,4 @@ Implements the singleton pattern for a class.
 				Expression: _instance.CloneNode()))
 		
 		_singletonType.Members.Add(instanceProperty)
-
+```
