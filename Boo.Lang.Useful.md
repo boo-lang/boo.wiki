@@ -8,7 +8,7 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 ### Boo.Lang.Useful.Attributes
 * AsyncMethodAttribute
 * DisposableAttribute
-* SingletonAttribute
+* [SingletonAttribute](https://github.com/bamboo/boo/wiki/SingletonAttribute)
 * Implements? - delegates implementation of an interface to a class field instance.
 
 Boo.Lang.Useful.Macros
