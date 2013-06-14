@@ -1,9 +1,11 @@
-This benchmark shows the relative speed of a large property array vs field array vs indexer array. The benchmark uses this "timer" macro.
+Added by Bill Wood
+
+This benchmark shows the relative speed of a large property array vs field array vs indexer array. The benchmark uses this ["timer" macro](http://jira.codehaus.org/browse/BOO-170).
 
 The benchmark has since been updated to include tests of lists as well as rawArrayIndexing.
 
 It now shows there is little difference between accessing array fields or properties or indexed members, but you can get a dramatic speedup if you use the rawArrayIndexing macro. However, rawArrayIndexing does not speed up accessing members of a list because the Boo.Lang.List class normalizes the index value on its own.
-
+```boo
 [System.Reflection.DefaultMember("h")]
 class Y:
 	private _size = 10000000
@@ -116,9 +118,9 @@ timer "Overall elapsed time: ":
 				x[i] = x[i-1]
 				++i
 	print
-
+```
 The output I got: (I compiled to exe first and then ran it)
-
+```
 First raw array indexing is only used in the class's default member:
 Property a:		00:00:02.2187500
 Array _a:		00:00:02.2031250
@@ -132,4 +134,4 @@ List _l:		00:00:02.4218750
 Default member h:	00:00:00.1250000
 
 Overall elapsed time: 00:00:09.8750000
-
+```
