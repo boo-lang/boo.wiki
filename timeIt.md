@@ -1,4 +1,6 @@
-The timeBlock macro times how long it takes to execute a block of code.
+Added by Sorin Ionescu
+
+### The timeBlock macro times how long it takes to execute a block of code.
 
 See the Boo benchmarks page for examples using this macro.
 
