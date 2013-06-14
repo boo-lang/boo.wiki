@@ -58,6 +58,7 @@ forEachFileIn("""C:\My Documents\Valuable Documents\""", { fileName as string | 
 **Summary**
 
 listFiles returns an enumerable object, a list of strings that represent filenames in the root directory and every subdirectory specified by the parameter. It is a recursive function.
+
 **Example**
 ```boo
 import Useful.IO
