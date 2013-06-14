@@ -6,17 +6,16 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 
 [Useful things about Boo](https://github.com/bamboo/boo/wiki/Useful-things-about-Boo) contains documentation on members present in the assembly.
 ### Boo.Lang.Useful.Attributes
-* AsyncMethodAttribute
+* [AsyncMethodAttribute](https://github.com/bamboo/boo/wiki/AsyncMethodAttribute)
 * [DisposableAttribute](https://github.com/bamboo/boo/wiki/DisposableAttribute)
 * [SingletonAttribute](https://github.com/bamboo/boo/wiki/SingletonAttribute)
 * Implements? - delegates implementation of an interface to a class field instance.
 
-Boo.Lang.Useful.Macros
-
-    fireAndForget - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
-    performTransaction - in the examples folder
-    timeIt - used to time how long a section of code takes.
-    with - in the examples folder included with boo
+### Boo.Lang.Useful.Macros
+* fireAndForget - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
+* performTransaction - in the examples folder
+* timeIt - used to time how long a section of code takes.
+* with - in the examples folder included with boo
 
 Compiler Steps & Pipelines
 
