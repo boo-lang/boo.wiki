@@ -7,7 +7,7 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 [Useful things about Boo](https://github.com/bamboo/boo/wiki/Useful-things-about-Boo) contains documentation on members present in the assembly.
 ### Boo.Lang.Useful.Attributes
 * AsyncMethodAttribute
-* DisposableAttribute
+* [DisposableAttribute](https://github.com/bamboo/boo/wiki/DisposableAttribute)
 * [SingletonAttribute](https://github.com/bamboo/boo/wiki/SingletonAttribute)
 * Implements? - delegates implementation of an interface to a class field instance.
 
