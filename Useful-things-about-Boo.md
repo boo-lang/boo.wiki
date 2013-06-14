@@ -83,7 +83,7 @@ contents = walk("""C:\My Documents\Valuable Documents""")
 #The output is, 'The current directory is C:\My Documents\Valuable Documents\, there are 1 subdirectories and 666 files in this directory.
 for root as string, subs as (string), files as (string) in contents:
     print "The current directory is $root. There are $(len(subs)) subdirectories and $(len(files)) files in this directory."
-
+```
 ## Useful.Attributes
 ### Singleton (attribute)
 
