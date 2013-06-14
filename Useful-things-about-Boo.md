@@ -42,6 +42,7 @@ contents = TextFile.ReadFile("text.txt")
 print contents
 TextFile.WriteFile("text-newfile.txt", contents)
 ```
+
 ### forEachFileIn (function)
 **Summary**
 
@@ -52,6 +53,7 @@ import Useful.IO
 #The output will be, 'C:\My Documents\Valuable Documents\foo.txt'
 forEachFileIn("""C:\My Documents\Valuable Documents\""", { fileName as string | print fileName })
 ```
+
 ### listFiles (function)
 **Summary**
 
@@ -65,6 +67,7 @@ files = listFiles("""C:\My Documents\Valuable Documents""")
 for f in files:
     print f
 ```
+
 ### walk (function)
 
 **Summary**
