@@ -5,30 +5,30 @@ For a good discussion on coding conventions in general take a look at [this page
 The following conventions must be followed by any code committed to our repository (which also means that the source files already in the repository do serve as good examples).
 ### Naming
 
-Type, method and property names use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case). Interface names are prefixed with a capital I as in IAstAttribute.
+Type, method and property names use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case). Interface names are prefixed with a capital **I** as in **IAstAttribute**.
 
 Public field names also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
-Non public field names use Camel case prefixed by an underscore character (_) as in _assemblyReferences.
+Non public field names use [Camel case](https://github.com/bamboo/boo/wiki/Camel-case) prefixed by an underscore character (_) as in **_assemblyReferences**.
 
-    (info) const/readonly/final non public fields might also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
+* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) const/readonly/final non public fields might also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
-Local variable (including parameter) names use Camel case.
+Local variable (including parameter) names use [Camel case](https://github.com/bamboo/boo/wiki/Camel-case).
 
-    (info) Module and private method names might also use Camel case.
+* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) Module and private method names might also use [Camel case](https://github.com/bamboo/boo/wiki/Camel-case).
 
-Indentation
+### Indentation
 
-Tabs are used for indentation not spaces.
+**Tabs** are used for indentation not spaces.
 
 A new block increments the indentation level by 1.
-Braces placement (C#)
+### Braces placement (C#)
 
 Braces are always placed in their own line and at the same level of indentation of the previous line.
 
 Single line blocks are always delimited by braces.
-C# Example
-
+### C# Example
+```
 namespace Boo.Lang
 {
     using System;
@@ -80,9 +80,9 @@ namespace Boo.Lang
         // ...
     }
 }
-
-boo example
-
+```
+### boo example
+```boo
 class BooEditor(ScrolledWindow):
 
     static _booSourceLanguage = SourceLanguagesManager().GetLanguageFromMimeType("text/x-boo")
@@ -117,4 +117,4 @@ class BooEditor(ScrolledWindow):
         TextFile.WriteFile(fname, _buffer.Text)
         _fname = fname
         _buffer.Modified = false
-
+```
