@@ -1,3 +1,6 @@
+Added by Sorin Ionescu
+
+```boo
 #region license
 // Copyright (c) 2005, Sorin Ionescu
 // All rights reserved.
@@ -422,4 +425,4 @@ Implements the IDisposable pattern for a type.
 			
 			else:
 				_disposableType.Members.Add(member)
-
+```
