@@ -18,7 +18,7 @@ ActivePython 2.3.2 </td><td> 89.31 </td><td> 903.79 </td></tr>
 ![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) - Benchmark values extrapolated from normalized times.
 
 Boo's static typing speeds it up dramatically over Python. Avery Andrews at Australian National University reports a 5x Python speedup using psyco:
-
+```boo
 Using psyco:
 
 import psyco
@@ -26,11 +26,12 @@ psyco.fill()
 
 brings the 512 1000 case from 143.5 down to 27, pretty close to the
 average 5x improvement that psyco tends to bring (Python 2.3)
-
+```
 The C++ version, compiled under Visual Studio .Net 2003 for the Win32 runtime, is no faster than boo and much slower than C# 2.0, raising the question of what optimizations Microsoft has applied in .Net 2.0?
 
-The benchmark code is reproduced below for boo, C#, C++, Java, and Python. Run the benchmark with the command line "mbtest 1500 1000". 1500 is the height and width of a square of Mandelbrot pixels to calculate, 1000 is the number of iterations to run on each pixel before giving up and assigning a color of 0.
-
+The benchmark code is reproduced below for [boo][boo], C#, C++, Java, and Python. Run the benchmark with the command line "mbtest 1500 1000". 1500 is the height and width of a square of Mandelbrot pixels to calculate, 1000 is the number of iterations to run on each pixel before giving up and assigning a color of 0.
+[boo]: https://github.com/bamboo/boo/wiki/Boo-double-precision-benchmark/_edit
+```boo
 /*
  * boo version - Mandelbrot Benchmark by Bill Wood
  */
@@ -82,6 +83,7 @@ def main(argv as (string)):
 #        print(i)
 
 main(argv)
+```
 
 /*
  * C# version - Mandelbrot Benchmark by Bill Wood
