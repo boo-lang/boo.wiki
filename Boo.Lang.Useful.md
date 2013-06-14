@@ -1,4 +1,6 @@
-A todo/wish list for stuff to include in Boo.Lang.Useful.dll - a library of helper classes and functions for boo users.
+Added by dholton dholton,
+
+**A todo/wish list for stuff to include in Boo.Lang.Useful.dll - a library of helper classes and functions for boo users**.
 
 All the code in Boo.Lang.Useful would be in boo, not C#.
 
