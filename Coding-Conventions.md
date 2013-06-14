@@ -9,7 +9,7 @@ Type, method and property names use [Pascal case](https://github.com/bamboo/boo/
 
 Public field names also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
-Non public field names use [Camel case](https://github.com/bamboo/boo/wiki/Camel-case) prefixed by an underscore character (**_**) as in **_assemblyReferences**.
+Non public field names use [Camel case](https://github.com/bamboo/boo/wiki/Camel-case) prefixed by an underscore character (_) as in **_assemblyReferences**.
 
 * ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) const/readonly/final non public fields might also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
