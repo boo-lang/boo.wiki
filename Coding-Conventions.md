@@ -5,13 +5,13 @@ For a good discussion on coding conventions in general take a look at [this page
 The following conventions must be followed by any code committed to our repository (which also means that the source files already in the repository do serve as good examples).
 ### Naming
 
-Type, method and property names use Pascal case. Interface names are prefixed with a capital I as in IAstAttribute.
+Type, method and property names use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case). Interface names are prefixed with a capital I as in IAstAttribute.
 
-Public field names also use Pascal case.
+Public field names also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
 Non public field names use Camel case prefixed by an underscore character (_) as in _assemblyReferences.
 
-    (info) const/readonly/final non public fields might also use Pascal case.
+    (info) const/readonly/final non public fields might also use [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case).
 
 Local variable (including parameter) names use Camel case.
 
