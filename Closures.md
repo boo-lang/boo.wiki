@@ -1,19 +1,24 @@
-Introduction
+Added by Rodrigo B. de Oliveira
 
-Martin Fowler has a good introduction to closures on his bliki.
-Syntax
+**Introduction**
+
+Martin Fowler has a [good introduction to closures](http://www.martinfowler.com/bliki/Closure.html) on his bliki.
+
+**Syntax**
 
 There are two syntaxes for closures: a block based syntax with syntactically significant whitespace and a braces based that ignores whitespace.
-Block based syntax
 
+**Block based syntax**
+```boo
 import System.Windows.Forms
 button = Button(Text: "Click me")
 button.Click += def ():
     print("$button was clicked!")
     print("and yes, this is just like any other block...")
+```
 
-Braces based
-
+**Braces based**
+```boo
 import System.Windows.Forms
 button1 = Button(Text: "Click me", Click: { print "clicked!" })
 button2 = Button(Text: "Me too!")
@@ -22,11 +27,12 @@ button2.Click += { print "$button2 was clicked!";
     print "that's why you need to use semicolons to include multiple statements...";
     print "but please, don't write code like this just because you can :)"
 }
+```
 
-Semantics
+**Semantics**
 
 Boo closures have have full access (to read and write) to their enclosing lexical environment. For Instance:
-
+```boo
 a = 0 # declare a new variable
 getter = { return a }
 setter = { value | a = value }
@@ -35,9 +41,10 @@ assert 0 == getter()
 setter(42)
 assert 42 == getter()
 assert 42 == a
+```
+The best source of information right now are the test cases for closures in the [tests/testcases/integration directory](https://github.com/bamboo/boo/tree/master/tests/testcases/integration).
 
-The best source of information right now are the test cases for closures in the tests/testcases/integration directory.
-Closures vs. Functions
+**Closures vs. Functions**
 
 See Functions As Objects.
 
