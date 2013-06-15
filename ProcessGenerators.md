@@ -1,10 +1,12 @@
-For example this code:
+Added by dholton dholton
 
+For example this code:
+```boo
 list = ("one", "two", "three")
 newlist = [item.ToUpper() for item as string in list]
-
+```
 is transformed into this:
-
+```boo
 [Boo.Lang.ModuleAttribute]
 public final transient class TempModule(System.Object):
 
@@ -64,5 +66,5 @@ public final transient class TempModule(System.Object):
 
 		public def constructor():
 			super()
-
+```
 So, thank Rodrigo for saving you all that typing (smile)
