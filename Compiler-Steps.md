@@ -28,7 +28,7 @@ The order of steps when you compile a script is like this:
 1. ExpandProperties
 1. StricterErrorChecking
 1. RemoveDeadCode
-1. NormalizeIterationStatements
+1. [NormalizeIterationStatements](https://github.com/bamboo/boo/wiki/NormalizeIterationStatements)
 1. ProcessSharedLocals
 1. ProcessClosures
 1. ProcessGenerators
