@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 Pipelines consist of a set of steps that the compiler passes the code through. The [source code for all the steps is here](https://github.com/bamboo/boo/tree/master/src/Boo.Lang.Compiler).
 
 The order of steps when you compile a script is like this:
