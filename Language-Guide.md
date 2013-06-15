@@ -1,8 +1,8 @@
 * Boo.Lang.Useful
-* Boo benchmarks
+* [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
 * Boo Compiler
 * Builtin Functions Summary
-* Casting Types
+* [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
 * [Classes](./Language-Guide:-Classes)
 * [Comments](./Language-Guide:-Comments)
 * [Data Types](./Language-Guide:-Data-Types)
