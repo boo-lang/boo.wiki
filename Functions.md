@@ -45,7 +45,8 @@ SpiceyMayo()
 [Closures](https://github.com/bamboo/boo/wiki/Closures) are also handy in a variety of other situations.
 
 There are also 3 special functions that can be used in classes. They are constructor, static constructor, and destructor. Each have no return type, modifiers, or attributes. Only the plain constructor takes parameters. Constructors are invoked when an instance is created. Static constructors are called only the first time the type is used. They should be used to initialize uninitialized static fields. Destructors perform commands when objects are freed.
-See also:
+
+### See also:
 
 [Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Events](https://github.com/bamboo/boo/wiki/Events)
 [Closures in Boo](https://github.com/bamboo/boo/wiki/Closures)
