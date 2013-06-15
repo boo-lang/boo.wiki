@@ -1,11 +1,13 @@
+Added by dholton dholton
+
 The ProcessMethodBodies step does a tremendous amount of work.
 
     One of the things it does is handle when you set properties by passing them to the constructor, using the builtin __eval__ function.
     Also adding an event handler (Click += OnClick) is transformed into a method call (add_Click(OnClick)).
-    Closures are duplicated into a regular method. These are processed more in later steps.
+    [Closures](https://github.com/bamboo/boo/wiki/Closures) are duplicated into a regular method. These are processed more in later steps.
 
 See this example:
-
+```boo
 import System.Windows.Forms from System.Windows.Forms
 
 [Boo.Lang.ModuleAttribute]
@@ -21,9 +23,9 @@ public final transient class TempModule(System.Object):
 
 	private def constructor():
 		pass
-
+```
 is transformed into:
-
+```boo
 import System.Windows.Forms from System.Windows.Forms
 
 [Boo.Lang.ModuleAttribute]
@@ -48,4 +50,4 @@ public final transient class TempModule(System.Object):
 	internal static def ___closure2() as System.Void:
 		Boo.Lang.Builtins.print(
                   "you clicked me ${(clickcount = (clickcount + 1))} times")
-
+```
