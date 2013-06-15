@@ -12,7 +12,7 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 * Implements? - delegates implementation of an interface to a class field instance.
 
 ### Boo.Lang.Useful.Macros
-* fireAndForget - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
+* [fireAndForget](https://github.com/bamboo/boo/wiki/fireAndForget) - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
 * performTransaction - in the examples folder
 * [timeIt](https://github.com/bamboo/boo/wiki/timeIt) - used to time how long a section of code takes.
 * with - in the examples folder included with boo
