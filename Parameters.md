@@ -1,24 +1,28 @@
 Added by dholton dholton
 
-### Parameters are the objects you can pass to [Functions](https://github.com/bamboo/boo/wiki/Functions), [Closures](https://github.com/bamboo/boo/wiki/Closures), or Callable Types which handle Events.
+### Parameters are the objects you can pass to [Functions](https://github.com/bamboo/boo/wiki/Functions), [Closures](https://github.com/bamboo/boo/wiki/Closures), or [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) which handle [Events](https://github.com/bamboo/boo/wiki/Events).
 
 A parameter is declared with a name, followed by "as", followed by the type: paramname as type. If there is no "as type", then the type is assumed to be type object.
-Examples
-Method/Function example
 
+### Examples
+
+**Method/Function example**
+```boo
 def mymethod(x as int, y as long):
         ...
+```
 
-Closure
-
+**Closure**
+```boo
 c = def(z):
          print z
 
 obj = "a string"
 c(obj)
+```
 
-Callable Type + Event
-
+**Callable Type + Event**
+```boo
 import System
 
 class Sandwich:
@@ -32,15 +36,15 @@ turkeyAndSwiss = Sandwich()
 turkeyAndSwiss.Eating += def(obj, sammich):
 	print "You're eating a $sammich! It must be good."
 turkeyAndSwiss.Eat()
-
-Variable number of parameters
+```
+### Variable number of parameters
 
 Boo allows you to call or declare methods that accept a variable (unknown) number of parameters.
 
 You add an asterix (*) before the parameter name to signify that it holds multiple parameter values. If there is no 'as type', the type is assumed to be an array of objects: (object). You can declare the type as any array type. For example (int) if your method only accepts int parameters.
 
 Here is an example:
-
+```boo
 def mymethod(x as int, *rest):
 	print "first arg:", x
 	for item in rest:
@@ -49,13 +53,14 @@ def mymethod(x as int, *rest):
 
 mymethod(1, "a", "b", "c")
 mymethod(2, 3, 4, 5, 6, 7)
-
+```
 Some boo builtins accept a variable number of parameters, like matrix() and ICallable.Call.
-ByRef parameters
+### ByRef parameters
 
 Add a "ref" keyword before the parameter name to make a parameter be passed by reference instead of by value. This allows you to change a variable's value outside of the context where it is being used. Some examples:
-Basic byref example:
 
+**Basic byref example:**
+```boo
 def dobyref(ref x as int):
         x = 4
 
@@ -63,11 +68,12 @@ x = 1
 print x //-->1
 dobyref(x)
 print x //-->4
+```
 
-DllImport example:
+**DllImport example:**
 
 Wrapping a native method that takes a parameter by reference.
-
+```boo
 import System.Windows.Forms from System.Windows.Forms
 import System.Drawing from System.Drawing
 import System.Runtime.InteropServices
@@ -91,5 +97,5 @@ b.Click += do:
 b.Location = Point(0,100)
 f.Controls.Add(b)
 Application.Run(f)
-
+```
 See also tests/testcases/integration/byref*.boo in the boo source distribution.
