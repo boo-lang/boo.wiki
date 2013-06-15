@@ -11,7 +11,7 @@ Benchmarks are shown for boo without operator overloading, boo with function cal
 <tr><td> boo - overloaded operators (class version) </td><td> 17-20 </td><td> 5.8 - 7 </td></tr>
 <tr><td> ActivePython 2.3.2 </td><td> 74 </td><td> 25.75 </td></tr>
 <tr><td> boo - duck operators </td><td> 189 </td><td> 66 </td></tr>
-/table>
+</table>
 
 At its best the class version is only marginally slower than the struct version. However, the variability of the class-based version was much higher, sometimes it took up to 7 seconds to run, presumably because garbage collection kicked in. 190,917,418 myNum objects were created while running the class-based version. Only 129,586 myNums were created while running the struct-based version. Its surprising how much overhead the struct "copy semantics" incurs - the struct version is 5 times slower than the function calls version.
 
