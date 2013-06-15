@@ -34,23 +34,26 @@ Now in our example we'll skip ahead to the [ProcessMethodBodiesWithDuckTyping](h
 
 In [ProcessMemberBodies.cs](https://github.com/bamboo/boo/blob/master/src/Boo.Lang.Compiler/Steps/ProcessMethodBodies.cs) the compiler visits the 2 simple reference expressions "m" and "x" in the OnReferenceExpression method.
 
-It retrieves the appropriate entity by calling the Resolve(name) method in NameResolutionService.cs
+It retrieves the appropriate entity by calling the Resolve(name) method in [NameResolutionService.cs](https://github.com/bamboo/boo/blob/master/src/Boo.Lang.Compiler/TypeSystem/Services/NameResolutionService.cs?source=cc)
 
 The name resolution service asks the type system service, does this name refer to a built-in primitive (like "int" or "date")? If yes, we know the entity type because we have a hashtable mapping primitive names to their corresponding entity types (which correspond to real .NET/Mono types like System.Int32 or System.DateTime).
 
-If no, then it starts a hierarchical search through each namespace context in which the referenceexpression is enclosed. Each namespace may have its own hashtable mapping names to entity types. Let's say the line of code is in the global namespace (actually that code will have been moved inside a "Main" method inside a module, see the IntroduceModuleClasses step). To resolve "m" and "x" it has to start with the global or module-level namespace.
-Back in the InitializeNameResolutionService step, a global namespace and module namespaces were created. When asked to resolve a name, these namespaces will search the external assembly references for a type matching that name, or the internal modules in your code for any types you have created yourself, like new classes.
+If no, then it starts a hierarchical search through each namespace context in which the referenceexpression is enclosed. Each namespace may have its own hashtable mapping names to entity types. Let's say the line of code is in the global namespace (actually that code will have been moved inside a "Main" method inside a module, see the [IntroduceModuleClasses](https://github.com/bamboo/boo/wiki/IntroduceModuleClasses) step). To resolve "m" and "x" it has to start with the global or module-level namespace.
+Back in the [InitializeNameResolutionService](https://github.com/bamboo/boo/wiki/InitializeNameResolutionService) step, a global namespace and module namespaces were created. When asked to resolve a name, these namespaces will search the external assembly references for a type matching that name, or the internal modules in your code for any types you have created yourself, like new classes.
 
 The "something" memberreferenceexpression is processed in the ProcessMemberReferenceExpression method of ProcessMemberBodies.cs. It asks the target of the member reference ("x") for its namespace (unless "something" is a type itself and so we ask for its constructor). Expressions or types have their own namespaces (see INamespace.cs and IType and other interfaces contained in IEntity.cs), which may store a list of child entities they contain, and can retrive an entity type given a name.
-Watch it happen
+
+**Watch it happen**
 
 To see the names being bound to their respective types, run the boo compiler (booc.exe) with the "-vvv" option. This very verbose option spits all the references and their corresponding entities during the compile pipeline.
-Type Inference
 
-A little on Type Inference.
+**Type Inference**
+
+A little on [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference).
 
 You can see though that if "m" was not declared earlier in the code, then the compiler cannot find out its type until it finds out the type of the "something" member reference. If "m" was declared earlier (like, "m as MyClass"), then when the compiler visits that declaration it will bind the type created for MyClass to "m". If the compiler then visits the binary expression and finds the type that "something" returns is not assignable to the type of "m" then it will complain. In our sample line of code, it is mandatory at least that "x" is defined elsewhere (perhaps it is a class type or a namespace), "x" contains an entity matching the name "something", and "something" refers to either a method or callable entity (if for example "x" is a class), or else "something" must be a type entity like a class itself with an accessible constructor method ("m = SomeNameSpace.SomeClass()").
-Creating New Types
+
+**Creating New Types**
 
 When you create a new class with a line like "class MyClass...", for example, the boo compiler creates a new instance of the InternalClass entity and sets the ClassDefinition's Entity property to that object. The ClassDefinition also stores the name you used ("MyClass"). The InternalClass handles name resolution and later is used in the EmitAssembly step to help generate the correct IL assembly code to define the type you created.
 Relation to Macro Processing
