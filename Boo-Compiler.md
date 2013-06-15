@@ -4,8 +4,8 @@ Some initial notes about the extensible compiler architecture used by Boo:
 
 *     [Abstract Syntax Tree](https://github.com/bamboo/boo/wiki/Abstract-Syntax-Tree)
 *     [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser)
-*     Compiler Options — Options when compiling boo scripts.
-*     Compiler Steps
+*     [Compiler Options](https://github.com/bamboo/boo/wiki/Compiler-Options) — Options when compiling boo scripts.
+*     [Compiler Steps](https://github.com/bamboo/boo/wiki/Compiler-Steps)
 *     Type System
 
 See also the pages on Type Inference, Syntactic Macros, and Duck Typing.
