@@ -3,12 +3,12 @@ Pipelines consist of a set of steps that the compiler passes the code through. T
 The order of steps when you compile a script is like this:
 
 1. First the [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser) (and lexer): [Boo.Lang.Parser.BooParsingStep](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/src/Boo.Lang.Compiler/Steps/Parsing.cs).
-* * The rules the Boo parser uses are defined in this ANTLR grammar file**   <<<--- CAN'T FIND IT**
-* * The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
+* The rules the Boo parser uses are defined in this ANTLR grammar file**   <<<--- CAN'T FIND IT**
+* The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
 1. [InitializeTypeSystemServices](https://github.com/bamboo/boo/wiki/InitializeTypeSystemServices)
 1. [PreErrorChecking](https://github.com/bamboo/boo/wiki/PreErrorChecking)
 1. [InitializeNameResolutionService](https://github.com/bamboo/boo/wiki/InitializeNameResolutionService)
-1. IntroduceGlobalNamespaces
+1. [IntroduceGlobalNamespaces](https://github.com/bamboo/boo/wiki/IntroduceGlobalNamespaces)
 1. TransformCallableDefinitions
 1. BindTypeDefinitions
 1. BindNamespaces
