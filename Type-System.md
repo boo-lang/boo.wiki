@@ -1,15 +1,17 @@
-You should explore the rest of the Boo Compiler so this is more understandable, especially the Compiler Steps, the Abstract Syntax Tree structures, and the Boo Parser.
+Added by dholton dholton
+
+You should explore the rest of the [Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Compiler) so this is more understandable, especially the [Compiler Steps](https://github.com/bamboo/boo/wiki/Compiler-Steps), the [Abstract Syntax Tree structures](https://github.com/bamboo/boo/wiki/Abstract-Syntax-Tree), and the [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser).
 
 Say you have a line of code like:
-
+```boo
 m = x.something()
-
+```
 What is m? What is x? What does something do? You're in the same boat that the compiler is in when it processes code. To us and the compiler, those are just words or names. They are references to something, but to what we don't know yet.
 
-Even without knowing what the names refer to, the parser can tell certain things that it uses to generate the Abstract Syntax Tree. The above code is a statement (not an enum or class or import...). Seeing the "X = Y" form it knows the statement is a binary assignment expression. Seeing the "X.Y" form it knows that "something" should refer to some member of "x". Seeing the parentheses () it knows we are invoking either a method or other callable object named "something", or if "something" is a type like a class, we are invoking its constructor (like "m = SomeNameSpace.SomeClass()").
+Even without knowing what the names refer to, the parser can tell certain things that it uses to generate the [Abstract Syntax Tree](https://github.com/bamboo/boo/wiki/Abstract-Syntax-Tree). The above code is a statement (not an enum or class or import...). Seeing the "X = Y" form it knows the statement is a binary assignment expression. Seeing the "X.Y" form it knows that "something" should refer to some member of "x". Seeing the parentheses () it knows we are invoking either a method or other callable object named "something", or if "something" is a type like a class, we are invoking its constructor (like "m = SomeNameSpace.SomeClass()").
 
 So if we wanted to generate the equivalent AST by hand, we would say something like:
-
+```boo
 stmt = ExpressionStatement()
 
 b = BinaryExpression()
@@ -23,14 +25,14 @@ invoke.Target = MemberReferenceExpression(Name: "something",
 b.Right = invoke
 
 stmt.Expression = b
-
+```
 So now the compiler has to find out "what" everything in the AST is. By "what" I mean some type of code object that exists in either some external assembly or that is defined somewhere else in your code. Besides a "Name" property, AST nodes like ReferenceExpressions have an "Entity" property that will store information about the kind of type that needs to created for that node in the EmitAssembly step.
 
-What are the different kinds of types a node can possibly be? See EntityType.cs. A name might refer to a system type (which means class, enum, interface, or struct), or a method, field, property, whatever.
+What are the different kinds of types a node can possibly be? See EntityType.cs. [   **<<<--- COULDN'T FIND** ] A name might refer to a system type (which means class, enum, interface, or struct), or a method, field, property, whatever.
 
-Now in our example we'll skip ahead to the ProcessMethodBodiesWithDuckTyping step in the compiler pipeline (actually ProcessMethodBodies, its superclass). We can do this because our example code doesn't define any new types on its own (we have no "class" statement for example). Any new types that have been created or imported were handled in earlier steps like BindTypeDefinitions, BindBaseTypes, and BindTypeMembers.
+Now in our example we'll skip ahead to the [ProcessMethodBodiesWithDuckTyping](https://github.com/bamboo/boo/wiki/ProcessMethodBodiesWithDuckTyping) step in the compiler pipeline (actually ProcessMethodBodies, its superclass). We can do this because our example code doesn't define any new types on its own (we have no "class" statement for example). Any new types that have been created or imported were handled in earlier steps like [BindTypeDefinitions](https://github.com/bamboo/boo/wiki/BindTypeDefinitions), [BindBaseTypes](https://github.com/bamboo/boo/wiki/BindBaseTypes), and [BindTypeMembers](https://github.com/bamboo/boo/wiki/BindTypeMembers).
 
-In ProcessMemberBodies.cs the compiler visits the 2 simple reference expressions "m" and "x" in the OnReferenceExpression method.
+In [ProcessMemberBodies.cs](https://github.com/bamboo/boo/blob/master/src/Boo.Lang.Compiler/Steps/ProcessMethodBodies.cs) the compiler visits the 2 simple reference expressions "m" and "x" in the OnReferenceExpression method.
 
 It retrieves the appropriate entity by calling the Resolve(name) method in NameResolutionService.cs
 
