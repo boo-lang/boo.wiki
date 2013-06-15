@@ -88,4 +88,4 @@ doit(3)
 
 **See Also**
 
-[Functions](https://github.com/bamboo/boo/wiki/Functions), Parameters, Callable Types, Events
+[Functions](https://github.com/bamboo/boo/wiki/Functions), [Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Events](https://github.com/bamboo/boo/wiki/Events)
