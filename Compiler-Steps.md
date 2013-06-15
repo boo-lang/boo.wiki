@@ -6,7 +6,7 @@ The order of steps when you compile a script is like this:
 * * The rules the Boo parser uses are defined in this ANTLR grammar file**   <<<--- CAN'T FIND IT**
 * * The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
 1. [InitializeTypeSystemServices](https://github.com/bamboo/boo/wiki/InitializeTypeSystemServices)
-1. PreErrorChecking
+1. [PreErrorChecking](https://github.com/bamboo/boo/wiki/PreErrorChecking)
 1. InitializeNameResolutionService
 1. IntroduceGlobalNamespaces
 1. TransformCallableDefinitions
