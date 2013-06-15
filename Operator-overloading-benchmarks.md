@@ -1,62 +1,17 @@
+Added by Bill Wood
+
 This is a benchmark of operator overloading in boo.
 
 Benchmarks are shown for boo without operator overloading, boo with function calls in place of arithmetic operators, boo with operator overloading using a simple struct called "myNum", boo with operator overloading using a class instead of a struct, boo "duck-typed" operators, and Python (without operator overloading). The benchmark computes a piece of the Mandelbrot set. The times to complete the benchmark on a 1.7GHz Pentium M IBM T41p running Windows XP Professional SP1:
-
-Benchmark
-	
-
-Normalized time
-	
-
-Actual time (secs)
-
-boo - no overloaded operators
-	
-
-1
-	
-
-0.35
-
-boo - function calls
-	
-
-3
-	
-
-1.07
-
-boo - overloaded operators (struct version)
-	
-
-16
-	
-
-5.45
-
-boo - overloaded operators (class version)
-	
-
-17-20
-	
-
-5.8 - 7
-
-ActivePython 2.3.2
-	
-
-74
-	
-
-25.75
-
-boo - duck operators
-	
-
-189
-	
-
-66
+<table>
+<th> Benchmark </td><td> Normalized time </td><td> Actual time (secs) </td></tr>
+<tr><td> boo - no overloaded operators </td><td> 1 </td><td> 0.35 </td></tr>
+<tr><td> boo - function calls </td><td> 3 </td><td> 1.07 </td></tr>
+<tr><td> boo - overloaded operators (struct version) </td><td> 16 </td><td> 5.45 </td></tr>
+<tr><td> boo - overloaded operators (class version) </td><td> 17-20 </td><td> 5.8 - 7 </td></tr>
+<tr><td> ActivePython 2.3.2 </td><td> 74 </td><td> 25.75 </td></tr>
+<tr><td> boo - duck operators </td><td> 189 </td><td> 66 </td></tr>
+/table>
 
 At its best the class version is only marginally slower than the struct version. However, the variability of the class-based version was much higher, sometimes it took up to 7 seconds to run, presumably because garbage collection kicked in. 190,917,418 myNum objects were created while running the class-based version. Only 129,586 myNums were created while running the struct-based version. Its surprising how much overhead the struct "copy semantics" incurs - the struct version is 5 times slower than the function calls version.
 
