@@ -18,11 +18,10 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 * [with](https://github.com/bamboo/boo/tree/4c974c7c07f8c855e54a11c992a71e1a69b33d14/examples/macros/With) - in the examples folder included with boo
 
 Compiler Steps & Pipelines
-
-    Doc step - generates XML documentation from the docstrings in your boo code, which can be used by NDoc to generate HTML documentation.
-    Macro helper scripts - Anything that could help developers creating boo macros/attributes would be nice. See for example the script at the bottom of Compiler Steps, it shows how the AST is transformed after each step, in XML or boo form.
-    Style checker - there's a sample pipeline in the examples folder that checks the style of your boo code (like prefixing private fields with an underscore, for example)
-    AutoImport - in the examples folder
+* [Doc step](http://jira.codehaus.org/browse/BOO-72) - generates XML documentation from the docstrings in your boo code, which can be used by NDoc to generate HTML documentation.
+* Macro helper scripts - Anything that could help developers creating boo macros/attributes would be nice. See for example the script at the bottom of Compiler Steps, it shows how the AST is transformed after each step, in XML or boo form.
+* Style checker - there's a sample pipeline in the examples folder that checks the style of your boo code (like prefixing private fields with an underscore, for example)
+* AutoImport - in the examples folder
 
 Helper Classes
 
