@@ -21,7 +21,7 @@ See also the [C#](http://msdn.microsoft.com/en-us/library/2fdbz5xd%28v=vs.71%29.
 
 Using booc, booi:
 ```
-
+//
 ```
 **Specifying the options in a boo file**
 
