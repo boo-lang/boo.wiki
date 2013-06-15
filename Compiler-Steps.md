@@ -7,7 +7,7 @@ The order of steps when you compile a script is like this:
 * * The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
 1. [InitializeTypeSystemServices](https://github.com/bamboo/boo/wiki/InitializeTypeSystemServices)
 1. [PreErrorChecking](https://github.com/bamboo/boo/wiki/PreErrorChecking)
-1. InitializeNameResolutionService
+1. [InitializeNameResolutionService](https://github.com/bamboo/boo/wiki/InitializeNameResolutionService)
 1. IntroduceGlobalNamespaces
 1. TransformCallableDefinitions
 1. BindTypeDefinitions
@@ -24,18 +24,18 @@ The order of steps when you compile a script is like this:
 1. BindTypeMembers
 1. ProcessInheritedAbstractMembers
 1. ProcessMethodBodiesWithDuckTyping
-1.     ProcessAssignmentsToValueTypeMembers
-1.     ExpandProperties
-1.     StricterErrorChecking
-1.     RemoveDeadCode
-1.     NormalizeIterationStatements
-1.     ProcessSharedLocals
-1.     ProcessClosures
-1.     ProcessGenerators
-1.     InjectCallableConversions
-1.     ImplementICallableOnCallableDefinitions
-1.     EmitAssembly
-1.     and finally SaveAssembly or RunAssembly
+1. ProcessAssignmentsToValueTypeMembers
+1. ExpandProperties
+1. StricterErrorChecking
+1. RemoveDeadCode
+1. NormalizeIterationStatements
+1. ProcessSharedLocals
+1. ProcessClosures
+1. ProcessGenerators
+1. InjectCallableConversions
+1. ImplementICallableOnCallableDefinitions
+1. EmitAssembly
+1. and finally SaveAssembly or RunAssembly
 
 For a script that shows what your source code and other info looks like after every step, see http://groups.google.com/group/boolang/browse_frm/thread/4a836759385d9b24/88b28eb44bcadf35?hl=en#88b28eb44bcadf35
 
