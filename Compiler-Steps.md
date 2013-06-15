@@ -1,41 +1,41 @@
-Pipelines consist of a set of steps that the compiler passes the code through. The source code for all the steps is here.
+Pipelines consist of a set of steps that the compiler passes the code through. The [source code for all the steps is here](https://github.com/bamboo/boo/tree/master/src/Boo.Lang.Compiler).
 
 The order of steps when you compile a script is like this:
 
-    First the [Boo Parser](/wiki/Boo-Parser) (and lexer): Boo.Lang.Parser.BooParsingStep.
-        The rules the Boo parser uses are defined in this ANTLR grammar file
-        The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
-    InitializeTypeSystemServices
-    PreErrorChecking
-    InitializeNameResolutionService
-    IntroduceGlobalNamespaces
-    TransformCallableDefinitions
-    BindTypeDefinitions
-    BindNamespaces
-    BindBaseTypes
-    BindAndApplyAttributes
-    ExpandMacros
-    IntroduceModuleClasses
-    NormalizeStatementModifiers
-    NormalizeTypeAndMemberDefinitions
-    BindTypeDefinitions
-    BindBaseTypes
-    ResolveTypeReferences
-    BindTypeMembers
-    ProcessInheritedAbstractMembers
-    ProcessMethodBodiesWithDuckTyping
-    ProcessAssignmentsToValueTypeMembers
-    ExpandProperties
-    StricterErrorChecking
-    RemoveDeadCode
-    NormalizeIterationStatements
-    ProcessSharedLocals
-    ProcessClosures
-    ProcessGenerators
-    InjectCallableConversions
-    ImplementICallableOnCallableDefinitions
-    EmitAssembly
-    and finally SaveAssembly or RunAssembly
+1.     First the [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser) (and lexer): [Boo.Lang.Parser.BooParsingStep](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/src/Boo.Lang.Compiler/Steps/Parsing.cs).
+1.         The rules the Boo parser uses are defined in this ANTLR grammar file
+1.         The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
+1.     InitializeTypeSystemServices
+1.     PreErrorChecking
+1.     InitializeNameResolutionService
+1.     IntroduceGlobalNamespaces
+1.     TransformCallableDefinitions
+1.     BindTypeDefinitions
+1.     BindNamespaces
+1.     BindBaseTypes
+1.     BindAndApplyAttributes
+1.     ExpandMacros
+1.     IntroduceModuleClasses
+1.     NormalizeStatementModifiers
+1.     NormalizeTypeAndMemberDefinitions
+1.     BindTypeDefinitions
+1.     BindBaseTypes
+1.     ResolveTypeReferences
+1.     BindTypeMembers
+1.     ProcessInheritedAbstractMembers
+1.     ProcessMethodBodiesWithDuckTyping
+1.     ProcessAssignmentsToValueTypeMembers
+1.     ExpandProperties
+1.     StricterErrorChecking
+1.     RemoveDeadCode
+1.     NormalizeIterationStatements
+1.     ProcessSharedLocals
+1.     ProcessClosures
+1.     ProcessGenerators
+1.     InjectCallableConversions
+1.     ImplementICallableOnCallableDefinitions
+1.     EmitAssembly
+1.     and finally SaveAssembly or RunAssembly
 
 For a script that shows what your source code and other info looks like after every step, see http://groups.google.com/group/boolang/browse_frm/thread/4a836759385d9b24/88b28eb44bcadf35?hl=en#88b28eb44bcadf35
 
