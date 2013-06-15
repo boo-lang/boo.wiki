@@ -61,7 +61,7 @@ duck elapsed time = 00:00:16.5137456
 
 Boo's [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing) uses type.InvokeMember (System.Reflection), which can be very slow. To speed it up, you need to replace the duck types with static type casts (see [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)) or type declarations ("x as int").
 
-Another example
+**Another example**
 
 See [this thread](https://groups.google.com/forum/?fromgroups#!topic/boolang/BBA5Pac6Rj0). In the example, a million items of unknown type are added to a list after being upper-cased (if a string) or added (if an int).
 
