@@ -1,7 +1,9 @@
-The fireAndForget macro automatically calls the appropriate EndMethod of an asychronous call.
+Added by Sorin Ionescu
 
-Example:
+### The fireAndForget macro automatically calls the appropriate EndMethod of an asychronous call.
 
+**Example:**
+```boo
 class Foo:
   [AsyncMethod]
   def PrintMessage(message):
@@ -11,7 +13,8 @@ def Main():
   foo = Foo()
   
   fireAndForget foo.BeginPrintMessage("Hello World!")
-
+```
+```boo
 #region license
 // Copyright (c) 2005, Sorin Ionescu
 // All rights reserved.
@@ -98,4 +101,4 @@ Automatically calls the End<Method> of an asynchronous invocation in a closure.
 		statement.Add(iAsyncResultAssignment)
 		
 		return statement
-
+```
