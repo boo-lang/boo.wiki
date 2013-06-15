@@ -14,7 +14,7 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 ### Boo.Lang.Useful.Macros
 * fireAndForget - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
 * performTransaction - in the examples folder
-* timeIt - used to time how long a section of code takes.
+* [timeIt](https://github.com/bamboo/boo/wiki/timeIt) - used to time how long a section of code takes.
 * with - in the examples folder included with boo
 
 Compiler Steps & Pipelines
