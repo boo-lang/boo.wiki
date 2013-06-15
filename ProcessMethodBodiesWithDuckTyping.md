@@ -2,9 +2,9 @@ Added by dholton dholton
 
 The ProcessMethodBodies step does a tremendous amount of work.
 
-    One of the things it does is handle when you set properties by passing them to the constructor, using the builtin __eval__ function.
-    Also adding an event handler (Click += OnClick) is transformed into a method call (add_Click(OnClick)).
-    [Closures](https://github.com/bamboo/boo/wiki/Closures) are duplicated into a regular method. These are processed more in later steps.
+* One of the things it does is handle when you set properties by passing them to the constructor, using the builtin __eval__ function.
+* Also adding an event handler (Click += OnClick) is transformed into a method call (add_Click(OnClick)).
+* [Closures](https://github.com/bamboo/boo/wiki/Closures) are duplicated into a regular method. These are processed more in later steps.
 
 See this example:
 ```boo
