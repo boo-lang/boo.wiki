@@ -21,7 +21,7 @@ The order of steps when you compile a script is like this:
 1. [BindTypeDefinitions](https://github.com/bamboo/boo/wiki/BindTypeDefinitions)
 1. [BindBaseTypes](https://github.com/bamboo/boo/wiki/BindBaseTypes)
 1. [ResolveTypeReferences](https://github.com/bamboo/boo/wiki/ResolveTypeReferences)
-1. BindTypeMembers
+1. [BindTypeMembers](https://github.com/bamboo/boo/wiki/BindTypeMembers)
 1. ProcessInheritedAbstractMembers
 1. ProcessMethodBodiesWithDuckTyping
 1. ProcessAssignmentsToValueTypeMembers
