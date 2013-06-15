@@ -1,6 +1,6 @@
 Added by Rodrigo B. de Oliveira
 
-Callable types are a generalization of the concept of a **delegate **in the CLI.
+Callable types are a generalization of the concept of a **delegate** in the CLI.
 
 In boo, not only delegates and methods can be called as functions but also any object references of type **System.Type** or any **Boo.Lang.ICallable** implementing type.
 
@@ -25,11 +25,11 @@ The language allows free interchange of structurally compatible callable referen
 For this scheme to work the compiler needs to implement some automatic conversion rules:
 <table>
 <th> t as Type => ICallable </th>
-<tr> Boo.Lang.RuntimeServices.CallableType(t) </tr>
+<tr><td> Boo.Lang.RuntimeServices.CallableType(t) </td></tr>
 </table>
 <table>
 <th> Method reference => ICallable or System.Object </th>
-<tr> new instance of a private ICallable implementation that takes original object reference (if any) in the constructor and calls the apropriate method in ICallable.Call </tr>
+<tr><td> new instance of a private ICallable implementation that takes original object reference (if any) in the constructor and calls the apropriate method in ICallable.Call </td></tr>
 </table>
 <table>
 <th> x as CallableX => y as CallableY </th>
