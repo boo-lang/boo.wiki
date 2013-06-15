@@ -17,6 +17,8 @@ At its best the class version is only marginally slower than the struct version.
 
 The benchmark code is reproduced below for normal operators, function calls, overloaded operators - struct version, overloaded operators - class version, duck operators, and Python. The benchmark computes a square of the Mandelbrot set 250 by 250 pixels wide.
 
+**Normal version (no overloading)**
+```boo
 /*
   boo unoverloaded version - Mandelbrot Benchmark by Bill Wood
 */
@@ -67,7 +69,10 @@ def main(argv as (string)):
         System.Console.Write(i + " ")
 
 main(("250", "1000"))
+```
 
+**Function calls version**
+```boo
 /*
   boo myNum function calls version - Mandelbrot Benchmark by Bill Wood
 */
@@ -141,7 +146,10 @@ def main(argv as (System.String)):
 		System.Console.Write(i + " ")
 
 main(("250", "1000"))
+```
 
+**Overloaded operators struct version**
+```boo
 /*
     boo myNum struct version - Mandelbrot Benchmark by Bill Wood
 */
@@ -242,7 +250,10 @@ def main(argv as (string)):
     print myNum.n, "myNums created"
 
 main(("250", "1000"))
+```
 
+**Overloaded operators class version**
+```boo
 /*
   boo myNum version - Mandelbrot Benchmark by Bill Wood
 */
@@ -335,7 +346,10 @@ def main(argv as (string)):
     print myNum.n, "myNums created"
 
 main(("250", "1000"))
+```
 
+**Duck operators version**
+```boo
 /*
   boo ducktyped version - Mandelbrot Benchmark by Bill Wood
 */
@@ -387,7 +401,10 @@ def main(argv as (string)):
         System.Console.Write(i + " ")
 
 main(("250", "1000"))
+```
 
+**Python version**
+```Python
 """
   Python version - Mandelbrot benchmark by Bill Wood
 
@@ -440,4 +457,4 @@ def Main():
     print buf
 
 Main()
-
+```
