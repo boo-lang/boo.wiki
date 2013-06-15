@@ -46,20 +46,20 @@ The best source of information right now are the test cases for closures in the 
 
 **Closures vs. Functions**
 
-See Functions As Objects.
+See [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects).
 
 Some things you can do with named functions that you cannot with closures include recursion and overloading:
 
 This will not work because "c" is unknown from inside the closure:
-
+```boo
 c = do(x as int):
 	print x
 	--x
 	c(x) if x > 0
 c(5)
-
+```
 so you can use a regular named function or else create a 2nd callable to hold the name:
-
+```boo
 def c(x as int):
 	print x
 	--x
@@ -75,16 +75,17 @@ c = do(x as int):
 	d(x) if x > 0
 d = c
 c(5)
-
+```
 And you can use regular named functions to overload a method:
-
+```boo
 def doit(x as int):
     print x
 def doit(x as string):
     print x
 
 doit(3)
+```
 
-See Also
+**See Also**
 
-Functions, Parameters, Callable Types, Events
+[Functions](https://github.com/bamboo/boo/wiki/Functions), Parameters, Callable Types, Events
