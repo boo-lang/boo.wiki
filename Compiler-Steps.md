@@ -30,7 +30,7 @@ The order of steps when you compile a script is like this:
 1. RemoveDeadCode
 1. [NormalizeIterationStatements](https://github.com/bamboo/boo/wiki/NormalizeIterationStatements)
 1. [ProcessSharedLocals](https://github.com/bamboo/boo/wiki/ProcessSharedLocals)
-1. ProcessClosures
+1. [ProcessClosures](https://github.com/bamboo/boo/wiki/ProcessClosures)
 1. ProcessGenerators
 1. InjectCallableConversions
 1. ImplementICallableOnCallableDefinitions
