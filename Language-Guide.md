@@ -31,5 +31,5 @@
 * Structure of a Boo Script
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
-* Type Inference
+* [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
 * User-defined Value Types (structs)
