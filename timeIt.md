@@ -4,8 +4,8 @@ Added by Sorin Ionescu
 
 See the [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks) page for examples using this macro.
 
-The original JIRA issue has the C# source for this macro. It has been converted to the boo code below (also, the name was changed):
-
+The original [JIRA issue](http://jira.codehaus.org/browse/BOO-170) has the C# source for this macro. It has been converted to the boo code below (also, the name was changed):
+```boo
 #region license
 // Copyright (c) 2004-2005, William P. Wood
 // All rights reserved.
@@ -199,5 +199,5 @@ Times a block of code.
 			statement.Add(macro.Block.CloneNode())
 			
 		return statement
-
+```
 See also the --profile option for the mono command line tool to profile your application for bottlenecks.
