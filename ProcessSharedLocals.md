@@ -1,7 +1,9 @@
-The previous example from the ProcessMethodBodiesWithDuckTyping step had a closure that accessed (and modified) an outside variable (clickcount).
+Added by dholton dholton
+
+The previous example from the [ProcessMethodBodiesWithDuckTyping](https://github.com/bamboo/boo/wiki/ProcessMethodBodiesWithDuckTyping) step had a closure that accessed (and modified) an outside variable (clickcount).
 
 Here a class is created to share that object.
-
+```boo
 import System.Windows.Forms from System.Windows.Forms
 
 [Boo.Lang.ModuleAttribute]
@@ -40,4 +42,4 @@ public final transient class TempModule(System.Object):
 
 		public def constructor():
 			super()
-
+```
