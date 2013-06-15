@@ -1,6 +1,6 @@
 Added by Bot Buider
 
-In this compiler step, basic syntax errors are checked.
+**In this compiler step, basic syntax errors are checked.**
 
 It checks that:
 * *Fields And Properties, Fields And Properties, Methods, Functions, Events, Interfaces, Callables, and Classes don't begin with "__", ""get", "set_", "add_", "remove_", or "raise_". These are used internally and using them will throw a ReservedPrefix exception.
