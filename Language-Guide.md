@@ -12,7 +12,7 @@
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
 * [Functions](./Language-Guide:-Functions)
 * [Generics](./Generics)
-* Getting Started
+* [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
 * [Hashtables](./Hashtables)
 * How to Compile
 * How to Edit
