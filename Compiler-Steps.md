@@ -19,7 +19,7 @@ The order of steps when you compile a script is like this:
 1. [NormalizeStatementModifiers](https://github.com/bamboo/boo/wiki/NormalizeStatementModifiers)
 1. NormalizeTypeAndMemberDefinitions
 1. [BindTypeDefinitions](https://github.com/bamboo/boo/wiki/BindTypeDefinitions)
-1. BindBaseTypes
+1. [BindBaseTypes](https://github.com/bamboo/boo/wiki/BindBaseTypes)
 1. ResolveTypeReferences
 1. BindTypeMembers
 1. ProcessInheritedAbstractMembers
