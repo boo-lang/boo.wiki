@@ -20,7 +20,7 @@ See also the [C#](http://msdn.microsoft.com/en-us/library/2fdbz5xd%28v=vs.71%29.
 **Specifying the options on the command-line**
 
 Using booc, booi:
-```boo
+```
 
 ```
 **Specifying the options in a boo file**
