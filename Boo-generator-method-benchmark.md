@@ -5,7 +5,7 @@ Added by Bill Wood
 It implements the simple weightless cooperating threads as described in [Charming Python: Implementing "weightless threads" with Python generators](http://www-106.ibm.com/developerworks/linux/library/l-pythrd.html). The times to complete the benchmark on a 1.7GHz Pentium M IBM T41p running Windows XP Professional SP1:
 
 <table>
-<th><td> Language / runtime </td><td> Normalized time </td><td> Actual time (secs) </td></th>
+<th> Language / runtime </td><td> Normalized time </td><td> Actual time (secs) </td></th>
 <tr><td> Visual C# 2005 Express beta / .Net 2.0 beta </td><td> 0.42 </td><td> 5.76 </td></tr>
 <tr><td> boo 0.4.3 / .Net 1.1 </td><td> 1 </td><td> 13.72 </td></tr>
 <tr><td> ActivePython 2.3.2 </td><td> 7.88 </td><td> 108.05 </td></tr>
