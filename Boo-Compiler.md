@@ -2,8 +2,8 @@ Added by dholton dholton
 
 Some initial notes about the extensible compiler architecture used by Boo:
 
-*     Abstract Syntax Tree
-*     Boo Parser
+*     [Abstract Syntax Tree](https://github.com/bamboo/boo/wiki/Abstract-Syntax-Tree)
+*     [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser)
 *     Compiler Options — Options when compiling boo scripts.
 *     Compiler Steps
 *     Type System
