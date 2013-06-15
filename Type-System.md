@@ -55,8 +55,9 @@ You can see though that if "m" was not declared earlier in the code, then the co
 
 **Creating New Types**
 
-When you create a new class with a line like "class MyClass...", for example, the boo compiler creates a new instance of the InternalClass entity and sets the ClassDefinition's Entity property to that object. The ClassDefinition also stores the name you used ("MyClass"). The InternalClass handles name resolution and later is used in the EmitAssembly step to help generate the correct IL assembly code to define the type you created.
-Relation to Macro Processing
+When you create a new class with a line like "class MyClass...", for example, the boo compiler creates a new instance of the [InternalClass entity](https://github.com/bamboo/boo/blob/master/src/Boo.Lang.Compiler/TypeSystem/Internal/InternalClass.cs?source=cc) and sets the ClassDefinition's Entity property to that object. The ClassDefinition also stores the name you used ("MyClass"). The InternalClass handles name resolution and later is used in the EmitAssembly step to help generate the correct IL assembly code to define the type you created.
+
+**Relation to Macro Processing**
 
 See Syntactic Macros. Understanding the type system and other features of the Boo Compiler, it is easier to understand how AST macros work, and their limitations. Currently, macros are processed before the types are processed. A lot of times a macro is just rearranging the AST structure or adding new references to save typing. But say you need to know the type of a parameter passed to your macro. The Entity property will be null at that point. Boo may eventually incorporate "type-safe" macros that are processed later in the compiler pipeline after the type system has done its thing.
 
