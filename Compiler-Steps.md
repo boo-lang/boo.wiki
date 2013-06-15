@@ -9,7 +9,7 @@ The order of steps when you compile a script is like this:
 1. [PreErrorChecking](https://github.com/bamboo/boo/wiki/PreErrorChecking)
 1. [InitializeNameResolutionService](https://github.com/bamboo/boo/wiki/InitializeNameResolutionService)
 1. [IntroduceGlobalNamespaces](https://github.com/bamboo/boo/wiki/IntroduceGlobalNamespaces)
-1. TransformCallableDefinitions
+1. [TransformCallableDefinitions](https://github.com/bamboo/boo/wiki/TransformCallableDefinitions)
 1. BindTypeDefinitions
 1. BindNamespaces
 1. BindBaseTypes
