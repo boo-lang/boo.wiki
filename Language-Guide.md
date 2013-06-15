@@ -1,4 +1,4 @@
-* Boo.Lang.Useful
+* [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
 * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
 * Boo Compiler
 * Builtin Functions Summary
