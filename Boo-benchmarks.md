@@ -9,7 +9,7 @@ See:
 * [Array access - Property vs field vs indexer](https://github.com/bamboo/boo/wiki/Array-access---Property-vs-field-vs-indexer)
 * [Boo double precision benchmark](https://github.com/bamboo/boo/wiki/Boo-double-precision-benchmark)
 * [Boo generator method benchmark](https://github.com/bamboo/boo/wiki/Boo-generator-method-benchmark)
-* Duck Typing Benchmark
+* [Duck Typing Benchmark](https://github.com/bamboo/boo/wiki/Duck-Typing-Benchmark)
 * Operator overloading benchmarks
 
 LikeBe the first to like this
