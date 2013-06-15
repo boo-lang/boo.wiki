@@ -24,5 +24,5 @@ All the code in Boo.Lang.Useful would be in boo, not C#.
 * [AutoImport](https://github.com/bamboo/boo/tree/master/examples/pipeline/AutoImport) - in the examples folder
 
 ### Helper Classes
-[Set Class](http://jira.codehaus.org/browse/BOO-296) - needs to be recoded in boo instead of C#
-Boo.Dynamic? - See the bottom of the [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing) page for examples of python-like and other dynamic IQuackFu-based classes we could create.
+* [Set Class](http://jira.codehaus.org/browse/BOO-296) - needs to be recoded in boo instead of C#
+* Boo.Dynamic? - See the bottom of the [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing) page for examples of python-like and other dynamic IQuackFu-based classes we could create.
