@@ -16,15 +16,17 @@ For those options that can be on or off, this list suggests two names for each o
 *     StrictTyping
 
 See also the [C#](http://msdn.microsoft.com/en-us/library/2fdbz5xd%28v=vs.71%29.aspx) and [VB.NET](http://msdn.microsoft.com/en-us/library/s4kbxexc%28v=vs.71%29.aspx) compiler options.
-Specifying the options on the command-line
+
+**Specifying the options on the command-line**
 
 Using booc, booi:
-
-Specifying the options in a boo file
+```boo
+```
+**Specifying the options in a boo file**
 
 This isn't implemented yet, just an idea:
-
+```boo
 //Before namespace declaration:
 
 Options RawArrayIndexing, Unchecked, Static
-
+```
