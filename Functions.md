@@ -48,6 +48,6 @@ There are also 3 special functions that can be used in classes. They are constru
 
 ### See also:
 
-[Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Events](https://github.com/bamboo/boo/wiki/Events)
-[Closures in Boo](https://github.com/bamboo/boo/wiki/Closures)
+[Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Events](https://github.com/bamboo/boo/wiki/Events)  
+[Closures in Boo](https://github.com/bamboo/boo/wiki/Closures)  
 [Martin Fowler yammering about Closures](http://www.martinfowler.com/bliki/Closure.html)
