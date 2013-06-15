@@ -98,4 +98,4 @@ b.Location = Point(0,100)
 f.Controls.Add(b)
 Application.Run(f)
 ```
-See also tests/testcases/integration/byref*.boo in the boo source distribution.
+See also https://github.com/bamboo/boo/tree/4c974c7c07f8c855e54a11c992a71e1a69b33d14/tests/testcases/integration/callables in the boo source distribution.
