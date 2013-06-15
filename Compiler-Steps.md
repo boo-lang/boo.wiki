@@ -13,7 +13,7 @@ The order of steps when you compile a script is like this:
 1. [BindTypeDefinitions](https://github.com/bamboo/boo/wiki/BindTypeDefinitions)
 1. BindNamespaces
 1. [BindBaseTypes](https://github.com/bamboo/boo/wiki/BindBaseTypes)
-1. BindAndApplyAttributes
+1. [BindAndApplyAttributes](https://github.com/bamboo/boo/wiki/BindAndApplyAttributes)
 1. ExpandMacros
 1. IntroduceModuleClasses
 1. NormalizeStatementModifiers
