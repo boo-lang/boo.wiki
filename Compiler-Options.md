@@ -11,7 +11,7 @@ For those options that can be on or off, this list suggests two names for each o
 *     (don't need this one) Verbose / Quiet - error messages
 *     Checked / Unchecked - numeric overflow checking
 *     NormalArrayIndexing / RawArrayIndexing - myarray[-1] raises an outofbounds exception instead of returning last item in array
-*     (not part of boo) CaseSensitive / CaseInsensitive - http://jira.codehaus.org/browse/BOO-128   <<<--- DOESN'T EXIST
+*     (not part of boo) CaseSensitive / CaseInsensitive - http://jira.codehaus.org/browse/BOO-128   **<<<--- DOESN'T EXIST**
 *     Implicit / Explicit - whether you need to declare variables before using them
 *     StrictTyping
 
