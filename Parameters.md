@@ -1,4 +1,6 @@
-Parameters are the objects you can pass to Functions, Closures, or Callable Types which handle Events.
+Added by dholton dholton
+
+### Parameters are the objects you can pass to [Functions](https://github.com/bamboo/boo/wiki/Functions), [Closures](https://github.com/bamboo/boo/wiki/Closures), or Callable Types which handle Events.
 
 A parameter is declared with a name, followed by "as", followed by the type: paramname as type. If there is no "as type", then the type is assumed to be type object.
 Examples
