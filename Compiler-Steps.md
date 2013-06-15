@@ -5,25 +5,25 @@ The order of steps when you compile a script is like this:
 1. First the [Boo Parser](https://github.com/bamboo/boo/wiki/Boo-Parser) (and lexer): [Boo.Lang.Parser.BooParsingStep](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/src/Boo.Lang.Compiler/Steps/Parsing.cs).
 * * The rules the Boo parser uses are defined in this ANTLR grammar file**   <<<--- CAN'T FIND IT**
 * * The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
-1. InitializeTypeSystemServices
+1. [InitializeTypeSystemServices](https://github.com/bamboo/boo/wiki/InitializeTypeSystemServices)
 1. PreErrorChecking
-1.     InitializeNameResolutionService
-1.     IntroduceGlobalNamespaces
-1.     TransformCallableDefinitions
-1.     BindTypeDefinitions
-1.     BindNamespaces
-1.     BindBaseTypes
-1.     BindAndApplyAttributes
-1.     ExpandMacros
-1.     IntroduceModuleClasses
-1.     NormalizeStatementModifiers
-1.     NormalizeTypeAndMemberDefinitions
-1.     BindTypeDefinitions
-1.     BindBaseTypes
-1.     ResolveTypeReferences
-1.     BindTypeMembers
-1.     ProcessInheritedAbstractMembers
-1.     ProcessMethodBodiesWithDuckTyping
+1. InitializeNameResolutionService
+1. IntroduceGlobalNamespaces
+1. TransformCallableDefinitions
+1. BindTypeDefinitions
+1. BindNamespaces
+1. BindBaseTypes
+1. BindAndApplyAttributes
+1. ExpandMacros
+1. IntroduceModuleClasses
+1. NormalizeStatementModifiers
+1. NormalizeTypeAndMemberDefinitions
+1. BindTypeDefinitions
+1. BindBaseTypes
+1. ResolveTypeReferences
+1. BindTypeMembers
+1. ProcessInheritedAbstractMembers
+1. ProcessMethodBodiesWithDuckTyping
 1.     ProcessAssignmentsToValueTypeMembers
 1.     ExpandProperties
 1.     StricterErrorChecking
