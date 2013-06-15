@@ -1,8 +1,6 @@
-This example
+Added by Rodrigo B. de Oliveira
 
-shows the benefits of having first class functions
-
-.
+This example shows the benefits of having first class functions.
 
 For a good overview of the .net framework asynchronous design pattern take a look at this article.
 
