@@ -2,7 +2,7 @@ Pipelines consist of a set of steps that the compiler passes the code through. T
 
 The order of steps when you compile a script is like this:
 
-    First the Boo Parser (and lexer): Boo.Lang.Parser.BooParsingStep.
+    First the [Boo Parser](/wiki/Boo-Parser) (and lexer): Boo.Lang.Parser.BooParsingStep.
         The rules the Boo parser uses are defined in this ANTLR grammar file
         The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
     InitializeTypeSystemServices
