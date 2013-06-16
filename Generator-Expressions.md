@@ -1,4 +1,6 @@
-Note: If you are not familiar with the generator concept, this Generator Breakdown page should be read before continuning.
+Added by Rodrigo B. de Oliveira
+
+Note: If you are not familiar with the generator concept, this Generator Breakdown page should be read before continuing.
 
 Generator expressions are defined through the pattern:
 
