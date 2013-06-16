@@ -12,6 +12,7 @@ Added by Rodrigo B. de Oliveira
 * Using .NET's Standard [Class Library](http://msdn.microsoft.com/en-us/library/ff361664.aspx)
   * [General .NET Help](https://github.com/bamboo/boo/wiki/General-Help)
   *       [String Operations](./Language-Guide:-String-Operations)
+  *       [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
   *       [Site Index](https://github.com/bamboo/boo/wiki/_pages)
   *       [Regular Expressions](https://github.com/bamboo/boo/wiki/Regular-Expressions)
   *       [XML Serialization](https://github.com/bamboo/boo/wiki/XML-Serialization)
@@ -33,6 +34,7 @@ Added by Rodrigo B. de Oliveira
     * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
     * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
   * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
+  * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
   * [Hashtables](./Hashtables)
   * [Slicing](./Language-Guide:-Slicing)
   * Modules
@@ -49,39 +51,10 @@ Added by Rodrigo B. de Oliveira
   * [Extensible Compiler Architecture](https://github.com/bamboo/boo/wiki/Boo-Compiler)
 * [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 
-
-* [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
-* [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
-* 
-
-* 
-* 
-
-* 
-* 
-* 
-* 
-* 
-* 
-
-* [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
-* 
-* [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
-* [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
-* [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
-
-* 
-* 
-* 
-* 
-* 
-* [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
-* 
-* 
-* 
-
-
-* 
-* [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
-* 
-* 
+* Additional Information
+  * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started) 
+  * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
+  * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
+  * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
+  * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
+  * [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
