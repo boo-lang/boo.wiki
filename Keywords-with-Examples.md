@@ -847,7 +847,7 @@ print x //-->4
 
 <a name="return"/>
 ### return
-"return" is a keyword use to state the value to be returned from a function definition 
+"return" is a keyword use to state the value to be returned from a function definition  
 **Examples**  
 **Example 1**
 ```boo
