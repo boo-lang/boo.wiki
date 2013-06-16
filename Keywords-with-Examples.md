@@ -424,15 +424,14 @@ if j == false:
   print "j is false."
 ```
 
-<a name=""/>
-get
-
+<a name="get"/>
+### get
 "get" is used to identify a field that is exposed for external access. Use "get" to make a field available as read-only. Use "set" to add write access. "get" is suffixed by a colon when implemented and includes a return statement. It is possible to modify the value of the field being returned. See example 1.
 
-"get" is also used when defining an interface to define which fields should be implemented as accessible. When "get" is used to define an interface the colon and return statements are excluded. See example 2.
-Examples
-Example 1
-
+"get" is also used when defining an interface to define which fields should be implemented as accessible. When "get" is used to define an interface the colon and return statements are excluded. See example 2.  
+**Examples**
+**Example 1**
+```boo
 import System
 
 class Person:
@@ -448,9 +447,9 @@ class Person:
 jax = Person("jax", "lax")
 print jax.FirstName
 #print jax._fname    #Inaccessible due to its protection level
-
-Example 2
-
+```
+**Example 2**
+```boo
 interface IAnimal:
 	Name as string:
 		get
@@ -462,14 +461,14 @@ class Dog(IAnimal):
 
 chuck = Dog()
 print chuck.Name
+```
 
-<a name=""/>
-given
-
-"given" is used as the entry to a "given ... when" loop. "given" identifies a state. A series of "when" statements may be executed based on the identified state. _ The "given" keyword is currently not implemented. _
-Examples
+<a name="given"/>
+**given**
+"given" is used as the entry to a "given ... when" loop. "given" identifies a state. A series of "when" statements may be executed based on the identified state. _ The "given" keyword is currently not implemented.  
+**Examples**
 Example 1
-
+```boo
 lista = ['uno', 2, 'tres', 4, false]
 for i in lista:
 	given i:
@@ -479,9 +478,9 @@ for i in lista:
 			print i*2
 		otherwise:
 			print "no condition met"
-
-Example 2
-
+```
+**Example 2**
+```boo
 given c:
 	when isa Car:
 		c.Drive()
@@ -495,15 +494,15 @@ given c:
 				print "otherwise is similar to else"
 	otherwise:
 		print "I can't operate this $c"
+```
 
-<a name=""/>
-goto
-
+<a name="goto"/>
+### goto
 "goto" exits a line of code and moves to a named line in the code. The named line must be prefixed wtih a colon. Good programming practice eschews the use of "goto"
 
-The example below names two lines ":start" and "test". They are referenced in the code by separate goto statements. This example produces an endless loop. The "ensure" statement includes a Console.Readline() that prevents the loop from continuing without user input.
-Examples
-
+The example below names two lines ":start" and "test". They are referenced in the code by separate goto statements. This example produces an endless loop. The "ensure" statement includes a Console.Readline() that prevents the loop from continuing without user input.  
+**Examples**
+```boo
 i as int = 0
 
 :start
@@ -521,15 +520,15 @@ except e:
 ensure:
      print "Always put the dog back in the pen."
      System.Console.ReadLine()
+```
 
-<a name=""/>
-if
-
+<a name="if"/>
+### if
 "if" is a conditional statement, followed by a statement that either evaluates to true or false. In block form, the code within the block is executed only if the expression following the if evaluates to true.
 
-The if statement can be used to selectively execute a line of code by placing "if <expression>" at the very end of the statement. This form of the if conditional is useful in circumstances when you are only going to perform one operation based entirely on an expression: this makes the code cleaner to read than an unnecessary if block.
-Examples
-
+The if statement can be used to selectively execute a line of code by placing "if <expression>" at the very end of the statement. This form of the if conditional is useful in circumstances when you are only going to perform one operation based entirely on an expression: this makes the code cleaner to read than an unnecessary if block.  
+**Examples**
+```boo
 x = 666
 //Block form.
 if x > 0: //Evaluates to true
@@ -537,14 +536,14 @@ if x > 0: //Evaluates to true
 
 //Selectively execute a line of code.
 print "x is greater than 0; specifically, x is $x" if x > 0 //Equivalent of the above.
+```
 
-<a name=""/>
-import
-
-"import" is used to include a namespace from other assemblies within your program. If the assembly is not automatically included, the "from" keyword must be included to identify the respective assembly.
-Example
-Example 1
-
+<a name="import"/>
+### import
+"import" is used to include a namespace from other assemblies within your program. If the assembly is not automatically included, the "from" keyword must be included to identify the respective assembly.  
+**Example**
+**Example 1**
+```boo
 import System
 import Gtk from "gtk-sharp"
 
@@ -553,34 +552,35 @@ print Math.PI
 
 ###prints an Error
 print PI
-
-Example 2
-
+```
+**Example 2**
+```boo
 import System.Math
 
 ### prints 3.1415926535879
 print PI
+```
 
-<a name=""/>
-in
-
-"in" is used in conjunction with "for" to iterate through items in a list. "in" may also be used to test items in a set.
-Examples
-Example 1
+<a name="in"/>
+### in
+"in" is used in conjunction with "for" to iterate through items in a list. "in" may also be used to test items in a set.  
+**Examples**
+**Example 1**
 
 See examples for the keyword "for".
-Example 2
 
+**Example 2**
+```boo
 aList = [1,2,3]
 if 1 in aList:
   print "there is a one in there"
+```
 
-<a name=""/>
-interface
-
-"inteface" is used to define the fields and methods that may be implemented by a class. The implementation is never performed by the interface. Interfaces allow you to establish an API that is the basis for other classes.
-Examples
-
+<a name="interface"/>
+### interface
+"inteface" is used to define the fields and methods that may be implemented by a class. The implementation is never performed by the interface. Interfaces allow you to establish an API that is the basis for other classes.  
+**Examples**
+```boo
 interface IAnimal:
 	Name as string:
 		get
@@ -592,29 +592,28 @@ class Dog(IAnimal):
 
 chuck = Dog()
 print chuck.Name
+```
 
-<a name=""/>
-internal
-
-"internal" is a keyword that precedes a class definition to limit the class to the assembly in which it is found.
-Examples
-
+<a name="internal"/>
+### internal
+"internal" is a keyword that precedes a class definition to limit the class to the assembly in which it is found.  
+**Examples**
+```boo
 internal class Cat:
 	pass
-
-<a name=""/>
-is
-
-"is" is an equvalence operator keyword that is used to test a value. "is" may not be used with ints, doubles, or boolean types. "is" is commonly used to test for null.
-Examples
-Example 1
-
+```
+<a name="is"/>
+### is
+"is" is an equvalence operator keyword that is used to test a value. "is" may not be used with ints, doubles, or boolean types. "is" is commonly used to test for null.  
+**Examples**  
+**Example 1**
+```boo
 lol = null
 print lol is null
 print lol is not null
-
-Example 2
-
+```
+**Example 2**
+```boo
 class a():
        pass
 
@@ -626,14 +625,14 @@ print b is a //false
 
 d = a
 print d is a //true
+```
 
-<a name=""/>
-isa
-
-"isa" determines if one element is an instance of a specific type.
-Examples
-Example 1
-
+<a name="isa"/>
+### isa
+"isa" determines if one element is an instance of a specific type.  
+**Examples**  
+**Example 1**
+```boo
 class A:
   pass
 class B(A):
@@ -643,9 +642,9 @@ class C(B):
 print C() isa A #true
 print C() isa B #true
 print B() isa C #false
-
-Example 2
-
+```
+**Example 2**
+```boo
 class Cat:
 	pass
 
@@ -657,7 +656,7 @@ if dale isa Cat:
 j as string = "the jig is up"
 if j isa string:
   print "j really isa string"
-
+```
 <a name=""/>
 not
 
