@@ -364,66 +364,65 @@ print WeekDays.Mon.GetType()
 **Examples**  
 See examples under the "ensure" keyword.
 
-<a name=""/>
-failure
-
+<a name="failure"/>
+### failure
 "failure" is not yet implemented in boo.
 
-<a name=""/>
-final
-
-"final" is a keyword used to identify a class that cannot have subclasses. final may also be used to declare a field as a constant.
-Examples
-Example 1
-
+<a name="final"/>
+### final
+"final" is a keyword used to identify a class that cannot have subclasses. final may also be used to declare a field as a constant.  
+**Examples**
+**Example 1**
+```boo
 final class Rectangle():
 	pass
 
 ### Boo will complain that Rectangle cannot be extended
 class Square(Rectangle):
 	pass
-
-Example 2
-
+```
+**Example 2**
+```boo
 class C:
   final A = 2
   final B as string //may be declared once in the constructor
 
   static final zed = 3 //same as C# const keyword
+```
 
-<a name=""/>
-from
-
-"from" is used with the "import" keyword to identify the assembly being imported from. Form usage is "import TARGET (from ASSEMBLY). The "from" keyword is optional.
-Examples
-
+<a name="from"/>
+### from
+"from" is used with the "import" keyword to identify the assembly being imported from. Form usage is "import TARGET (from ASSEMBLY). The "from" keyword is optional.  
+**Examples**
+```boo
 import Gtk from "gtk-sharp"
 import System.Drawing
 
 Application.Init()
+```
 
-<a name=""/>
-for
-
-"for" is used to loop through items in a series. "for" loops are frequently used with a range or a listarray.
-Examples
-
+<a name="for"/>
+### for
+"for" is used to loop through items in a series. "for" loops are frequently used with a range or a listarray.  
+**Examples**
+```boo
 flock = ['cardinal', 'flamingo', 'hummingbird']
 for bird in flock:
   print bird
 
 for i in range(3):
   print i
+```
 
-<a name=""/>
-false
-
-"false" represents a negative boolean outcome.
-Examples
-
+<a name="false"/>
+### false
+"false" represents a negative boolean outcome.  
+**Examples**
+```boo
 j as bool = false
 if j == false:
   print "j is false."
+```
 
 <a name=""/>
 get
