@@ -28,7 +28,7 @@
 * [Parameters](./Language-Guide:-Parameters)
 * [Slicing](./Language-Guide:-Slicing)
 * [String Operations](./Language-Guide:-String-Operations)
-* Structure of a Boo Script
+* [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
 * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
