@@ -32,4 +32,4 @@
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
 * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
-* User-defined Value Types (structs)
+* [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
