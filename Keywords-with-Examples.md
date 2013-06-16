@@ -95,6 +95,7 @@ if a and b:
     print "c"
 ```
 
+<a name="as"/>
 ### as
 The "as" keyword declares a variables type.  
 **Examples**
@@ -108,21 +109,22 @@ boolVar = true
 words = "End of this example"
 ```
 
+<a name="AST"/>
 ### AST
-
-"AST" is used to create AST objects for use with the Boo compiler.
-Examples
-
+"AST" is used to create AST objects for use with the Boo compiler.  
+**Examples**
+```boo
 /*
 Usage:
   result = ast: /* code block */
 */
+```
 
+<a name="break"/>
 ### break
-
-"break" is a keyword used to escape program execution. Typically break is used inside a loop and may be coupled with the "if" or "unless" keywords.
-Examples
-
+"break" is a keyword used to escape program execution. Typically break is used inside a loop and may be coupled with the "if" or "unless" keywords.  
+**Examples**
+```boo
 //The break command causes the program to cease the while loop.
 x = 1
 
@@ -130,12 +132,13 @@ while x < 10:
   print x
   x += 1   //short-hand for x = x + 1
   break
+```
 
+<a name="calleable"/>
 ### callable
-
-"callable" allows function or type to be called by another.
-Examples
-
+"callable" allows function or type to be called by another.  
+**Examples**
+```boo
 callable Sample(param as double) as double
 
 def Test(input as Sample):
@@ -143,12 +146,13 @@ def Test(input as Sample):
 		print input(i)
 
 Test(System.Math.Sin)
+```
 
+<a name="cast"/>
 ### cast
-
-"cast" is a keyword used to explicitly transform a variable from one data type to another.
-Examples
-
+"cast" is a keyword used to explicitly transform a variable from one data type to another.  
+**Examples**
+```boo
 list = List(range(5))
 print list
 for item in list:
@@ -156,20 +160,22 @@ for item in list:
 print '---'
 for item as int in list:
     print item * item
+```
 
+<a name="char"/>
 ### char
-
-"char" is a data type representing a single character. The char data type is distinct from a string containing a single character. char('t') refers to a System.Char type, whereas "t" or 't' is a System.String.
-Examples
-
+"char" is a data type representing a single character. The char data type is distinct from a string containing a single character. char('t') refers to a System.Char type, whereas "t" or 't' is a System.String.  
+**Examples**
+```boo
 a1 = char('a')
 print a1
+```
 
+<a name="class"/>
 ### class
-
-"class" is a definition of an object including its properties and methods.
-Examples
-
+"class" is a definition of an object including its properties and methods.  
+**Examples**
+```boo
 class Foo():
  pass
 
@@ -184,29 +190,31 @@ class Dog():
 
 fido = Dog ("Fido")
 fido.Bark()
+```
 
+<a name="constructor"/>
 ### constructor
-
-"constructor" is a method belonging to a class that is used to define how an instance of the class should be created. The constructor may include input parameters and may be overloaded.
-Examples
-
+"constructor" is a method belonging to a class that is used to define how an instance of the class should be created. The constructor may include input parameters and may be overloaded.  
+**Examples**  
 see the examples for the keyword "class"
-### continue
 
+<a name="continue"/>
+### continue
 "continue" is a keyword used to resume program execution at the end of the current loop.
 
-The continue keyword is used when looping. It will cause the position of the code to return to the start of the loop (as long as the condition still holds).
-Examples
-
+The continue keyword is used when looping. It will cause the position of the code to return to the start of the loop (as long as the condition still holds).  
+**Examples**
+```boo
 for i in range(10):
     continue if i % 2 == 0
     print i
+```
 
+<a name="def"/>
 ### def
-
-"def" is used to define a new function or method.
-Examples
-
+"def" is used to define a new function or method.  
+**Examples**
+```boo
 def intReflect(a as int):
    intValue as int
    intValue = a
@@ -214,12 +222,13 @@ def intReflect(a as int):
 
 def printFoo():
   print "Foo"
+```
 
+<a name="destructor"/>
 ### destructor
-
-"destructor" is used to destroy objects. Destructors are necessary to release memory used by non-managed resources in the .NET CLI. Desctructors should never be called explicitly. They can be invoked by implementing the IDisposable() interface.
-Examples
-
+"destructor" is used to destroy objects. Destructors are necessary to release memory used by non-managed resources in the .NET CLI. Desctructors should never be called explicitly. They can be invoked by implementing the IDisposable() interface.  
+**Examples**
+```boo
 class Dog:
      [Property (Name)] _name as string
 
@@ -228,35 +237,37 @@ class Dog:
 
      def destructor():
          print "$Name is no more"
+```
 
+<a name="do"/>
 ### do
-
-"do" is synonymous with 'def' for closures. However, "do" reads as an imperative and therefore should be used in an active sense.
-Examples
-Example 1
-
+"do" is synonymous with 'def' for closures. However, "do" reads as an imperative and therefore should be used in an active sense.  
+**Examples**  
+**Example 1**
+```boo
 list.forEach() do(item):
     print item
 
 ###and def for use in definition like:
 output = def(str as string):
     print str
-
-Example 2
-
+```
+**Example 2**
+```boo
 c = do(x as int):
     pass
 ### lines above are the same as...
 c = def(x as int):
     pass 
+```
 
+<a name="elif"/>
 ### elif
-
 "elif" is similar the same as the "if" conditional statement in form, except that it needs to be preceded by an if statement or another elif statement and that it is only evaluated (checked) if the if/elif statement preceding it evaulates to false.
 
-If one of the preceding if/elifs statements evaluates to true, the rest of the elifs will not be evaluated, thus sparing extra CPU power from a pointless task.
-Examples
-
+If one of the preceding if/elifs statements evaluates to true, the rest of the elifs will not be evaluated, thus sparing extra CPU power from a pointless task.  
+**Examples**
+```boo
 x = 3
 
 if x == 1:
@@ -265,12 +276,13 @@ elif x == 2:
 	print "Two."
 elif x == 3:
 	print "Three."
+```
 
-else
-
-"else" is defines a statement that will be executed should a preceding "if" condition fail.
-Examples
-
+<a name="else"/>
+### else
+"else" is defines a statement that will be executed should a preceding "if" condition fail.  
+**Examples**
+```boo
 x = 666
 //Block form.
 if x > 0: //Evaluates to true
@@ -278,12 +290,13 @@ if x > 0: //Evaluates to true
 else:
 	//Executes when the "if" above evaluates to false
 	print "x is not greater than than 0; specifically, x is $x"
+```
 
-ensure
-
-"ensure" is used with the "try" and "except" keywords to guarantee a certain block of code runs whether the try/except block is successful or not. "ensure" is often used to add some post executions to an exception event.
-Examples
-
+<a name="ensure"/>
+### ensure
+"ensure" is used with the "try" and "except" keywords to guarantee a certain block of code runs whether the try/except block is successful or not. "ensure" is often used to add some post executions to an exception event.  
+**Examples**
+```boo
 import System
 
 class Dog:
@@ -321,12 +334,13 @@ except e:
 ensure:
 	print("Always put the dog back in the pen.")
 	Console.ReadLine()
+```
 
-enum
-
-"enum" is used to create a list of static values. Internally the names are assigned to an Int32 value.
-Examples
-
+<a name="enum"/>
+### enum
+"enum" is used to create a list of static values. Internally the names are assigned to an Int32 value.  
+**Examples**
+```boo
 enum WeekDays:
 	Mon
 	Tue
@@ -338,16 +352,18 @@ print join(WeekDays.GetNames(WeekDays))
 print WeekDays.GetName(WeekDays,2)
 print WeekDays.Tue.GetHashCode()
 print WeekDays.Mon.GetType()
+```
 
-event
-
+<a name="event"/>
+### event
 "event" is (insert text here)
-except
 
-"except" is keyword use to identify a block of code that is to be executed if the "try" block fails.
-Examples
-
+<a name="except"/>
+### except
+"except" is keyword use to identify a block of code that is to be executed if the "try" block fails.  
+**Examples**  
 See examples under the "ensure" keyword.
+
 failure
 
 "failure" is not yet implemented in boo.
