@@ -20,7 +20,7 @@ After the generator expression is run, \<local variable> will become an enumerab
 ```boo
 <local variable> = MethodToMutilateExpression(<expression>) for <declarations> in <iterator> <conditional expression>
 ```
-In this instance, the return value of MethodToMutilateExpression will be added to the enumerable <local variable>. This makes generators useful to filter the input that MethodToMutilateExpression() will be called with.
+In this instance, the return value of MethodToMutilateExpression will be added to the enumerable \<local variable>. This makes generators useful to filter the input that MethodToMutilateExpression() will be called with.
 
 "for <declarations> in <iterator>" is your typical for loop: "for item in collection," in otherwords.
 
