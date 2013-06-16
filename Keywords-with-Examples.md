@@ -364,9 +364,12 @@ print WeekDays.Mon.GetType()
 **Examples**  
 See examples under the "ensure" keyword.
 
+<a name=""/>
 failure
 
 "failure" is not yet implemented in boo.
+
+<a name=""/>
 final
 
 "final" is a keyword used to identify a class that cannot have subclasses. final may also be used to declare a field as a constant.
@@ -388,6 +391,7 @@ class C:
 
   static final zed = 3 //same as C# const keyword
 
+<a name=""/>
 from
 
 "from" is used with the "import" keyword to identify the assembly being imported from. Form usage is "import TARGET (from ASSEMBLY). The "from" keyword is optional.
@@ -398,6 +402,7 @@ import System.Drawing
 
 Application.Init()
 
+<a name=""/>
 for
 
 "for" is used to loop through items in a series. "for" loops are frequently used with a range or a listarray.
@@ -410,6 +415,7 @@ for bird in flock:
 for i in range(3):
   print i
 
+<a name=""/>
 false
 
 "false" represents a negative boolean outcome.
@@ -419,6 +425,7 @@ j as bool = false
 if j == false:
   print "j is false."
 
+<a name=""/>
 get
 
 "get" is used to identify a field that is exposed for external access. Use "get" to make a field available as read-only. Use "set" to add write access. "get" is suffixed by a colon when implemented and includes a return statement. It is possible to modify the value of the field being returned. See example 1.
@@ -457,6 +464,7 @@ class Dog(IAnimal):
 chuck = Dog()
 print chuck.Name
 
+<a name=""/>
 given
 
 "given" is used as the entry to a "given ... when" loop. "given" identifies a state. A series of "when" statements may be executed based on the identified state. _ The "given" keyword is currently not implemented. _
@@ -489,6 +497,7 @@ given c:
 	otherwise:
 		print "I can't operate this $c"
 
+<a name=""/>
 goto
 
 "goto" exits a line of code and moves to a named line in the code. The named line must be prefixed wtih a colon. Good programming practice eschews the use of "goto"
@@ -514,6 +523,7 @@ ensure:
      print "Always put the dog back in the pen."
      System.Console.ReadLine()
 
+<a name=""/>
 if
 
 "if" is a conditional statement, followed by a statement that either evaluates to true or false. In block form, the code within the block is executed only if the expression following the if evaluates to true.
@@ -529,6 +539,7 @@ if x > 0: //Evaluates to true
 //Selectively execute a line of code.
 print "x is greater than 0; specifically, x is $x" if x > 0 //Equivalent of the above.
 
+<a name=""/>
 import
 
 "import" is used to include a namespace from other assemblies within your program. If the assembly is not automatically included, the "from" keyword must be included to identify the respective assembly.
@@ -551,6 +562,7 @@ import System.Math
 ### prints 3.1415926535879
 print PI
 
+<a name=""/>
 in
 
 "in" is used in conjunction with "for" to iterate through items in a list. "in" may also be used to test items in a set.
@@ -564,6 +576,7 @@ aList = [1,2,3]
 if 1 in aList:
   print "there is a one in there"
 
+<a name=""/>
 interface
 
 "inteface" is used to define the fields and methods that may be implemented by a class. The implementation is never performed by the interface. Interfaces allow you to establish an API that is the basis for other classes.
@@ -581,6 +594,7 @@ class Dog(IAnimal):
 chuck = Dog()
 print chuck.Name
 
+<a name=""/>
 internal
 
 "internal" is a keyword that precedes a class definition to limit the class to the assembly in which it is found.
@@ -589,6 +603,7 @@ Examples
 internal class Cat:
 	pass
 
+<a name=""/>
 is
 
 "is" is an equvalence operator keyword that is used to test a value. "is" may not be used with ints, doubles, or boolean types. "is" is commonly used to test for null.
@@ -613,6 +628,7 @@ print b is a //false
 d = a
 print d is a //true
 
+<a name=""/>
 isa
 
 "isa" determines if one element is an instance of a specific type.
@@ -643,6 +659,7 @@ j as string = "the jig is up"
 if j isa string:
   print "j really isa string"
 
+<a name=""/>
 not
 
 "not" is used with "is" to perform a negative comparison. "not" can also be used in logical expressions.
@@ -664,6 +681,7 @@ i = 0
 if not i == 1:
   print "i is not one"
 
+<a name=""/>
 null
 
 "null" is a keyword used to specify a value is absent.
@@ -674,6 +692,7 @@ j as string = null
 if j is null:
 	print "j is null. Assign a value"
 
+<a name=""/>
 of
 
 "of" is used to specify type arguments to a generic type or method.
@@ -687,6 +706,7 @@ import System
 names = ("Betty", "Charlie", "Allison") 
 Array.Sort[of string](names)
 
+<a name=""/>
 or
 
 "or" is a logical operator that is applied to test if either of two boolean expressions are true.
@@ -698,12 +718,15 @@ b as bool = false
 if a or b:
     print "c"
 
+<a name=""/>
 otherwise
 
 "otherwise" is part of the conditional phrase "given ... when ... otherwise". The otherwise block is executed for a given state if none of the when conditions match. _ The otherwise keyword is not yet implemented _
 Examples
 
 See examples for "given".
+
+<a name=""/>
 override
 
 "override" is used in a derived class to declare that a method is to be used instead of the inherited method. "override" may only be used on methods that are defined as "virtual" or "abstract" in the parent class.
@@ -723,6 +746,7 @@ b.Execute()
 d.Execute()
 (d cast Base).Execute()
 
+<a name=""/>
 namespace
 
 "namespace" is a name that uniquely identifies a set of objects so there is no ambiguity when objects from different sources are used together. To declare a namespace place the namespace followed by the name you choose at the top of the file.
@@ -733,6 +757,8 @@ _need an example added here_
 partial
 
 "partial" is (insert text here)
+
+<a name=""/>
 pass
 
 "pass" is a keyword used when you do not want to do anything in a block of code.
@@ -747,6 +773,7 @@ Example 2
 if x is true:
 	pass
 
+<a name=""/>
 public
 
 "public" is used to define a class, method, or field as available to all. "public class" is never required because a defined class defaults to public.
@@ -761,6 +788,7 @@ Example 2
 public def simpleFunction():
 	return 1
 
+<a name=""/>
 protected
 
 "protected" is a keyword used to declare a class, method, or field as visible only within its containing class. Fields are by default protected. Prefixing a field name with an underscore  is recommended practice.
@@ -776,6 +804,7 @@ class Dog:
 	protected def digest():
 		pass
 
+<a name=""/>
 private
 
 "private" is keyword used to declare a class, method, or field visible within only its containing class and inherited classes..
@@ -799,6 +828,8 @@ class Human:
 raise
 
 "raise" is (insert text here)
+
+<a name=""/>
 ref
 
 "ref" makes a parameter be passed by reference instead of by value. This allows you to change a variable's value outside of the context where it is being used
@@ -815,6 +846,8 @@ print x //-->4
 retry
 
 "retry" is not yet implemented.
+
+<a name=""/>
 return
 
 "return" is a keyword use to state the value to be returned from a function definition
@@ -829,6 +862,7 @@ Example 2
 def Add(intA as int, intB as int):
 	return (intA + intB)
 
+<a name=""/>
 self
 
 "self" is used to reference the current class. "self" is not required for boo but may be used to add clarity to the code. "self" is synonymous with the c# keyword "this".
@@ -862,6 +896,8 @@ fluffy.Name = 'Fluffy'
 static
 
 "static" is (insert text here)
+
+<a name=""/>
 struct
 
 "struct" is short for structure. A structure is similar to a class except it defines value types rather than reference types.
@@ -884,6 +920,8 @@ print c.X, c.Y
 success
 
 "success" is not yet implemented.
+
+<a name=""/>
 super
 
 "super" is used to reference a base class from a child class when one wants to execute the base behavior.
@@ -901,6 +939,7 @@ class SubClass(SuperClass):
 s = SubClass()
 s.printMethod()
 
+<a name=""/>
 transient
 
 "transient" transient marks a member as not to be serialized. By default, all members in Boo are serializable.
@@ -918,6 +957,7 @@ a as bool = true
 if a is true:
 	print "as true as true can be"
 
+<a name=""/>
 try
 
 "try" is used with the "ensure" and "except" keywords to test whether a block of code executes without error.
@@ -925,6 +965,7 @@ Examples
 
 _see keyword ensure for examples_
 
+<a name=""/>
 typeof
 
 typeof returns a Type instance. Unnecessary, in Boo since you can pass by type directly.
@@ -934,6 +975,7 @@ anInteger = typeof(int)
 #or, the boo way:
 anotherInteger = int
 
+<a name=""/>
 unless
 
 "unless" is similar to the "if" statement, except that it executes the block of code unless the expression is true.
@@ -943,6 +985,7 @@ x = 0
 unless x >= 54:
 	print "x is less than 54."
 
+<a name=""/>
 virtual
 
 "virtual" is a keyword that may precede the 'def' keyword when the developer wishes to provide the ability to override a defined method in a child class. The 'virtual' keyword is used in the parent class.
@@ -956,12 +999,15 @@ class Dog(Mammal):
 	override def MakeSound():
 		print "Bark"
 
+<a name=""/>
 when
 
 "when" is used with the "given" keyword to identify the condition in a which the "given" value may be executed. _b "when" is currently not implemented.
 Examples
 
 see examples for the "given" keyword.
+
+<a name=""/>
 while
 
 "while" will execute a block of code as long as the expression it evaluates is true.
@@ -974,6 +1020,7 @@ i = 0
 while i > 3:
 	print i
 
+<a name=""/>
 yield
 
 "yield" is similar to "return" only it can be called multiple times within a single method.
