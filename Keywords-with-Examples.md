@@ -810,28 +810,28 @@ class Dog:
 ```boo
 private class Dog:
 	pass
-
-Example 2
-
+```
+**Example 2**
+```boo
 class Human:
 	private def DigestFood():
 		pass
-
-Example 3
-
+```
+**Example 3**
+```boo
 class Human:
 	private heart as string
 ```
-raise
 
+<a name="raise"/>
+### raise
 "raise" is (insert text here)
 
-<a name=""/>
-ref
-
-"ref" makes a parameter be passed by reference instead of by value. This allows you to change a variable's value outside of the context where it is being used
-Examples
-
+<a name="ref"/>
+### ref
+"ref" makes a parameter be passed by reference instead of by value. This allows you to change a variable's value outside of the context where it is being used  
+**Examples**
+```boo
 def dobyref(ref x as int):
     x = 4
 
@@ -839,32 +839,32 @@ x = 1
 print x //-->1
 dobyref(x)
 print x //-->4
+```
 
-retry
-
+<a name="retry"/>
+### retry
 "retry" is not yet implemented.
 
-<a name=""/>
-return
-
-"return" is a keyword use to state the value to be returned from a function definition
-Examples
-Example 1
-
+<a name="return"/>
+### return
+"return" is a keyword use to state the value to be returned from a function definition 
+**Examples**  
+**Example 1**
+```boo
 def printOne():
 	return "One"
-
-Example 2
-
+```
+**Example 2**
+```boo
 def Add(intA as int, intB as int):
 	return (intA + intB)
+```
 
-<a name=""/>
-self
-
-"self" is used to reference the current class. "self" is not required for boo but may be used to add clarity to the code. "self" is synonymous with the c# keyword "this".
-Examples
-
+<a name="self"/>
+### self
+"self" is used to reference the current class. "self" is not required for boo but may be used to add clarity to the code. "self" is synonymous with the c# keyword "this".  
+**Examples**
+```boo
 class Point():
   [property(Xcoordinate)] _xcoordinate as double
   [property(Ycoordinate)] _ycoordinate as double
@@ -873,12 +873,13 @@ class Point():
   def constructor(one as double, two as double):
     self.Xcoordinate = one
     self.Ycoordinate = two
+```
 
-set
-
-"set" is a keyword used to define a field as writeable.
-Examples
-
+<a name="set"/>
+### set
+"set" is a keyword used to define a field as writeable.  
+**Examples**
+```boo
 class Cat:
 	_name as string
 	Name as string:
@@ -889,19 +890,19 @@ class Cat:
 
 fluffy = Cat()
 fluffy.Name = 'Fluffy'
+```
 
-static
-
+<a name="static"/>
+### static
 "static" is (insert text here)
 
-<a name=""/>
-struct
-
+<a name="struct"/>
+### struct
 "struct" is short for structure. A structure is similar to a class except it defines value types rather than reference types.
 
-Refer to the Boo Primer for more information on structures.
-Examples
-
+Refer to the Boo Primer for more information on structures.  
+**Examples**
+```boo
 struct Coordinate:
      X as int
      Y as int
@@ -913,17 +914,17 @@ c as Coordinate
 print c.X, c.Y
 c = Coordinate(3, 5)
 print c.X, c.Y
+```
 
-success
-
+<a name="success"/>
+### success
 "success" is not yet implemented.
 
-<a name=""/>
-super
-
-"super" is used to reference a base class from a child class when one wants to execute the base behavior.
-Examples
-
+<a name="super"/>
+### super
+"super" is used to reference a base class from a child class when one wants to execute the base behavior.  
+**Examples**
+```boo
 class SuperClass:
     def printMethod():
         print "Printed in SuperClass"
@@ -935,59 +936,58 @@ class SubClass(SuperClass):
 
 s = SubClass()
 s.printMethod()
+```
 
-<a name=""/>
-transient
-
-"transient" transient marks a member as not to be serialized. By default, all members in Boo are serializable.
-Examples
+<a name="transient"/>
+### transient
+"transient" transient marks a member as not to be serialized. By default, all members in Boo are serializable.  
+**Examples**
 
 _please insert example_
 
+<a name="true"/>
 true
-
-"true" is keyword used to represent a positive boolean outcome.
-Examples
-
+"true" is keyword used to represent a positive boolean outcome.  
+**Examples**
+```boo
 a as bool = true
 
 if a is true:
 	print "as true as true can be"
+```
 
-<a name=""/>
-try
+<a name="try"/>
+### try
 
-"try" is used with the "ensure" and "except" keywords to test whether a block of code executes without error.
-Examples
+"try" is used with the "ensure" and "except" keywords to test whether a block of code executes without error.  
+**Examples**
 
 _see keyword ensure for examples_
 
-<a name=""/>
-typeof
-
-typeof returns a Type instance. Unnecessary, in Boo since you can pass by type directly.
-Examples
-
+<a name="typeof"/>
+### typeof
+typeof returns a Type instance. Unnecessary, in Boo since you can pass by type directly.  
+**Examples**
+```boo
 anInteger = typeof(int)
 #or, the boo way:
 anotherInteger = int
-
-<a name=""/>
-unless
-
-"unless" is similar to the "if" statement, except that it executes the block of code unless the expression is true.
-Examples
-
+```
+<a name="unless"/>
+### unless
+"unless" is similar to the "if" statement, except that it executes the block of code unless the expression is true.  
+**Examples**
+```boo
 x = 0
 unless x >= 54:
 	print "x is less than 54."
+```
 
-<a name=""/>
-virtual
-
-"virtual" is a keyword that may precede the 'def' keyword when the developer wishes to provide the ability to override a defined method in a child class. The 'virtual' keyword is used in the parent class.
-Examples
-
+<a name="virtual"/>
+### virtual
+"virtual" is a keyword that may precede the 'def' keyword when the developer wishes to provide the ability to override a defined method in a child class. The 'virtual' keyword is used in the parent class.  
+**Examples**
+```boo
 class Mammal:
 	virtual def MakeSound():
 		print "Roar"
@@ -995,34 +995,34 @@ class Mammal:
 class Dog(Mammal):
 	override def MakeSound():
 		print "Bark"
+```
 
-<a name=""/>
-when
-
-"when" is used with the "given" keyword to identify the condition in a which the "given" value may be executed. _b "when" is currently not implemented.
-Examples
+<a name="when"/>
+### when
+"when" is used with the "given" keyword to identify the condition in a which the "given" value may be executed. _b "when" is currently not implemented.  
+**Examples**
 
 see examples for the "given" keyword.
 
-<a name=""/>
-while
 
+<a name="while"/>
+### while
 "while" will execute a block of code as long as the expression it evaluates is true.
 
-It is useful in cases where a variable must constantly be evalulated (in another thread, perhaps) , such as checking to make sure a socket still has a connection before emptying a buffer (filled by another thread, perhaps).
-Examples
-
+It is useful in cases where a variable must constantly be evaluated (in another thread, perhaps) , such as checking to make sure a socket still has a connection before emptying a buffer (filled by another thread, perhaps).  
+**Examples**
+```boo
 i = 0
 
 while i > 3:
 	print i
+```
 
-<a name=""/>
-yield
-
-"yield" is similar to "return" only it can be called multiple times within a single method.
-Examples
-
+<a name="yield"/>
+### yield
+"yield" is similar to "return" only it can be called multiple times within a single method.  
+**Examples**
+```boo
 def TestGenerator():
   i = 1
   yield i
@@ -1031,4 +1031,4 @@ def TestGenerator():
     yield i
 
 print List(TestGenerator())
-
+```
