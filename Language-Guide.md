@@ -16,7 +16,7 @@
 * [Hashtables](./Hashtables)
 * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
 * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
-* How to Run
+* [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
 * [Import](./Language-Guide:-Import)
 * [Interfaces](./Language-Guide:-Interfaces)
 * Keywords with Examples
