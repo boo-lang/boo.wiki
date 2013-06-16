@@ -22,20 +22,20 @@ Added by Rodrigo B. de Oliveira
   * [Loops](./Language-Guide:-Loops)
   * [Exception Handling](./Language-Guide:-Exception-Handling)
   * [Closures](https://github.com/bamboo/boo/wiki/Closures)
-  * Generators
+  * [Generators](https://github.com/bamboo/boo/wiki/Generators)
 
 * Types and Structures
-        Data types
-            Type Inference
-            Casting Types
-            Duck Typing
-            Callable Types and Events
-            User-defined value types aka structs
-            Builtin Literals
-        Lists And Arrays
-        Hashtables
-        Slicing
-        Modules
+  * [Data Types](./Language-Guide:-Data-Types)
+    * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
+    * [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
+    * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
+    * [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) and [Events](./Language-Guide:-Events)
+    * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
+    * Builtin Literals
+  * Lists And Arrays
+  * Hashtables
+  * Slicing
+  * Modules
 
 * Object-oriented Features
         Classes
@@ -54,12 +54,12 @@ Added by Rodrigo B. de Oliveira
 * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
 * [Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Compiler)
 
-* [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
+* 
 * [Classes](./Language-Guide:-Classes)
 
-* [Data Types](./Language-Guide:-Data-Types)
+* 
 * [Enums](./Language-Guide:-Enums)
-* [Events](./Language-Guide:-Events)
+* 
 * 
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
 * 
@@ -83,5 +83,5 @@ Added by Rodrigo B. de Oliveira
 
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
-* [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
-* [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
+* 
+* 
