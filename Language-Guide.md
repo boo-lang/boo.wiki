@@ -31,10 +31,10 @@ Added by Rodrigo B. de Oliveira
     * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
     * [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) and [Events](./Language-Guide:-Events)
     * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
-    * Builtin Literals
-  * Lists And Arrays
-  * Hashtables
-  * Slicing
+    * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
+  * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
+  * [Hashtables](./Hashtables)
+  * [Slicing](./Language-Guide:-Slicing)
   * Modules
 
 * Object-oriented Features
@@ -65,20 +65,20 @@ Added by Rodrigo B. de Oliveira
 * 
 
 * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
-* [Hashtables](./Hashtables)
+* 
 * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
 * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
 * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
 
 * [Interfaces](./Language-Guide:-Interfaces)
 * [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
-* [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
+* 
 * 
 * [Macros](./Language-Guide:-Macros)
 * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
 * [Operator Overloading](./Language-Guide:-Operator-Overloading)
 * 
-* [Slicing](./Language-Guide:-Slicing)
+* 
 
 
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
