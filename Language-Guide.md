@@ -38,11 +38,11 @@ Added by Rodrigo B. de Oliveira
   * Modules
 
 * Object-oriented Features
-        Classes
-        Fields And Properties
-        Interfaces
-        Operator overloading
-        Enums
+  * [Classes](./Language-Guide:-Classes)
+  * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
+  * [Interfaces](./Language-Guide:-Interfaces)
+  * [Operator Overloading](./Language-Guide:-Operator-Overloading)
+  * [Enums](./Language-Guide:-Enums)
 
 * Advanced Features
         Macros (for developers, see also Syntactic Macros)
@@ -55,13 +55,13 @@ Added by Rodrigo B. de Oliveira
 * [Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Compiler)
 
 * 
-* [Classes](./Language-Guide:-Classes)
+* 
 
 * 
-* [Enums](./Language-Guide:-Enums)
 * 
 * 
-* [Fields and Properties](./Language-Guide:-Fields-and-Properties)
+* 
+* 
 * 
 
 * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
@@ -70,13 +70,13 @@ Added by Rodrigo B. de Oliveira
 * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
 * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
 
-* [Interfaces](./Language-Guide:-Interfaces)
+* 
 * [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 * 
 * 
 * [Macros](./Language-Guide:-Macros)
 * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
-* [Operator Overloading](./Language-Guide:-Operator-Overloading)
+* 
 * 
 * 
 
