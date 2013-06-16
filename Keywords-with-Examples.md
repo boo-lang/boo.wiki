@@ -3,7 +3,7 @@ Added by betson betson
 ## Boo Keywords
 ### Index
 
-[Abstract](#abstract)  
+[abstract](#abstract)  
 and  
 as  
 AST
