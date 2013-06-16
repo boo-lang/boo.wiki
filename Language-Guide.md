@@ -18,11 +18,11 @@ Added by Rodrigo B. de Oliveira
   *       [Generics](./Generics)
 
 * Procedural Programming
-        Functions and Parameters
-        Loops
-        Exception Handling
-        Closures
-        Generators
+  * [Functions](./Language-Guide:-Functions) and [Parameters](./Language-Guide:-Parameters)
+  * [Loops](./Language-Guide:-Loops)
+  * [Exception Handling](./Language-Guide:-Exception-Handling)
+  * [Closures](https://github.com/bamboo/boo/wiki/Closures)
+  * Generators
 
 * Types and Structures
         Data types
@@ -60,9 +60,9 @@ Added by Rodrigo B. de Oliveira
 * [Data Types](./Language-Guide:-Data-Types)
 * [Enums](./Language-Guide:-Enums)
 * [Events](./Language-Guide:-Events)
-* [Exception Handling](./Language-Guide:-Exception-Handling)
+* 
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
-* [Functions](./Language-Guide:-Functions)
+* 
 
 * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
 * [Hashtables](./Hashtables)
@@ -73,11 +73,11 @@ Added by Rodrigo B. de Oliveira
 * [Interfaces](./Language-Guide:-Interfaces)
 * [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
-* [Loops](./Language-Guide:-Loops)
+* 
 * [Macros](./Language-Guide:-Macros)
 * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
 * [Operator Overloading](./Language-Guide:-Operator-Overloading)
-* [Parameters](./Language-Guide:-Parameters)
+* 
 * [Slicing](./Language-Guide:-Slicing)
 
 
