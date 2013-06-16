@@ -15,7 +15,7 @@
 * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
 * [Hashtables](./Hashtables)
 * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
-* How to Edit
+* [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
 * How to Run
 * [Import](./Language-Guide:-Import)
 * [Interfaces](./Language-Guide:-Interfaces)
