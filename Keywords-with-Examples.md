@@ -134,7 +134,7 @@ while x < 10:
   break
 ```
 
-<a name="calleable"/>
+<a name="callable"/>
 ### callable
 "callable" allows function or type to be called by another.  
 **Examples**
@@ -464,7 +464,7 @@ print chuck.Name
 ```
 
 <a name="given"/>
-given### 
+### given
 "given" is used as the entry to a "given ... when" loop. "given" identifies a state. A series of "when" statements may be executed based on the identified state. _ The "given" keyword is currently not implemented.  
 **Examples**  
 Example 1
@@ -946,7 +946,7 @@ s.printMethod()
 _please insert example_
 
 <a name="true"/>
-true
+### true
 "true" is keyword used to represent a positive boolean outcome.  
 **Examples**
 ```boo
