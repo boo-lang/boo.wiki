@@ -657,13 +657,13 @@ j as string = "the jig is up"
 if j isa string:
   print "j really isa string"
 ```
-<a name=""/>
-not
 
-"not" is used with "is" to perform a negative comparison. "not" can also be used in logical expressions.
-Examples
-Example 1
-
+<a name="not"/>
+### not
+"not" is used with "is" to perform a negative comparison. "not" can also be used in logical expressions.  
+**Examples**  
+**Example 1**
+```boo
 class Cat:
      pass
 class Dog:
@@ -672,30 +672,30 @@ class Dog:
 dale = Cat()
 if not dale isa Dog:
      print "dale must be a cat"
-
-Example 2
-
+```
+**Example 2**
+```boo
 i = 0
 if not i == 1:
   print "i is not one"
+```
 
-<a name=""/>
-null
-
-"null" is a keyword used to specify a value is absent.
-Examples
-
+<a name="null"/>
+### null
+"null" is a keyword used to specify a value is absent.  
+**Examples**
+```boo
 j as string = null
 
 if j is null:
 	print "j is null. Assign a value"
+```
 
-<a name=""/>
-of
-
-"of" is used to specify type arguments to a generic type or method.
-Examples
-
+<a name="of"/>
+### of
+"of" is used to specify type arguments to a generic type or method.  
+**Examples**
+```boo
 myList = List[of int]()
 myList.Add(1)  # success!
 myList.Add('f') # failure, oh horrible, horrible failure.
@@ -703,33 +703,33 @@ myList.Add('f') # failure, oh horrible, horrible failure.
 import System
 names = ("Betty", "Charlie", "Allison") 
 Array.Sort[of string](names)
+```
 
-<a name=""/>
-or
-
-"or" is a logical operator that is applied to test if either of two boolean expressions are true.
-Examples
-
+<a name="or"/>
+### or
+"or" is a logical operator that is applied to test if either of two boolean expressions are true.  
+**Examples**
+```boo
 a as bool = true
 b as bool = false
 
 if a or b:
     print "c"
+```
 
-<a name=""/>
-otherwise
-
-"otherwise" is part of the conditional phrase "given ... when ... otherwise". The otherwise block is executed for a given state if none of the when conditions match. _ The otherwise keyword is not yet implemented _
-Examples
+<a name="otherwise"/>
+### otherwise
+"otherwise" is part of the conditional phrase "given ... when ... otherwise". The otherwise block is executed for a given state if none of the when conditions match. _ The otherwise keyword is not yet implemented  
+**Examples**
 
 See examples for "given".
 
-<a name=""/>
-override
 
-"override" is used in a derived class to declare that a method is to be used instead of the inherited method. "override" may only be used on methods that are defined as "virtual" or "abstract" in the parent class.
-Examples
-
+<a name="override"/>
+### override
+"override" is used in a derived class to declare that a method is to be used instead of the inherited method. "override" may only be used on methods that are defined as "virtual" or "abstract" in the parent class.  
+**Examples**
+```boo
 class Base:
   virtual def Execute():
     print 'From Base'
@@ -743,7 +743,7 @@ d = Derived()
 b.Execute()
 d.Execute()
 (d cast Base).Execute()
-
+```
 <a name=""/>
 namespace
 
