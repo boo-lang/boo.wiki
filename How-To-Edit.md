@@ -4,5 +4,5 @@ You can use any text editor to create and edit boo source files. The important t
 
 I spend most of my time with [Boo Explorer](https://github.com/bamboo/boo/wiki/Boo-Explorer) and [JEdit](https://github.com/bamboo/boo/wiki/JEdit).
 
-The [SharpDevelop IDE](http://www.icsharpcode.net/OpenSource/SD/) comes with boo included.
+The [SharpDevelop IDE](http://www.icsharpcode.net/OpenSource/SD/) comes with boo included.  
 There is also now an add-in for the SharpDevelop IDE included with the latest boo sources.
