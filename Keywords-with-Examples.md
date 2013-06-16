@@ -3,9 +3,9 @@ Added by betson betson
 ## Boo Keywords
 ### Index
 
-[Abstract](#abstract)
-and
-as
+[Abstract](#abstract)  
+and  
+as  
 AST
 break
 callable
