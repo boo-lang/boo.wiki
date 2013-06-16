@@ -74,7 +74,7 @@ yield
 
 <a name="abstract"/>
 ### abstract
-"abstract" is used to designate a class as a base class. A derivative of the abstract class must implement all of its abstract methods and properties.
+"abstract" is used to designate a class as a base class. A derivative of the abstract class must implement all of its abstract methods and properties.  
 **Examples**
 ```boo
 abstract class base:
@@ -85,7 +85,7 @@ class foo(base):
 
 <a name="and"/>
 ### and
-"and" is a logical operator that is applied to test if two boolean expressions are true.
+"and" is a logical operator that is applied to test if two boolean expressions are true.  
 Examples
 ```boo
 a as bool = true
