@@ -371,7 +371,7 @@ See examples under the "ensure" keyword.
 <a name="final"/>
 ### final
 "final" is a keyword used to identify a class that cannot have subclasses. final may also be used to declare a field as a constant.  
-**Examples**
+**Examples**  
 **Example 1**
 ```boo
 final class Rectangle():
