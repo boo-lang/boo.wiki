@@ -1,10 +1,62 @@
+Added by Rodrigo B. de Oliveira
+
+### Welcome to the boo user guide.
+### Contents
+
+* Basic Features of Boo
+* * [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
+* * [Import](./Language-Guide:-Import)
+* * [Comments](./Language-Guide:-Comments)
+* * [Builtin Functions Summary](https://github.com/bamboo/boo/wiki/Builtin-Functions-Summary)
+
+* Using .NET's Standard Class Library
+        General .NET Help
+        String Operations
+        Site Index
+        Regular Expressions
+        XML Serialization
+        Generics
+
+* Procedural Programming
+        Functions and Parameters
+        Loops
+        Exception Handling
+        Closures
+        Generators
+
+* Types and Structures
+        Data types
+            Type Inference
+            Casting Types
+            Duck Typing
+            Callable Types and Events
+            User-defined value types aka structs
+            Builtin Literals
+        Lists And Arrays
+        Hashtables
+        Slicing
+        Modules
+
+* Object-oriented Features
+        Classes
+        Fields And Properties
+        Interfaces
+        Operator overloading
+        Enums
+
+* Advanced Features
+        Macros (for developers, see also Syntactic Macros)
+        Extensible Compiler Architecture
+* Keywords with examples
+
+
 * [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
 * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
 * [Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Compiler)
-* [Builtin Functions Summary](https://github.com/bamboo/boo/wiki/Builtin-Functions-Summary)
+
 * [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
 * [Classes](./Language-Guide:-Classes)
-* [Comments](./Language-Guide:-Comments)
+
 * [Data Types](./Language-Guide:-Data-Types)
 * [Enums](./Language-Guide:-Enums)
 * [Events](./Language-Guide:-Events)
@@ -17,7 +69,7 @@
 * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
 * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
 * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
-* [Import](./Language-Guide:-Import)
+
 * [Interfaces](./Language-Guide:-Interfaces)
 * [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
@@ -28,7 +80,7 @@
 * [Parameters](./Language-Guide:-Parameters)
 * [Slicing](./Language-Guide:-Slicing)
 * [String Operations](./Language-Guide:-String-Operations)
-* [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
+
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
 * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
