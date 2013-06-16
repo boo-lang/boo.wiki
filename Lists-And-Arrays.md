@@ -1,11 +1,13 @@
-Lists
+Added by dholton dholton
+
+**Lists**
 
 Lists are mutable sequences of items. They are similar to lists in Python.
 
 Lists are surrounded by brackets, just like python: [1,2,3]
 
 Here is some sample code demonstrating different operations you can do on lists:
-
+```boo
 //the "as List" is optional:
 mylist as List = ["foo", "bar", "baz", 0, 1, 2]
 print mylist
@@ -98,8 +100,9 @@ mylist = mylist * 3
 print mylist
 
 mylist.Clear()
+```
 
-Arrays
+**Arrays**
 
 Arrays are similar to arrays in C, C#, or Java. They are initialized to a certain fixed length, and all the items in an array are generally of the same type (int, string, etc.).
 
@@ -108,7 +111,7 @@ In boo, arrays use parentheses to surround the items instead of brackets: (1,2,3
 If you need to declare the type of an array, use parentheses surrounding the type of item in the array, such as (int) for an array of ints or (object) for an array of objects.
 
 Boo's arrays and lists are zero-based, so the first item is item 0, the 2nd is item 1, etc.
-
+```boo
 //Create an array with 3 strings - the 'as (string)' part is optional
 myarray as (string) = ("one", "two", "three")
 for i in myarray:
@@ -137,13 +140,14 @@ for i in array2:
 // Append two arrays:
 a = (1, 2) + (3, 4)
 assert a == (1, 2, 3, 4)
+```
 
-Byte arrays and Char Arrays
+**Byte arrays and Char Arrays**
 
 Creating byte arrays - arrays of type (byte).
 
 Boo right now doesn't support implicitly converting int literals to type byte, so you need to use the array() builtin function.
-
+```boo
 #won't work: bytes as (byte) = (1,2,3,4,5)
 
 //int to byte
@@ -163,11 +167,12 @@ for b in bytes:
 bytes = System.Text.ASCIIEncoding().GetBytes("abcABC")
 for b in bytes:
 	print b
+```
 
 Char arrays - arrays of type (char).
 
 Boo also right now doesn't have support for implicitly converting single character string literals (like "a") to the char type. A workaround it to use slicing ("a"0), but in this case you can use the ToCharArray method of the string class instead:
-
+```boo
 #won't work: charbytes as (char) = ("a", "b", "c")
 
 //String.ToCharArray()
@@ -177,11 +182,12 @@ print charbytes.GetType() //-> System.Char[]
 
 for b in charbytes:
 	print b
+```
 
-Creating an empty, zero-length array
+**Creating an empty, zero-length array**
 
 Sometimes a system function might require passing an array even if it is empty. Here are some ways to create an empty zero-length array of type (object):
-
+```boo
 emptyArray = array(object, 0)
 
 //other ways:
@@ -191,12 +197,13 @@ emptyArray = array([])
 
 //If the type is to be (object), then you can simply use:
 emptyArray = (,)
-
-Slicing Lists and Arrays
+```
+### Slicing Lists and Arrays
 
 You can also "slice" lists and arrays to get a particular subset of a list or array.
 
 See Slicing.
-Multidimensional Arrays
+
+### Multidimensional Arrays
 
 Recently boo added support for Multidimensional Arrays, also called rectangular arrays.
