@@ -4,7 +4,7 @@ In the extras directory you're going to find this neat little utility that allow
 
 ### For Windows Users
 
-[booxw](http://dist.codehaus.org/boo/distributions/?M=D) can be found in binary form here.
+booxw can be found in binary form [here](http://dist.codehaus.org/boo/distributions/?M=D).
 
 If you want to build it yourself follow these simple steps:
 
