@@ -45,14 +45,14 @@ Added by Rodrigo B. de Oliveira
   * [Enums](./Language-Guide:-Enums)
 
 * Advanced Features
-        Macros (for developers, see also Syntactic Macros)
-        Extensible Compiler Architecture
-* Keywords with examples
+  * [Macros](./Language-Guide:-Macros) (for developers, see also [Syntactic Macros](./Language-Guide:-Syntactic-Macros))
+  * [Extensible Compiler Architecture](https://github.com/bamboo/boo/wiki/Boo-Compiler)
+* [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 
 
 * [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
 * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
-* [Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Compiler)
+* 
 
 * 
 * 
@@ -71,17 +71,17 @@ Added by Rodrigo B. de Oliveira
 * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
 
 * 
-* [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
 * 
 * 
-* [Macros](./Language-Guide:-Macros)
+* 
+* 
 * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
 * 
 * 
 * 
 
 
-* [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
+* 
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
 * 
 * 
