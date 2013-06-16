@@ -3,7 +3,7 @@ Added by Rodrigo B. de Oliveira
 There are basically three ways to compile your boo code:
 
 *     through the **booc** utility;
-*     through the **booc** task (one of the nant tasks);
+*     through the **booc** task (one of the [nant tasks](https://github.com/bamboo/boo/wiki/Nant-Tasks));
 *     through the Boo.Lang.Compiler API;
 
 ### booc utility
