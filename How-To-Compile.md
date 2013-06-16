@@ -6,31 +6,29 @@ There are basically three ways to compile your boo code:
 *     through the **booc** task (one of the nant tasks);
 *     through the Boo.Lang.Compiler API;
 
-booc utility
-
+### booc utility
+```
 booc -r:System.Windows.Forms -out:build/HelloForms.exe examples/helloforms.boo
 
 booc -t:library -out:build/MyLibrary.dll alibrary.boo
+```
+**Command line arguments**
 
-Command line arguments
-
-    -v, -vv and -vvv - Compiles using verbose mode
-    -r:<reference_name> - adds a reference, where <reference_name> is the library's name. For example:
-
+* -v, -vv and -vvv - Compiles using verbose mode
+* -r:<reference_name> - adds a reference, where <reference_name> is the library's name. For example:
+```
 booc -r:Utilities.dll MyProgram.boo
-
-    -o:<file_name_to_generate>: Forces the generated file to be the specified by <file_name_to_generate>. So,
-
+```
+* -o:<file_name_to_generate>: Forces the generated file to be the specified by <file_name_to_generate>. So,
+```
 booc -o:SpongeBob.exe MyProgram.boo
-
+```
 will create an .exe file named SpongeBob.exe instead of MyProgram.exe
-
-    -t:<type_name_to_generate> - Forces the generation of <type_name_to_generate>. Options may be library - to create a .dll file -, exe and winexe to create executables.
-
-    -p:<pipeline> - adds the step <pipeline> to the compile process
-    -c:<culture> - CultureInfo to use
-    -srcdir:<source_files> - specify where to find the source files.
-    -resource:<file.resources> - specify a resource file
+* -t:<type_name_to_generate> - Forces the generation of <type_name_to_generate>. Options may be library - to create a .dll file -, exe and winexe to create executables.
+* -p:<pipeline> - adds the step <pipeline> to the compile process
+* -c:<culture> - CultureInfo to use
+* -srcdir:<source_files> - specify where to find the source files.
+* -resource:<file.resources> - specify a resource file
 
 booc task
 
