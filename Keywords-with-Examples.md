@@ -429,7 +429,7 @@ if j == false:
 "get" is used to identify a field that is exposed for external access. Use "get" to make a field available as read-only. Use "set" to add write access. "get" is suffixed by a colon when implemented and includes a return statement. It is possible to modify the value of the field being returned. See example 1.
 
 "get" is also used when defining an interface to define which fields should be implemented as accessible. When "get" is used to define an interface the colon and return statements are excluded. See example 2.  
-**Examples**
+**Examples**  
 **Example 1**
 ```boo
 import System
@@ -464,9 +464,9 @@ print chuck.Name
 ```
 
 <a name="given"/>
-**given**
+given### 
 "given" is used as the entry to a "given ... when" loop. "given" identifies a state. A series of "when" statements may be executed based on the identified state. _ The "given" keyword is currently not implemented.  
-**Examples**
+**Examples**  
 Example 1
 ```boo
 lista = ['uno', 2, 'tres', 4, false]
@@ -541,7 +541,7 @@ print "x is greater than 0; specifically, x is $x" if x > 0 //Equivalent of the 
 <a name="import"/>
 ### import
 "import" is used to include a namespace from other assemblies within your program. If the assembly is not automatically included, the "from" keyword must be included to identify the respective assembly.  
-**Example**
+**Example**  
 **Example 1**
 ```boo
 import System
@@ -564,7 +564,7 @@ print PI
 <a name="in"/>
 ### in
 "in" is used in conjunction with "for" to iterate through items in a list. "in" may also be used to test items in a set.  
-**Examples**
+**Examples**  
 **Example 1**
 
 See examples for the keyword "for".
@@ -658,6 +658,13 @@ if j isa string:
   print "j really isa string"
 ```
 
+<a name="namespace"/>
+### namespace
+"namespace" is a name that uniquely identifies a set of objects so there is no ambiguity when objects from different sources are used together. To declare a namespace place the namespace followed by the name you choose at the top of the file.  
+**Examples**
+
+_need an example added here_
+
 <a name="not"/>
 ### not
 "not" is used with "is" to perform a negative comparison. "not" can also be used in logical expressions.  
@@ -744,55 +751,47 @@ b.Execute()
 d.Execute()
 (d cast Base).Execute()
 ```
-<a name=""/>
-namespace
 
-"namespace" is a name that uniquely identifies a set of objects so there is no ambiguity when objects from different sources are used together. To declare a namespace place the namespace followed by the name you choose at the top of the file.
-Examples
-
-_need an example added here_
-
-partial
-
+<a name="partial"/>
+### partial
 "partial" is (insert text here)
 
-<a name=""/>
-pass
-
-"pass" is a keyword used when you do not want to do anything in a block of code.
-Examples
-Example 1
-
+<a name="pass"/>
+### pass
+"pass" is a keyword used when you do not want to do anything in a block of code.  
+**Examples**  
+**Example 1**
+```boo
 def Cat():
 	pass
-
-Example 2
-
+```
+**Example 2**
+```boo
 if x is true:
 	pass
+```
 
-<a name=""/>
-public
-
-"public" is used to define a class, method, or field as available to all. "public class" is never required because a defined class defaults to public.
-Example
-Example 1
-
+<a name="public"/>
+### public
+"public" is used to define a class, method, or field as available to all. "public class" is never required because a defined class defaults to public.  
+**Example**  
+**Example 1**
+```boo
 public class Cat:
 	pass
-
-Example 2
-
+```
+**Example 2**
+```boo
 public def simpleFunction():
 	return 1
+```
 
-<a name=""/>
-protected
-
-"protected" is a keyword used to declare a class, method, or field as visible only within its containing class. Fields are by default protected. Prefixing a field name with an underscore  is recommended practice.
-Examples
-Example 1
-
+<a name="protected"/>
+### protected
+"protected" is a keyword used to declare a class, method, or field as visible only within its containing class. Fields are by default protected. Prefixing a field name with an underscore  is recommended practice.  
+**Examples**  
+**Example 1**
+```boo
 class Cat:
 	_name as string
 
@@ -801,14 +800,14 @@ Example 2
 class Dog:
 	protected def digest():
 		pass
+```
 
-<a name=""/>
-private
-
-"private" is keyword used to declare a class, method, or field visible within only its containing class and inherited classes..
-Examples
-Example 1
-
+<a name="private"/>
+### private
+"private" is keyword used to declare a class, method, or field visible within only its containing class and inherited classes..  
+**Examples**  
+**Example 1**
+```boo
 private class Dog:
 	pass
 
@@ -822,7 +821,7 @@ Example 3
 
 class Human:
 	private heart as string
-
+```
 raise
 
 "raise" is (insert text here)
