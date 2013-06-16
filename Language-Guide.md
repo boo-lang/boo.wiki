@@ -4,18 +4,18 @@ Added by Rodrigo B. de Oliveira
 ### Contents
 
 * Basic Features of Boo
-* * [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
-* * [Import](./Language-Guide:-Import)
-* * [Comments](./Language-Guide:-Comments)
-* * [Builtin Functions Summary](https://github.com/bamboo/boo/wiki/Builtin-Functions-Summary)
+  * [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
+  * [Import](./Language-Guide:-Import)
+  * [Comments](./Language-Guide:-Comments)
+  * [Builtin Functions Summary](https://github.com/bamboo/boo/wiki/Builtin-Functions-Summary)
 
-* Using .NET's Standard Class Library
-        General .NET Help
-        String Operations
-        Site Index
-        Regular Expressions
-        XML Serialization
-        Generics
+* Using .NET's Standard [Class Library](http://msdn.microsoft.com/en-us/library/ff361664.aspx)
+  * [General .NET Help](https://github.com/bamboo/boo/wiki/General-Help)
+  *       [String Operations](./Language-Guide:-String-Operations)
+  *       [Site Index](https://github.com/bamboo/boo/wiki/_pages)
+  *       [Regular Expressions](https://github.com/bamboo/boo/wiki/Regular-Expressions)
+  *       [XML Serialization](https://github.com/bamboo/boo/wiki/XML-Serialization)
+  *       [Generics](./Generics)
 
 * Procedural Programming
         Functions and Parameters
@@ -63,7 +63,7 @@ Added by Rodrigo B. de Oliveira
 * [Exception Handling](./Language-Guide:-Exception-Handling)
 * [Fields and Properties](./Language-Guide:-Fields-and-Properties)
 * [Functions](./Language-Guide:-Functions)
-* [Generics](./Generics)
+
 * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started)
 * [Hashtables](./Hashtables)
 * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
@@ -79,7 +79,7 @@ Added by Rodrigo B. de Oliveira
 * [Operator Overloading](./Language-Guide:-Operator-Overloading)
 * [Parameters](./Language-Guide:-Parameters)
 * [Slicing](./Language-Guide:-Slicing)
-* [String Operations](./Language-Guide:-String-Operations)
+
 
 * [Syntactic Macros](./Language-Guide:-Syntactic-Macros)
 * [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
