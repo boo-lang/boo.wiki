@@ -86,7 +86,7 @@ class foo(base):
 <a name="and"/>
 ### and
 "and" is a logical operator that is applied to test if two boolean expressions are true.  
-Examples
+**Examples**
 ```boo
 a as bool = true
 b as bool = true
@@ -94,11 +94,11 @@ b as bool = true
 if a and b:
     print "c"
 ```
-as
 
-The "as" keyword declares a variables type.
-Examples
-
+### as
+The "as" keyword declares a variables type.  
+**Examples**
+```boo
 intVar as int
 boolVar as bool
 words as string
@@ -106,8 +106,9 @@ words as string
 intVar = 6
 boolVar = true
 words = "End of this example"
+```
 
-AST
+### AST
 
 "AST" is used to create AST objects for use with the Boo compiler.
 Examples
@@ -117,7 +118,7 @@ Usage:
   result = ast: /* code block */
 */
 
-break
+### break
 
 "break" is a keyword used to escape program execution. Typically break is used inside a loop and may be coupled with the "if" or "unless" keywords.
 Examples
@@ -130,7 +131,7 @@ while x < 10:
   x += 1   //short-hand for x = x + 1
   break
 
-callable
+### callable
 
 "callable" allows function or type to be called by another.
 Examples
@@ -143,7 +144,7 @@ def Test(input as Sample):
 
 Test(System.Math.Sin)
 
-cast
+### cast
 
 "cast" is a keyword used to explicitly transform a variable from one data type to another.
 Examples
@@ -156,7 +157,7 @@ print '---'
 for item as int in list:
     print item * item
 
-char
+### char
 
 "char" is a data type representing a single character. The char data type is distinct from a string containing a single character. char('t') refers to a System.Char type, whereas "t" or 't' is a System.String.
 Examples
@@ -164,7 +165,7 @@ Examples
 a1 = char('a')
 print a1
 
-class
+### class
 
 "class" is a definition of an object including its properties and methods.
 Examples
@@ -184,13 +185,13 @@ class Dog():
 fido = Dog ("Fido")
 fido.Bark()
 
-constructor
+### constructor
 
 "constructor" is a method belonging to a class that is used to define how an instance of the class should be created. The constructor may include input parameters and may be overloaded.
 Examples
 
 see the examples for the keyword "class"
-continue
+### continue
 
 "continue" is a keyword used to resume program execution at the end of the current loop.
 
@@ -201,7 +202,7 @@ for i in range(10):
     continue if i % 2 == 0
     print i
 
-def
+### def
 
 "def" is used to define a new function or method.
 Examples
@@ -214,7 +215,7 @@ def intReflect(a as int):
 def printFoo():
   print "Foo"
 
-destructor
+### destructor
 
 "destructor" is used to destroy objects. Destructors are necessary to release memory used by non-managed resources in the .NET CLI. Desctructors should never be called explicitly. They can be invoked by implementing the IDisposable() interface.
 Examples
@@ -228,7 +229,7 @@ class Dog:
      def destructor():
          print "$Name is no more"
 
-do
+### do
 
 "do" is synonymous with 'def' for closures. However, "do" reads as an imperative and therefore should be used in an active sense.
 Examples
@@ -249,7 +250,7 @@ c = do(x as int):
 c = def(x as int):
     pass 
 
-elif
+### elif
 
 "elif" is similar the same as the "if" conditional statement in form, except that it needs to be preceded by an if statement or another elif statement and that it is only evaluated (checked) if the if/elif statement preceding it evaulates to false.
 
