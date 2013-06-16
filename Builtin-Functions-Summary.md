@@ -1,5 +1,8 @@
-Here is a summary of boo's built-in functions. The actual source code underlying these functions is in Boo/Lang/Builtins.cs.
-array
+Added by betson betson
+
+Here is a summary of boo's built-in functions. The actual source code underlying these functions is in [Boo/Lang/Builtins.cs](https://github.com/bamboo/boo/blob/master/src/Boo.Lang/Builtins.cs).
+
+**array**
 
 array is a function used to create empty arrays or convert IEnumerable and ICollection objects to arrays. See Lists And Arrays for more info.
 array(object as IEnumerable)
