@@ -19,7 +19,7 @@
 * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
 * [Import](./Language-Guide:-Import)
 * [Interfaces](./Language-Guide:-Interfaces)
-* Keywords with Examples
+* [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples#wiki-final)
 * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
 * [Loops](./Language-Guide:-Loops)
 * [Macros](./Language-Guide:-Macros)
