@@ -1,30 +1,30 @@
 Added by Rodrigo B. de Oliveira
 by Toby Miller
 
-Syntactic macros allow new language constructs to be created.  See Macros for a list of existing ones in boo.
+Syntactic macros allow new language constructs to be created.  See [Macros](https://github.com/bamboo/boo/wiki/Macros) for a list of existing ones in boo.
 
 We could, for example, mimic VisualBasic's with statement.
 
 Given the following code:
-
+```BOO
 fooInstanceWithReallyLongName = Foo()
 fooInstanceWithReallyLongName.f1 = 100
 fooInstanceWithReallyLongName.f2 = "abc"
 fooInstanceWithReallyLongName.DoSomething()
-
+```
 If we define a 'with' macro we could rewrite it like this:
-
+```BOO
 with fooInstanceWithReallyLongName:
     _f1 = 100
     _f2 = "abc"
     _DoSomething()
-
+```
 In boo, macros are CLI objects that implement the Boo.Lang.Compiler.IAstMacro interface. It is interesting to note that there is nothing magic about these objects. They must simply implement the interface the compiler expects. This implies that boo macros can be written in any CLI language!
 
-When an unknown syntactic structure is encountered at compile time, like the with statement above, the compiler will look for the correct IAstMacro class, create an instance, and ask that instance to expand the macro. The compiler identifies the class to use via a simple naming convention. The class name must start with the name of the macro and end with 'Macro'. Additionally the Pascal case naming convention must be used. So in this case the name must be 'WithMacro'.
+When an unknown syntactic structure is encountered at compile time, like the with statement above, the compiler will look for the correct IAstMacro class, create an instance, and ask that instance to expand the macro. The compiler identifies the class to use via a simple naming convention. The class name must start with the name of the macro and end with 'Macro'. Additionally the [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case) naming convention must be used. So in this case the name must be 'WithMacro'.
 
 Here's the code to implement our macro:
-
+```BOO
 import Boo.Lang.Compiler
 import Boo.Lang.Compiler.Ast
 import Boo.Lang.Compiler.Ast.Visitors
@@ -63,7 +63,7 @@ class WithMacro(AbstractAstMacro):
         ne = NameExpander(inst)
         ne.Visit(block)
         return block
-
+```
 Some explanation is in order. The parsing stage of the compiler pipeline parses a source stream into an abstract syntax tree (AST). A subtree, corresponding to the macro, will be passed to the Expand() method. Expand() is responsible for building an AST that will replace the provided subtree.
 
 The subtree corresponding to a macro statement is embodied by the MacroStatement parameter.
@@ -74,13 +74,14 @@ In this case we expect a single argument: a reference to an object. We then trav
 
 There are two classes related specifically to AST traversal: DepthFirstVisitor and DepthFirstTransformer. Both classes walk an AST invoking appropriate methods for each type of element in the tree. In this case, we subclassed DepthFirstTransformer as a convenient way to find and replace ReferenceExpression nodes in the macro's block.
 
-You can find this plus other macro examples in the examples/macros directory.
+You can find this plus other macro examples in the [examples/macros directory](https://github.com/bamboo/boo/tree/master/examples/macros).
 
-A custom macro syntax is also planned.
-Built-in macros
+A [custom macro syntax](http://jira.codehaus.org/browse/BOO-95) is also planned.
+
+**Built-in macros**
 
 Some other examples of macros already implemented in boo:
-
+```boo
 print "hello!"
 
 assert x == true
@@ -93,4 +94,4 @@ using file=File.OpenText(fname): //disposes of file when done
 o1 = object()
 lock o1:  //similar to "synchronized" in java
  pass
-
+```
