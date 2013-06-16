@@ -30,8 +30,8 @@ will create an .exe file named SpongeBob.exe instead of MyProgram.exe
 * -srcdir:<source_files> - specify where to find the source files.
 * -resource:<file.resources> - specify a resource file
 
-booc task
-
+### booc task
+```
 <booc target="winexe" output="build/HelloForms.dll">
    <sources basedir="examples">
       <include name="HelloForms.boo" />
@@ -41,10 +41,10 @@ booc task
       <include name="System.Window.Forms.dll" />
    </references>
 </booc>
-
-Look here for details.
-Boo.Lang.Compiler API
-
+```
+Look [here](https://github.com/bamboo/boo/wiki/Nant-Tasks) for details.
+### Boo.Lang.Compiler API
+```boo
 import Boo.Lang.Compiler
 import Boo.Lang.Compiler.IO
 import Boo.Lang.Compiler.Pipelines
@@ -66,10 +66,10 @@ result = compiler.Run()
 
 // check for errors
 print(join(result.Errors)) if len(result.Errors)
+```
+### Running & Compiling boo programs that use Mono or GTK# on Windows
 
-Running & Compiling boo programs that use Mono or GTK# on Windows
-
-Here are instructions for running and compiling boo scripts that use Mono-only assemblies (such as Mono.GetOptions.dll or gtk-sharp.dll) on a Windows machine. I'm assuming you are already familiar with using the Windows command prompt (the open command here XP powertoy is helpful).
+Here are instructions for running and compiling boo scripts that use Mono-only assemblies (such as Mono.GetOptions.dll or gtk-sharp.dll) on a Windows machine. I'm assuming you are already familiar with using the Windows command prompt.
 
     Download the Windows installer for Mono that includes GTK# and XSP and run it.
 
