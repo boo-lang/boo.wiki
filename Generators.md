@@ -6,5 +6,5 @@ Generators are language constructs capable of producing more than one value when
 
 The following generators are supported:
 * [Generator Expressions](https://github.com/bamboo/boo/wiki/Generator-Expressions)
-* Generator Methods
+* [Generator Methods](https://github.com/bamboo/boo/wiki/Generator-Methods)
 * List Generators
