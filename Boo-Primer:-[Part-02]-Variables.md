@@ -152,7 +152,7 @@ To stop String Interpolation from happening, just escape the dollar sign: \${}
 
 ## <a id="Booleans"/>Booleans
 
-![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Boolean** - A value of `true` or `false` represented internally in binary notation.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Boolean** - A value of `true` or `false` represented internally in binary notation.
 
 Boolean values can only be `true` or `false`, which is very handy for conditional statements, covered in the next section.
 ```boo
@@ -168,7 +168,7 @@ Boolean values can only be `true` or `false`, which is very handy for conditiona
 ```
 ## <a id="ObjectType"/>Object Type
 
-![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Object** - The central concept in the object-oriented programming paradigm.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Object** - The central concept in the object-oriented programming paradigm.
 
 Everything in Boo/.NET is an object.
 
