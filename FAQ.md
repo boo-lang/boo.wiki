@@ -1,3 +1,6 @@
+
+Added by Rodrigo B. de Oliveira
+
 Frequently asked questions. Have a question? Post it here or to one of our Mailing Lists.
 
 ###License
