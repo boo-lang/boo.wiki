@@ -1,4 +1,4 @@
-added by dholton dholton
+Added by dholton dholton
 
 Some resources for learning how to use the standard ADO.NET API for interacting with databases from .NET and Mono:
 
