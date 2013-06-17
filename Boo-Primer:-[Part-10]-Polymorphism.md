@@ -1,4 +1,6 @@
-**Definition: Polymorphism** - The ability for a new object to implement the base functionality of a parent object in a new way.
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png)  **Definition: Polymorphism** - The ability for a new object to implement the base functionality of a parent object in a new way.
 
 Two keywords are used to make Polymorphism happen: `virtual` and `override`.
 
@@ -76,7 +78,7 @@ If I were to leave out the `virtual` and `override` keywords,
 
 This happens because unless the base method is `virtual` or `abstract`, the derived method cannot be declared as `override`.
 
-**Recommendation:** Although you do not have to explicitly declare a method as override when inheriting from a virtual method, you should anyway, in case the signatures of the virtual and overriding methods do not match.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)  **Recommendation:** Although you do not have to explicitly declare a method as override when inheriting from a virtual method, you should anyway, in case the signatures of the virtual and overriding methods do not match.
 
 In order to `override`, the base function must be declared as `virtual` or `abstract`, have the same return type, and accept the same arguments.
 
