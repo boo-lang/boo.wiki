@@ -1,4 +1,4 @@
-Added by Cameron Kenneth Knight
+Added by Cameron Kenneth Knight  
 ![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Function** - A sequence of code which performs a specific task, as part of a larger program, and is grouped as one, or more, statement blocks.
 
 ## <a id="BuiltinFunctions"/>Builtin Functions
