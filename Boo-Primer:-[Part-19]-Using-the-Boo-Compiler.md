@@ -1,3 +1,5 @@
+Added by Cameron Kenneth Knight
+
 The Boo Compiler is typically called in this fashion:
 
 `booc <options> <files>`
