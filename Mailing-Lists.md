@@ -19,6 +19,7 @@ There are also these mailing lists:
 <tr><td> Boo Announcements </td><td> [subscribe](announce-subscribe@boo.codehaus.org) </td><td> [unsubscribe](announce-unsubscribe@boo.codehaus.org) </td><td> [@codehaus](http://archive.boo.codehaus.org/announce) </td></tr>
 <tr><td> Boo Source Control </td><td> [subscribe](scm-subscribe@boo.codehaus.org) </td><td> [unsubscribe](http://archive.boo.codehaus.org/scm) </td><td> [@codehaus](http://archive.boo.codehaus.org/scm) </td></tr>
 </table>
+   **<<<--- THE ABOVE LOOK UGLY (DON'T KNOW HOW TO GET A URL OR EMAIL TO DISPLAY IN A TABLE), BUT NON OF THEM WORK BUT FOR @gmane**
 	
 
 
