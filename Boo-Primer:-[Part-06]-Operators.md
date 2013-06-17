@@ -149,7 +149,9 @@ This is merely a shortcut for `a = a <operator> b`, or in our example `a = a + b
 <tr>
 <td><p> Member </p></td>
 <td><p> <code>A.B</code> </p></td>
-<td><p> Classes are described in [Part 08 - Classes](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-08%5D-Classes)<br class="atl-forced-newline"></br> </p></td>
+<td><p> Classes are described in 
+[Part 08 - Classes](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-08%5D-Classes)
+ <br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Function Call </p></td>
