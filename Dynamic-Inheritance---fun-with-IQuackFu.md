@@ -1,4 +1,4 @@
-by Bill Wood
+Added by Bill Wood
 
 Boo's IQuackFu interface enables adding behavior to a class at runtime. This example
 
