@@ -1,4 +1,6 @@
-**Definition: Namespace** - A name that uniquely identifies a set of objects so there is no ambiguity when objects from different sources are used together.
+Added by Cameron Kenneth Knight
+
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Namespace** - A name that uniquely identifies a set of objects so there is no ambiguity when objects from different sources are used together.
 
 `Namespaces` are useful because if you have, for example, a `Dog` namespace and a `Furniture namespace`, and they both have a `Leg class`, you can refer to `Dog.Leg` and `Furniture.Leg` and be clear about which `class` you are mentioning.
 
@@ -18,7 +20,7 @@ class Thing():
 This creates your class `Tutorial.Thing`. While coding inside your `namespace`, it will be transparently Thing.
 To declare a `namespace` within a `namespace`, just place a dot . inbetween each other.
 
-**Recommendation:** Declare a namespace at the top of all your files. Use PascalCase for all your namespaces.
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** Declare a namespace at the top of all your files. Use PascalCase for all your namespaces.
 
 ## <a id="ImportingNamespace"/>Importing Another Namespace
 
@@ -41,9 +43,9 @@ System.Console.WriteLine()
 
 Both produce the exact same code, it's just easier and clearer with the `import`.
 
-**Recommendation:** Don't be afraid to import, just don't import namespaces that you aren't using.
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** Don't be afraid to import, just don't import namespaces that you aren't using.
 
-**Recommendation:** When importing, import included namespaces first, such as `System` or `Boo.Lang`. Then import your 3rd party namespaces. Alphabetize the two groups seperately.
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** When importing, import included namespaces first, such as `System` or `Boo.Lang`. Then import your 3rd party namespaces. Alphabetize the two groups seperately.
 
 If you are importing from another assembly, you would use the phrase `import <target> from <assembly>`, for example
 
@@ -56,7 +58,7 @@ import Gtk from "gtk-sharp"
 
 `System.Data` is part of an external library which can be added, `System.Data.dll`. `Gtk` is part of the Gtk# library, which, since it has a special name (with a dash in it), it must be quoted.
 
-**Recommendation:** Only use the `import <target> from <assembly>` if you are using one file and one file only. If you are using more than that, you should be using a build tool, such as [NAnt](http://nant.sourceforge.net/), which is discussed in Part 19 - Using the Boo Compiler.
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** Only use the `import <target> from <assembly>` if you are using one file and one file only. If you are using more than that, you should be using a build tool, such as [NAnt](http://nant.sourceforge.net/), which is discussed in Part 19 - Using the Boo Compiler.
 
 ## <a id="Exercises"/>Exercises
 
