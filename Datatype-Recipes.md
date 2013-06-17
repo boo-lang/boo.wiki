@@ -1,4 +1,4 @@
-by Bryan Kelly
+Added by Bryan Kelly
 
 **An assortment of recipes for working with data types.**
 
