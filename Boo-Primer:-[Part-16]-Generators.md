@@ -1,6 +1,7 @@
+Added by Cameron Kenneth Knight
 ## <a id="GeneratorExpressions"/>Generator Expressions
 
-**Definition: Generator Expression** - A phrase that creates a generator based on the syntax:
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Generator Expression** - A phrase that creates a generator based on the syntax:
 
     <expression> for <declarations> [as <type>] in <iterator> [if|unless <condition>]
 
@@ -36,11 +37,11 @@ The best way to learn how to use Generator Expressions is by example, so here we
 
 The cat-weight example is probably what Generator Expressions are most useful for. You don't have to create `Lists` from them either, that's mostly for show. `generators` are derived from `IEnumerable`, so you get all the niceties of the `for` loop as well.
 
-**Recommendation:** Don't overdo it with Generator Expressions. If they are causing your code to be less readable, then spread them out a little.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Don't overdo it with Generator Expressions. If they are causing your code to be less readable, then spread them out a little.
 
 ## <a id="GeneratorMethods"/>Generator Methods
 
-**Definition: Generator Expression** - A method that creates a `generator` based on stating the `yield` keyword within the method.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Generator Expression** - A method that creates a `generator` based on stating the `yield` keyword within the method.
 
 A Generator Method is like a regular method that can return multiple times.  Here's a Generator Method that will return exponents of 2.
 
