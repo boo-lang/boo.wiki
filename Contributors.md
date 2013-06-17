@@ -3,7 +3,7 @@ Added by Rodrigo B. de Oliveira
 
 As an user you can contribute by reporting any issues you find, by adding, commenting on and/or fixing the documentation on this website (see that little edit link down the page?), by helping other users through one of our mailing lists and irc channel.
 
-Feel like hacking today? Get the latest sources from our repository and see what you think.
+Feel like hacking today? Get the latest sources from our [repository](https://github.com/bamboo/boo/wiki/Source) and see what you think.
 
 Browse the list of open issues, see anything you like? Take ownership and try to fix it!
 
