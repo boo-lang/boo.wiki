@@ -2,7 +2,7 @@ Added by dholton dholton
 
 Boo uses the [ANTLR](http://www.antlr.org/) parser generator to create the parser for boo source code.
 
-The parsing rules are defined in the boo.g grammar file included with the boo source distribution.
+The parsing rules are defined in the boo.g grammar file included with the boo source distribution.   **<<<--- CAN'T FIND**
 
 Here is a [diagram of the boo syntax](http://boo.codehaus.org/syntax-diagram.html), generated automatically from the boo.g file via the syndiag tool.
 
