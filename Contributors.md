@@ -12,7 +12,7 @@ Browse the [list of open issues](https://github.com/bamboo/boo/issues?state=open
 * stop by the [boo irc channel](https://github.com/bamboo/boo/wiki/IRC-Channel): irc://irc.codehaus.org/boo
 * add comments to and/or vote for the issues in our issue tracker
 If you find a bug or problem
-Please raise an issue in our issue tracker.
+Please raise an issue in our issue trackers (the new one on [GitHub](https://github.com/bamboo/boo/issues?state=open), the old one on [Codehaus](http://jira.codehaus.org/secure/BrowseProject.jspa?id=10671)).
 
 If you can provide a test case then your issue is more likely to be resolved quicker.
 
