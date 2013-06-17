@@ -1,6 +1,7 @@
+Added by Cameron Kenneth Knight
 ## <a id="Lists"/>Lists
 
-**Definition: List** - A linked list that can hold a variable amount of objects.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: List** - A linked list that can hold a variable amount of objects.
 
 `Lists` are mutable, which means that the `List` can be changed, as well as its children.
 
@@ -100,7 +101,7 @@ I hope you get the idea. Slicing is very powerful, as it allows you to express w
 
 ## <a id="Arrays"/>Arrays
 
-**Definition: Array** - Arrays are simple objects that hold equally-sized data elements, generally of the same data type.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Array** - Arrays are simple objects that hold equally-sized data elements, generally of the same data type.
 
 `Arrays`, unlike `Lists`, cannot change their size. They can still be sliced, just not added on to.
 `Arrays` can be defined three ways:
@@ -166,7 +167,7 @@ This didn't work, because the List still gives out `objects` instead of `ints`, 
 
 ## <a id="Casting"/>Casting
 
-**Definition: Typecast** - The conversion of a variable's data type to another data type to bypass some restrictions imposed on datatypes.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Typecast** - The conversion of a variable's data type to another data type to bypass some restrictions imposed on datatypes.
 
 To get around a list storing only `objects`, you can `cast an object` individually to what its type really is, then play with it like it should be.
 
@@ -201,13 +202,13 @@ for item as int in list:
 // 16
 ```
 
-**Recommendation:** Try not to cast too much.  If you are constantly cast-ing, think if there is a better way to write the code.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:** Try not to cast too much.  If you are constantly cast-ing, think if there is a better way to write the code.
 
-**Feature: Generics** - Generics, which has been part of the .NET Framework since 2.0, will allow you to create a List with a specified data type as its base.  So there is a way to not have to cast a List's items every time.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Feature: Generics** - Generics, which has been part of the .NET Framework since 2.0, will allow you to create a List with a specified data type as its base.  So there is a way to not have to cast a List's items every time.
 
 ## <a id="Hashes"/>Hashes
 
-**Definition: Hash** - A `List` in which the indices may be `objects`, not just sequential integers in a fixed range.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Hash** - A `List` in which the indices may be `objects`, not just sequential integers in a fixed range.
 
 `Hashes` are also called "dictionaries" in some other languages.
 `Hashes` are very similar to `Lists`, except that the key in which to set values can be an `object`, though usually an `int` or a `string`.
