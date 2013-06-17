@@ -13,10 +13,10 @@ There are also these mailing lists:
 <table>
 <th> Mailing List </td><td> Subscribe </td><td> Unsubscribe </td><td> Archive </td></th>
 <tr><td> Boo Developer List </td><td>
- [Subscribe](mailto:dev-subscribe@boo.codehaus.org) </td><td>
+ [subscribe](mailto:dev-subscribe@boo.codehaus.org) </td><td>
  [unsubscribe](dev-unsubscribe@boo.codehaus.org) </td><td>
  [@codehaus](http://archive.boo.codehaus.org/dev) [@gmane](http://dir.gmane.org/gmane.comp.lang.boo.devel) </td></tr>
-<tr><td> Boo Announcements </td><td> subscribe </td><td> unsubscribe </td><td> [@codehaus](http://archive.boo.codehaus.org/announce) </td></tr>
+<tr><td> Boo Announcements </td><td> [subscribe](announce-subscribe@boo.codehaus.org) </td><td> [unsubscribe](announce-unsubscribe@boo.codehaus.org) </td><td> [@codehaus](http://archive.boo.codehaus.org/announce) </td></tr>
 <tr><td> Boo Source Control </td><td> [subscribe](scm-subscribe@boo.codehaus.org) </td><td> [unsubscribe](http://archive.boo.codehaus.org/scm) </td><td> [@codehaus](http://archive.boo.codehaus.org/scm) </td></tr>
 </table>
 	
