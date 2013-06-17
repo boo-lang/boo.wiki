@@ -5,11 +5,11 @@ As an user you can contribute by reporting any issues you find, by adding, comme
 
 Feel like hacking today? Get the latest sources from our [repository](https://github.com/bamboo/boo/wiki/Source) and see what you think.
 
-Browse the list of open issues, see anything you like? Take ownership and try to fix it!
+Browse the [list of open issues](https://github.com/bamboo/boo/issues?state=open), see anything you like? Take ownership and try to fix it!
 
 # Getting in touch
-subscribe to any of our Mailing Lists
-stop by the boo irc channel: irc://irc.codehaus.org/boo
+subscribe to any of our [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
+stop by the [boo irc channel](https://github.com/bamboo/boo/wiki/IRC-Channel): irc://irc.codehaus.org/boo
 add comments to the pages in our wiki
 add comments to and/or vote for the issues in our issue tracker
 If you find a bug or problem
