@@ -87,7 +87,7 @@ Files must be defined in this order:
 6. Main code executed when script is run
 7. Assembly attributes
 
-**Recommendation:** One class per file. If you have more than one class per file, split it up. If you have a class inside another class, this is acceptable, as it still has one flat class per file.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** One class per file. If you have more than one class per file, split it up. If you have a class inside another class, this is acceptable, as it still has one flat class per file.
 
 Go on to [Part 21 - Documentation](./Boo-Primer:-%5BPart-21%5D-Documentation)
 
