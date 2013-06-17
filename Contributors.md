@@ -10,7 +10,6 @@ Browse the [list of open issues](https://github.com/bamboo/boo/issues?state=open
 ### Getting in touch
 * subscribe to any of our [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
 * stop by the [boo irc channel](https://github.com/bamboo/boo/wiki/IRC-Channel): irc://irc.codehaus.org/boo
-* add comments to the pages in our wiki
 * add comments to and/or vote for the issues in our issue tracker
 If you find a bug or problem
 Please raise an issue in our issue tracker.
