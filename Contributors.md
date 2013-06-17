@@ -1,4 +1,5 @@
-There are many ways you can make boo better.
+Added by Rodrigo B. de Oliveira
+### There are many ways you can make boo better.
 
 As an user you can contribute by reporting any issues you find, by adding, commenting on and/or fixing the documentation on this website (see that little edit link down the page?), by helping other users through one of our mailing lists and irc channel.
 
