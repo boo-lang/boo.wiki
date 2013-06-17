@@ -149,27 +149,27 @@ This is merely a shortcut for `a = a <operator> b`, or in our example `a = a + b
 <tr>
 <td><p> Member </p></td>
 <td><p> <code>A.B</code> </p></td>
-<td><p> Classes are described in Part 08 - Classes<br class="atl-forced-newline"></br> </p></td>
+<td><p> Classes are described in [Part 08 - Classes](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-08%5D-Classes)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Function Call </p></td>
 <td><p> <code>f(x)</code> </p></td>
-<td><p> Functions are described in Part 07 - Functions<br class="atl-forced-newline"></br> </p></td>
+<td><p> Functions are described in [Part 07 - Functions](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-07%5D-Functions)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Post Increment </p></td>
 <td><p> <code>i++</code> </p></td>
-<td><p> See Difference between Pre and Post Increment/Decrement<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Post Decrement </p></td>
 <td><p> <code>i--</code> </p></td>
-<td><p> See Difference between Pre and Post Increment/Decrement<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Constructor Call </p></td>
 <td><p> <code>o = MyClass()</code> </p></td>
-<td><p> Classes are described in Part 08 - Classes<br class="atl-forced-newline"></br> </p></td>
+<td><p> Classes are described in [Part 08 - Classes](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-08%5D-Classes)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 </tbody></table>
 
@@ -188,12 +188,12 @@ This is merely a shortcut for `a = a <operator> b`, or in our example `a = a + b
 <tr>
 <td><p> Pre Increment </p></td>
 <td><p> <code>++i</code> </p></td>
-<td><p> See Difference between Pre and Post Increment/Decrement<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Pre Decrement </p></td>
 <td><p> <code>--i</code> </p></td>
-<td><p> See Difference between Pre and Post Increment/Decrement<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Grouping </p></td>
