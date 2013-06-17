@@ -1,21 +1,21 @@
 In a project like boo there are a lot of components and areas of functionality that need to be individually tested: the classes in the class library, the parser, the error checking code, the code emitter just to cite a few. The integration among these various components needs to be properly and thoroughly tested as well.
 
-We use NUnit as our testing framework. If you don't know NUnit yet please take some time to familiarize yourself with it. You'll be glad you did.
+We use [NUnit](http://www.nunit.org/) as our testing framework. If you don't know NUnit yet please take some time to [familiarize yourself with it](http://www.nunit.org/index.php?p=getStarted&r=2.4.8). You'll be glad you did.
 
-The current tests can always be found here.
-Writing tests for the class library
+The current tests can always be found [here](https://github.com/bamboo/boo/tree/master/tests).
+### Writing tests for the class library
 
 Class library test cases are vanilla NUnit test fixture classes written in boo preferably.
 
-The Boo.Lang.List fixture is a great example.
-Writing regression tests
+The Boo.Lang.List fixture is a great example.   **<<<--- CAN'T FIND IT**
+### Writing regression tests
 
 Whenever a bug is found a set of test cases should be written to both prove the bug exists in the first place and make sure it will never pop up again after corrected.
 
-A regression test case is simply a boo script that uses the NUnit API and is placed in the tests/testcases/regression directory. The script should be named after its related jira issue (which is also to say that all bugs should be recorded in jira first).
+A regression test case is simply a boo script that uses the NUnit API and is placed in the [tests/testcases/regression](https://github.com/bamboo/boo/tree/master/tests/testcases/regression) directory. The script should be named after its related jira issue (which is also to say that **all bugs should be recorded in jira first**).
 
 The following test case was saved as BOO-46-1.boo since it is related to the BOO-46 bug.
-
+```
 import NUnit.Framework
 
 class Foo:
@@ -35,16 +35,15 @@ class Foo:
         return call(foo)
 
 Assert.AreEqual("bar - foo", Foo("bar").run())
+```
+    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/regression directory and it will be automatically picked up and run by the build.
 
-    (info) the test case just need to be in the tests/testcases/regression directory and it will be automatically picked up and run by the build.
-
-Writing tests for the parser
+### Writing tests for the parser
 
 Writing tests for the parser involves three simple steps:
-
-    writing a boo module with the code you want to make sure the parser is able to handle correctly
-    adding the roundtrip form of this same code as the module's documentation string
-    saving the module in the tests/testcases/parser/roundtrip directory
+* writing a boo module with the code you want to make sure the parser is able to handle correctly
+* adding the roundtrip form of this same code as the module's documentation string
+* saving the module in the tests/testcases/parser/roundtrip directory
 
 Example:
 
