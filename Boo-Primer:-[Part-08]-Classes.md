@@ -209,7 +209,7 @@ This defines IFeline having one method, Roar, and one `property`, Name. `Propert
 
 There are two types in the Boo/.NET world: Value and Reference types. All classes form Reference types. Numbers and such as was discussed in Part 02 - Variables#List of Value Types are value types.
 
-**Definition: null** - A keyword used to specify an undefined value for reference variables.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: null** - A keyword used to specify an undefined value for reference variables.
 
 Value types can never be set to `null`, they will always have a default value. Numbers default value will generally be 0.
 
