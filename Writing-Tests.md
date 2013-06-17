@@ -14,7 +14,7 @@ Whenever a bug is found a set of test cases should be written to both prove the 
 
 A regression test case is simply a boo script that uses the NUnit API and is placed in the [tests/testcases/regression](https://github.com/bamboo/boo/tree/master/tests/testcases/regression) directory. The script should be named after its related jira issue (which is also to say that **all bugs should be recorded in jira first**).
 
-The following test case was saved as BOO-46-1.boo since it is related to the BOO-46 bug.
+The following test case was saved as BOO-46-1.boo since it is related to the [BOO-46](http://jira.codehaus.org/browse/BOO-46) bug.
 ```
 import NUnit.Framework
 
