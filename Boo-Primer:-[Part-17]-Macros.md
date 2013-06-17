@@ -1,3 +1,4 @@
+Added by Cameron Kenneth Knight
 ## <a id="printMacro"/>print Macro
 
 The `print` Macro will display one or more objects to the screen.
@@ -39,7 +40,7 @@ assert false, "message" // this will always fail
 //    at Tutorial.Main(String[] argv)
 ```
 
-**Recommendation:** Never `assert` a condition that would, in itself, change your code. e.g. `assert iter.MoveNext()` would be a bad idea.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Never `assert` a condition that would, in itself, change your code. e.g. `assert iter.MoveNext()` would be a bad idea.
 
 ## <a id="usingMacro"/> using Macro
 
