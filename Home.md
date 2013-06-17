@@ -15,12 +15,12 @@ Boo is a new object oriented statically typed programming language for the Commo
 * For Developers
   * [Contributors](wiki/Contributors)
   * [Writing Tests](https://github.com/bamboo/boo/wiki/Writing-Tests)
-  * Coding Conventions
+  * [Coding Conventions](https://github.com/bamboo/boo/wiki/Coding-Conventions)
   * [Boo Style Checker](wiki/Boo-Style-Checker)
 * Features
-  * Type Inference
-  * Closures
-  * Functions As Objects
+  * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
+  * [Closures](https://github.com/bamboo/boo/wiki/Closures)
+  * [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects)
   * Interactive Interpreter
   * Builtin Literals
   * Slicing
