@@ -4,7 +4,7 @@ This is a comparative double precision benchmark in C#, C++, Java, Python, and B
 
 It computes a piece of the Mandelbrot set. The times to complete the benchmark on a 1.7GHz Pentium M IBM T41p running Windows XP Professional SP1:
 <table>
-<th><td> Language / runtime </td><td> Normalized time </td><td> Actual time (secs) </td></th>
+<th> Language / runtime </td><td> Normalized time </td><td> Actual time (secs) </td></th>
 <tr><td> Visual C# 2005 Express beta / .Net 2.0 betae </td><td> .64e </td><td> 6.44 </td></tr>
 <tr><td> boo 0.4.5 / .Net 2.0 beta </td><td> .64 </td><td> 6.44![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) </td></tr>
 <tr><td> Visual C++ 2005 Express beta / Win32 </td><td> .66 </td><td> 6.68![star](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/star_yellow.png) </td></tr>
