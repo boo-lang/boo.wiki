@@ -1,4 +1,6 @@
-A communicable material used to explain some attributes of an object, system or procedure.
+Added by Cameron Kenneth Knight, 
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) A communicable material used to explain some attributes of an object, system or procedure.
 
 I've saved the most important for last, as documentation is itself, just as important as the code which it describes.
 
