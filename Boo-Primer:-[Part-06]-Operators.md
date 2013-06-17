@@ -1,3 +1,4 @@
+Added by Cameron Kenneth Knight
 ## <a id="Mathmatical"/>Mathmatical
 
 <table><tbody>
@@ -229,7 +230,7 @@ for i in range(5):
 // 5
 ```
 
-**Recommendation:** To make your code more readable, avoid using the incrementors and decrementors. Instead, use i += 1 and i -= 1.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:** To make your code more readable, avoid using the incrementors and decrementors. Instead, use i += 1 and i -= 1.
 
 ## <a id="Exercises"/>Exercises
 
