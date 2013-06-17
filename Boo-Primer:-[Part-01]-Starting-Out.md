@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 Boo is an amazing language that combines the syntactic sugar of [Python](http://www.python.org/), the features of [Ruby](http://www.ruby-lang.org/), and the speed and safety of [C#](http://msdn.microsoft.com/vcsharp/).
 
 Like C#, Boo is a statically-typed language, which means that types are important. This adds a degree of safety that Python and other dynamically-typed languages do not currently provide.
