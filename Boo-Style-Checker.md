@@ -30,6 +30,6 @@ Check for if/elif/while statements that have parentheses around the entire condi
 If a return type is specified, ensure a return statement is used. Boo silently inserts a "return null" otherwise: http://jira.codehaus.org/browse/BOO-418
 
 ## fxCop
-fxCop might have some other ideas for things boo could check.
+[fxCop](http://msdn.microsoft.com/en-us/library/bb429476%28v=vs.80%29.aspx) might have some other ideas for things boo could check.
 
 Back to [Home](Home)
