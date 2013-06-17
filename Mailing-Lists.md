@@ -11,7 +11,7 @@ See that page for instructions on subscribing and to view the archives.
 
 There are also these mailing lists:
 <table>
-<th> Mailing List </td><td> Subscribe </td><td> Unsubscribe </td><td> Archive </td></th>
+<th> Mailing List </td><td> [Subscribe](dev-subscribe@boo.codehaus.org) </td><td> Unsubscribe </td><td> Archive </td></th>
 <tr><td> Boo Developer List </td><td> subscribe </td><td> unsubscribe </td><td> @codehaus @gmane </td></tr>
 <tr><td> Boo Announcements </td><td> subscribe </td><td> unsubscribe </td><td> @codehaus </td></tr>
 <tr><td> Boo Source Control </td><td> subscribe </td><td> unsubscribe </td><td> @codehaus </td></tr>
