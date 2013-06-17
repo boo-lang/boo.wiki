@@ -125,7 +125,7 @@ Same goes for the single-quoted `string`.
     The man said "Hello"
     >>> print 'I\'m happy'
     I'm happy
-``
+```
 `strings` are immutable, which means that the characters inside them can never change. You would have to recreate the `string` to change a `character`.
 
 ![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Immutable** - Not capable of being modified after it is created. It is an error to attempt to modify an immutable object. The opposite of immutable is mutable.
