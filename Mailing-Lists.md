@@ -17,7 +17,7 @@ There are also these mailing lists:
  [unsubscribe](dev-unsubscribe@boo.codehaus.org) </td><td>
  @codehaus @gmane </td></tr>
 <tr><td> Boo Announcements </td><td> subscribe </td><td> unsubscribe </td><td> @codehaus </td></tr>
-<tr><td> Boo Source Control </td><td> subscribe </td><td> unsubscribe </td><td> @codehaus </td></tr>
+<tr><td> Boo Source Control </td><td> [subscribe](scm-subscribe@boo.codehaus.org) </td><td> [unsubscribe](http://archive.boo.codehaus.org/scm) </td><td> @codehaus </td></tr>
 </table>
 	
 
