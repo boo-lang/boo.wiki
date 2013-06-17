@@ -26,7 +26,7 @@ Boo is a new object oriented statically typed programming language for the Commo
   * [Slicing](https://github.com/bamboo/boo/wiki/Slicing)
   * [String Interpolation](https://github.com/bamboo/boo/wiki/String-Interpolation)
   * [Syntactic Macros](https://github.com/bamboo/boo/wiki/Syntactic-Macros)
-  * Generators
+  * [Generators](https://github.com/bamboo/boo/wiki/Generators)
 * Community
   * Mailing Lists
   * IRC Channel
