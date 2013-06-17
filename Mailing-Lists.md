@@ -18,7 +18,7 @@ There are also these mailing lists:
 
 <a href="http://dir.gmane.org/gmane.comp.lang.boo.devel"> @gmane </td></tr>
 <tr><td> Boo Announcements </td><td>
-<a href="http:announce-subscribe@boo.codehaus.org">subscribe </td><td>
+<a href="mailto:announce-subscribe@boo.codehaus.org">subscribe </td><td>
 <a href="http:announce-unsubscribe@boo.codehaus.org">unsubscribe </td><td>
 <a href="http://archive.boo.codehaus.org/announce">@codehaus </td></tr>
 <tr><td> Boo Source Control </td><td>
