@@ -1,18 +1,17 @@
 Added by dholton dholton
 
-### These are ideas for things the boo compiler could check, using a special compiler step. It is similar to pychecker or pylint. See also the Boo Optimizations page.
-
-All class/enum/struct/property/method names should begin with a capital letter and ideally be PascalCased.
-Interface names should start with capital I followed by PascalCase name.
-Don't have local variables or parameters names that start with an underscore. That is for fields, esp. non-public fields.
-Don't create a local variable (or parameter) with the same name as a field.
-Don't have an unnecessary modifier like "public" if the default is already public. No need for "protected" modifier on a field.
-parameter names should be camelCase.
-Use type inference instead of declaration when possible. "x as int = 4". Better to just say "x=4".
-"print x" preferred over "print(x)" when used as a statement
-"return x" preferred over "return(x)" when used as a statement (I don't think return(x) is valid code)
-No mixing of tabs and spaces for indentation.
-The indentation scheme that we have now can cause problems by mixing spaces and tabs.
+### These are ideas for things the boo compiler could check, using a special compiler step. It is similar to pychecker or pylint. See also the [Boo Optimizations](https://github.com/bamboo/boo/wiki/Boo-Optimizations) page.
+* All class/enum/struct/property/method names should begin with a capital letter and ideally be PascalCased.
+* Interface names should start with capital I followed by PascalCase name.
+* Don't have local variables or parameters names that start with an underscore. That is for fields, esp. non-public fields.
+* Don't create a local variable (or parameter) with the same name as a field.
+* Don't have an unnecessary modifier like "public" if the default is already public. No need for "protected" modifier on a field.
+* parameter names should be camelCase.
+* Use type inference instead of declaration when possible. "x as int = 4". Better to just say "x=4".
+* "print x" preferred over "print(x)" when used as a statement
+* "return x" preferred over "return(x)" when used as a statement (I don't think return(x) is valid code)
+* No mixing of tabs and spaces for indentation.
+* The indentation scheme that we have now can cause problems by mixing spaces and tabs.
 
 ```boo
 class A:
