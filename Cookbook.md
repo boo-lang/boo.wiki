@@ -1,4 +1,5 @@
-The boo Cookbook is filled with recipes on how to do interesting things in boo
+Added by Rodrigo B. de Oliveira
+### The boo Cookbook is filled with recipes on how to do interesting things in boo
 
 *     [Database Recipes](https://github.com/bamboo/boo/wiki/Database-Recipes) — Examples of working with databases from boo.
 *     [Datatype Recipes](https://github.com/bamboo/boo/wiki/Datatype-Recipes) — An assortment of recipes for working with data types.
