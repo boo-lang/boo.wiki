@@ -1,4 +1,4 @@
-by Arron Washington
+Added by Arron Washington
 
 ### Scripting support in a hurry.
 
