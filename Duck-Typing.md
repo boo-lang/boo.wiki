@@ -1,4 +1,4 @@
-by Rodrigo B. de Oliveira
+Added by Rodrigo B. de Oliveira
 
 ### Duck Typing
 Boo is a statically typed language, like Java or C#. This means your boo applications will run about as fast as those coded in other statically typed languages for .NET or Mono. But using a statically typed language sometimes constrains you to an inflexible and verbose coding style, with the sometimes necessary type declarations (like "x as int", but this is not often necessary due to boo's [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)) and sometimes necessary type casts (see [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)). Boo's support for [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference) and eventually generics help here, but...
