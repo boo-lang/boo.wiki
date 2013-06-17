@@ -1,4 +1,5 @@
-**Definition: Function** - A sequence of code which performs a specific task, as part of a larger program, and is grouped as one, or more, statement blocks.
+Added by Cameron Kenneth Knight
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Function** - A sequence of code which performs a specific task, as part of a larger program, and is grouped as one, or more, statement blocks.
 
 ## <a id="BuiltinFunctions"/>Builtin Functions
 
@@ -140,13 +141,13 @@ def Hello() as string:
     return "Hello, World!"
 ```
 
-**Recommendation:** If it is not obvious, specify the return type for a function.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** If it is not obvious, specify the return type for a function.
 
 If Boo cannot infer a return type, it will assume `object`. If there is no return type then the return type is called 'void', which basically means nothing. To have no return type you can leave off the `return`, or have a `return` with no expression. If there are multiple return}}s with different {{return types, it will return the closest common ancestor, often times `object` but not always.
 
 ## <a id="Arguments"/>Arguments
 
-**Definition: Argument** - A way of allowing the same sequence of commands to operate on different data without re-specifying the instructions.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Argument** - A way of allowing the same sequence of commands to operate on different data without re-specifying the instructions.
 
 Arguments are very handy, as they can allow a function to do different things based on the input.
 
@@ -176,7 +177,7 @@ Here it is again, step-by-step.
 
 ## <a id="FunctionOverloading"/>Function Overloading
 
-**Definition: Overloading** - Giving multiple meanings to the same name, but making them distinguishable by context. For example, two procedures with the same name are overloading that name as long as the compiler can determine which one you mean from contextual information such as the type and number of parameters that you supply when you call it.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Overloading** - Giving multiple meanings to the same name, but making them distinguishable by context. For example, two procedures with the same name are overloading that name as long as the compiler can determine which one you mean from contextual information such as the type and number of parameters that you supply when you call it.
 
 Function overloading takes place when a function is declared multiple times with different arguments.
 
