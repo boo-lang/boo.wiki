@@ -1,3 +1,4 @@
+Added by Cameron Kenneth Knight
 ## <a id="ProjectLevel"/>On the Project-level
 
 Here I'll use the example of the IRC bot I write: Goomba
