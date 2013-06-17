@@ -14,10 +14,17 @@ There are also these mailing lists:
 <th> Mailing List </td><td> Subscribe </td><td> Unsubscribe </td><td> Archive </td></th>
 <tr><td> Boo Developer List </td><td>
 <a href="mailto:dev-subscribe@boo.codehaus.org">subscribe </td><td>
- [unsubscribe](dev-unsubscribe@boo.codehaus.org) </td><td>
- [@codehaus](http://archive.boo.codehaus.org/dev) [@gmane](http://dir.gmane.org/gmane.comp.lang.boo.devel) </td></tr>
-<tr><td> Boo Announcements </td><td> [subscribe](announce-subscribe@boo.codehaus.org) </td><td> [unsubscribe](announce-unsubscribe@boo.codehaus.org) </td><td> [@codehaus](http://archive.boo.codehaus.org/announce) </td></tr>
-<tr><td> Boo Source Control </td><td> [subscribe](scm-subscribe@boo.codehaus.org) </td><td> [unsubscribe](http://archive.boo.codehaus.org/scm) </td><td> [@codehaus](http://archive.boo.codehaus.org/scm) </td></tr>
+<a href="mailto:dev-unsubscribe@boo.codehaus.org">unsubscribe </td><td>
+
+<a href="http://dir.gmane.org/gmane.comp.lang.boo.devel"> @gmane </td></tr>
+<tr><td> Boo Announcements </td><td>
+<a href="http:announce-subscribe@boo.codehaus.org">subscribe </td><td>
+<a href="http:announce-unsubscribe@boo.codehaus.org">unsubscribe </td><td>
+<a href="http://archive.boo.codehaus.org/announce">@codehaus </td></tr>
+<tr><td> Boo Source Control </td><td>
+<a href="scm-subscribe@boo.codehaus.org">subscribe </td><td>
+<a href="http://archive.boo.codehaus.org/scm">unsubscribe </td><td>
+<a href="http://archive.boo.codehaus.org/scm"> @codehaus </td></tr> 
 </table>
    **<<<--- THE ABOVE LOOK UGLY (DON'T KNOW HOW TO GET A URL OR EMAIL TO DISPLAY IN A TABLE), BUT NON OF THEM WORK BUT FOR @gmane**
 	
