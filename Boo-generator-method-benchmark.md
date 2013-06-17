@@ -13,8 +13,9 @@ It implements the simple weightless cooperating threads as described in [Charmin
 
 Boo once again trounces Python.
 
-The benchmark code is reproduced below for boo, C#, and Python. Run the benchmark with the command line "threads".
+The benchmark code is reproduced below for [boo](#boo), [C#](#C#), and [Python](#Python). Run the benchmark with the command line "threads".
 
+<a name="boo"/>
 **boo version**
 ```boo
 /*
@@ -63,6 +64,7 @@ class Threads:
 Threads.main()
 ```
 
+<a name="C#"/>
 **C# version**
 ```
 /*
@@ -127,6 +129,7 @@ namespace Threads {
     }
 ```
 
+<a name="Python"/>
 **Python version**
 ```Python
 """
