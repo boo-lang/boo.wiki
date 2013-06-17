@@ -1,4 +1,4 @@
-by dholton dholton
+Added by dholton dholton
 
 Some tutorials and resources on designing relational databases.
 * [Practical Database Design, part 1: Keys and datatypes](http://www-106.ibm.com/developerworks/web/library/wa-dbdsgn1.html)
