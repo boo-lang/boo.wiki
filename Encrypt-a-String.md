@@ -1,4 +1,4 @@
-by dholton dholton
+Added by dholton dholton
 
 ### An example showing how to encrypt and decrypt a string using a password.
 ```boo
