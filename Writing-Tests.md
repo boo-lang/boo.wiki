@@ -42,26 +42,26 @@ Assert.AreEqual("bar - foo", Foo("bar").run())
 
 Writing tests for the parser involves three simple steps:
 * writing a boo module with the code you want to make sure the parser is able to handle correctly
-* adding the roundtrip form of this same code as the module's documentation string
-* saving the module in the tests/testcases/parser/roundtrip directory
+* adding the [roundtrip form](https://github.com/bamboo/boo/wiki/Roundtrip-Form) of this same code as the module's documentation string
+* saving the module in the [tests/testcases/parser/roundtrip](https://github.com/bamboo/boo/tree/master/tests/testcases/parser/roundtrip) directory
 
 Example:
-
+```boo
 """
 import Gtk from 'gtk-sharp'
 import FooBar from 'foo-bar'
 """
 import Gtk from "gtk-sharp"
 import FooBar from 'foo-bar'
+```
+    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/parsers/roundtrip directory and it will be automatically picked up and run by the build.
 
-    (info) the test case just need to be in the tests/testcases/parsers/roundtrip directory and it will be automatically picked up and run by the build.
-
-Writing error checking tests
+### Writing error checking tests
 
 A error checking test case is a boo module whose docstring contains all the errors that are expected to be reported by the compiler.
 
-The test case must be saved in the tests/testcases/errors directory with a name in the form <error code>-<sequential number>.boo.
-
+The test case must be saved in the [tests/testcases/errors](https://github.com/bamboo/boo/tree/master/tests/testcases/errors) directory with a name in the form <error code>-<sequential number>.boo.
+```boo
 """
 BCE0005-1.boo(9,11): BCE0005: Unknown identifier: local.
 """
@@ -71,19 +71,19 @@ def foo():
 
 def bar():
     print(local)
+```
+    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/errors directory and it will be automatically picked up and run by the build.
 
-    (info) the test case just need to be in the tests/testcases/errors directory and it will be automatically picked up and run by the build.
-
-Writing integration tests
+### Writing integration tests
 
 Integration test cases test the whole compilation pipeline all the way from the parser to the emitter to the interaction between the generated code and the class libraries.
 
 A integration test case can either use the NUnit API to assert the expected behavior of the generated program or include its expected output as the module's documentation string.
 
-The test case should be named after the feature it tests and placed in the tests/testcases/integration.
+The test case should be named after the feature it tests and placed in the [tests/testcases/integration](https://github.com/bamboo/boo/tree/master/tests/testcases/integration).
 
-Take for instance one of the integration test cases for the and operator:
-
+Take for instance [one of the integration test cases for the and operator](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/operators/and-1.boo):
+```boo
 """
 True
 True
@@ -116,6 +116,6 @@ print(d is null)
 e = 0 and false
 print(e isa int)
 print(e)
-
-    (info) the test case just need to be in the tests/testcases/integration directory and it will be automatically picked up and run by the build.
+```
+    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/integration directory and it will be automatically picked up and run by the build.
 
