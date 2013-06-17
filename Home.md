@@ -14,7 +14,7 @@ Boo is a new object oriented statically typed programming language for the Commo
   * [Still Need Help?](https://github.com/bamboo/boo/wiki/Still-Need-Help)
 * For Developers
   * [Contributors](wiki/Contributors)
-  * Writing Tests
+  * [Writing Tests](https://github.com/bamboo/boo/wiki/Writing-Tests)
   * Coding Conventions
   * [Boo Style Checker](wiki/Boo-Style-Checker)
 * Features
