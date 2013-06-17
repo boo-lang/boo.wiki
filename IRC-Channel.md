@@ -2,9 +2,9 @@
 
 You can see if people are hanging out in the #boo channels:
 
-GimpNet network: irc://irc.gimp.org/boo
+GimpNet network: [irc://irc.gimp.org/boo](irc://irc.gimp.org/boo)
 
-Codehaus server: irc://irc.codehaus.org/boo
+Codehaus server: [irc://irc.codehaus.org/boo](irc://irc.codehaus.org/boo)
 
 If no one is there, please try the [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists).
 ### Related channels
