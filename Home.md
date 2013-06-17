@@ -28,5 +28,5 @@ Boo is a new object oriented statically typed programming language for the Commo
   * [Syntactic Macros](https://github.com/bamboo/boo/wiki/Syntactic-Macros)
   * [Generators](https://github.com/bamboo/boo/wiki/Generators)
 * Community
-  * Mailing Lists
+  * [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
   * IRC Channel
