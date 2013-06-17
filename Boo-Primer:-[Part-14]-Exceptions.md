@@ -1,4 +1,6 @@
-**Definition: Exception** - A mechanism designed to handle runtime errors or other problems (exceptions) inside a computer program.
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Exception** - A mechanism designed to handle runtime errors or other problems (exceptions) inside a computer program.
 
 Exceptions are very important, as they are raised whenever an error occurs in the system. (Or at least they should be.)
 
@@ -79,7 +81,7 @@ ensure:
 // This code will be executed, whether there is an error or not.
 ```
 
-**Recommendation:** If you don't solve the problem in your except statement, use the `raise` command without any parameters to re-raise the original `Exception`.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** If you don't solve the problem in your except statement, use the `raise` command without any parameters to re-raise the original `Exception`.
 
 ## <a id="RaisingExceptions"/>Raising Exceptions
 
@@ -97,9 +99,9 @@ def Execute(i as int):
 
 If `Execute` is called with an improper value of `i`, then the `Exception` will be raised.
 
-**Recommendation:** In production environments, you'll want to create your own Exceptions, even if they are just wrappers around `Exception` with different names.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** In production environments, you'll want to create your own Exceptions, even if they are just wrappers around `Exception` with different names.
 
-**Recommendation:** _Never_ use ApplicationException.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** _Never_ use ApplicationException.
 
 ## <a id="Exercises"/>Exercises
 
