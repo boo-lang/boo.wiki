@@ -164,18 +164,18 @@ This is merely a shortcut for `a = a <operator> b`, or in our example `a = a + b
 <td><p> Post Increment </p></td>
 <td><p> <code>i++</code> </p></td>
 <td><p> See 
-[Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)
+<a href="./Boo-Primer:-%5BPart-06%5D-Operators">Difference between Pre and Post Increment/Decrement
 <br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Post Decrement </p></td>
 <td><p> <code>i--</code> </p></td>
-<td><p> See [Difference between Pre and Post Increment/Decrement](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
+<td><p> See <a href="./Boo-Primer:-%5BPart-06%5D-Operators">Difference between Pre and Post Increment/Decrement<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Constructor Call </p></td>
 <td><p> <code>o = MyClass()</code> </p></td>
-<td><p> Classes are described in [Part 08 - Classes](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-08%5D-Classes)<br class="atl-forced-newline"></br> </p></td>
+<td><p> Classes are described in <a href="./Boo-Primer:-%5BPart-08%5D-Classes">Part 08 - Classes <br class="atl-forced-newline"></br> </p></td>
 </tr>
 </tbody></table>
 
