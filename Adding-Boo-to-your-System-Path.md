@@ -10,10 +10,10 @@ Navigate to your control panel. On most computers you:
 * Click on the Start button on the task-bar
 * Click "Control Panel"
 * Category view:
-*   Click "Performance and Maintenance"
-*   Under the heading "or pick a Control Panel icon", click "System"
+  *   Click "Performance and Maintenance"
+  *   Under the heading "or pick a Control Panel icon", click "System"
 * Classic view:
-*         Double click "System"
+  *         Double click "System"
 
 ### System Properties
 * Click the "Advanced" tab
