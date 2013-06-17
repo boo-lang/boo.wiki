@@ -40,7 +40,7 @@ print("Hello, World!")
     Hello, World!
 
 1. First, you must compile the helloworld.boo file to an executable.
-  1. Open up a new command line
+  1. Open up a new [command line](https://github.com/bamboo/boo/wiki/Command-line)
   2. `cd` into the directory where you placed the `helloworld.boo` file.
   3. `booc helloworld.boo` (this assumes that Boo is installed and in your system path)
   4. `helloworld.exe`
