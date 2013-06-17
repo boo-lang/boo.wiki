@@ -1,6 +1,8 @@
-**Definition: Class** - A cohesive package that consists of a particular kind of compile-time metadata. A class describes the rules by which objects behave. A class specifies the structure of data which each instance contains as well as the methods (functions) which manipulate the data of the object.
+Added by Cameron Kenneth Knight
 
-**Definition: Object** - An instance of a class
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Class** - A cohesive package that consists of a particular kind of compile-time metadata. A class describes the rules by which objects behave. A class specifies the structure of data which each instance contains as well as the methods (functions) which manipulate the data of the object.
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Object** - An instance of a class
 
 ## <a id="DefiningAClass"/>Defining a Class
 
@@ -17,13 +19,13 @@ fluffy = Cat()
 
 This declares a blank `class` called "Cat". It can't do anything at all, because there's nothing to do with it. `fluffy`
 
-**Recommendation:** Name all your classes using PascalCase. That is, Capitalize every word and don't use spaces. If it includes an acronym, like "URL", call it "Url".
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Name all your classes using PascalCase. That is, Capitalize every word and don't use spaces. If it includes an acronym, like "URL", call it "Url".
 
 ## <a id="FieldsProperties"/>Fields and Properties
 
-**Definition: Field** - An element in a class that contains a specific term of information.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Field** - An element in a class that contains a specific term of information.
 
-**Definition: Property** - A syntax nicety to use instead of getter/setter functions.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Property** - A syntax nicety to use instead of getter/setter functions.
 
 Simply, fields hold information and properies are accessors to that information.
 
@@ -46,7 +48,7 @@ fluffy.Name = "Fluffy"
 
 Fields are not set directly because of security.
 
-**Recommendation:** Name all your properties using PascalCase, just like `classes`. Name all your `fields` using _underscoredCamelCase, which is similar to PascalCase, only it is prefixed with an underscore and the first letter is lowercase.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Name all your properties using PascalCase, just like `classes`. Name all your `fields` using _underscoredCamelCase, which is similar to PascalCase, only it is prefixed with an underscore and the first letter is lowercase.
 
 There are two other types of `properties`, a `getter` and a `setter`. Technically, a regular `property` is just the combination of the two.
 
@@ -90,7 +92,7 @@ Because `fields` are visible inside their own class, you can see that `Name` is 
 
 `value` is a special keyword for the setter statement, that contains the value to be assigned.
 
-### Property Pre-condition:
+### ![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) Property Pre-condition:
 
 It is also possible to define a precondition that must be met before setting a value directly through the Property shorthand.  
 
@@ -140,7 +142,7 @@ fluffy.Name = null # will raise an ArgumentException
 </tr>
 </tbody></table>
 
-**Recommendation:** Never use the public Class Modifier. It is assumed to be public if you specify no modifier.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Never use the public Class Modifier. It is assumed to be public if you specify no modifier.
 
 ### class modifier example
 
@@ -154,7 +156,7 @@ The `abstract` keyword is the Class Modifier.
 
 ## <a id="Inheritance"/>Inheritance
 
-**Definition: Inheritance** - A way to form new classes (instances of which will be objects) using pre-defined objects or classes where new ones simply take over old ones's implemetions and characterstics. It is intended to help reuse of existing code with little or no modification.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Inheritance** - A way to form new classes (instances of which will be objects) using pre-defined objects or classes where new ones simply take over old ones's implemetions and characterstics. It is intended to help reuse of existing code with little or no modification.
 
 Inheritance is very simple in Boo.
 
@@ -182,7 +184,7 @@ To inherit from more than one interface, you would use the notation `class Child
 
 ## <a id="Interfaces"/>Interfaces
 
-**Definition: Interface** - An interface defines a list of methods that enables a class to implement the interface itself.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Interface** - An interface defines a list of methods that enables a class to implement the interface itself.
 
 `Interfaces` allow you to set up an API (Application Programming Interface) for `classes` to base themselves off of.
 No implementation of code is put inside `interfaces`, that is up to the `classes`.
@@ -201,7 +203,7 @@ interface IFeline:
 
 This defines IFeline having one method, Roar, and one `property`, Name. `Properties` must be explicitly declared in `interfaces`. Methods are explained in Part 09 - Methods.
 
-**Recommendation:** Name your interfaces using PascalCase prefixed with the letter `I`, such as `IFeline`.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Name your interfaces using PascalCase prefixed with the letter `I`, such as `IFeline`.
 
 ## <a id="ValueReferenceTypes"/>Difference between Value and Reference Types
 
