@@ -60,7 +60,7 @@ import FooBar from 'foo-bar'
 
 A error checking test case is a boo module whose docstring contains all the errors that are expected to be reported by the compiler.
 
-The test case must be saved in the [tests/testcases/errors](https://github.com/bamboo/boo/tree/master/tests/testcases/errors) directory with a name in the form <error code>-<sequential number>.boo.
+The test case must be saved in the [tests/testcases/errors](https://github.com/bamboo/boo/tree/master/tests/testcases/errors) directory with a name in the form \<error code>-\<sequential number>.boo.
 ```boo
 """
 BCE0005-1.boo(9,11): BCE0005: Unknown identifier: local.
