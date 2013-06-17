@@ -1,4 +1,6 @@
-These are ideas for things the boo compiler could check, using a special compiler step. It is similar to pychecker or pylint. See also the Boo Optimizations page.
+Added by dholton dholton
+
+### These are ideas for things the boo compiler could check, using a special compiler step. It is similar to pychecker or pylint. See also the Boo Optimizations page.
 
 All class/enum/struct/property/method names should begin with a capital letter and ideally be PascalCased.
 Interface names should start with capital I followed by PascalCase name.
