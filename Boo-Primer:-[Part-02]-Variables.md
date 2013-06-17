@@ -2,7 +2,7 @@ Added by Cameron Kenneth Knight
 ## <a id="BooishCalculator"/>Using Booish as a Calculator
 
 There are four basic mathematical operators: addition +, subtraction -, multiplication *, and division /. There are more than just these, but that's what will be covered now.
-
+```boo
     $ booish
     >>> 2 + 4 // This is a comment
     6
@@ -18,7 +18,7 @@ There are four basic mathematical operators: addition +, subtraction -, multipli
     1
     >>> -7 / 3
     -2
-
+```
 You may have noticed that there are 3 types of comments available, //, #, and /* */. These do not cause any affect whatsoever, but help you when writing your code.
 
 ![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:**
@@ -26,20 +26,20 @@ When doing single-line comments, use // instead of #
 
 You may have noticed that 7 / 3 did not give 2.333..., this is because you were dividing two integers together.
 
-**Definition: Integer** - Any positive or negative number that does not include a fraction or decimal, including zero.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Integer** - Any positive or negative number that does not include a fraction or decimal, including zero.
 
 The way computers handle integer division is by rounding to the floor afterwards.
 
 In order to have decimal places, you must use a floating-point number.
 
-**Definition: Floating point Number** - Often referred to in mathematical terms as a "rational" number, this is just a number that can have a fractional part.
-
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Floating point Number** - Often referred to in mathematical terms as a "rational" number, this is just a number that can have a fractional part.
+```boo
     $ booish
     >>> 7.0 / 3.0 // Floating point division
     2.33333333333333
     >>> -8.0 / 5.0
     -1.6
-
+```
 If you give a number with a decimal place, even if it's .0, it become a floating-point number.
 
 ## <a id="TypesOfNumbers"/>Types of Numbers
@@ -65,16 +65,16 @@ In most cases, you will be using `int`, which is the default.
 
 ## <a id="CharactersAndStrings"/> Characters and Strings
 
-**Definition: Character** - A written symbol that is used to represent speech.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Character** - A written symbol that is used to represent speech.
 
 All the letters in the alphabet are characters. All the numbers are characters. All the symbols of the Mandarin language are characters. All the mathematical symbols are characters.
 
 In Boo/.NET, characters are internally encoded as UTF-16, or [Unicode](http://www.unicode.org/).
 
-**Definition: String** - A linear sequence of characters.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: String** - A linear sequence of characters.
 
 The word "apple" can be represented by a `string`.
-
+```boo
     $ booish
     >>> s = "apple"
     'apple'
@@ -88,7 +88,7 @@ The word "apple" can be represented by a `string`.
     C
     >>> print c
     C
-
+```
 Now you probably won't be using `chars` much, it is more likely you will be using `strings`.
 
 To declare a `string`, you have one of three ways.
@@ -100,7 +100,7 @@ To declare a `string`, you have one of three ways.
 The first two can span only one line, but the tribbled double quotes can span multiple lines.
 
 The first two also can have backslash-escaping. The third takes everything literally.
-
+```boo
     $ booish
     >>> print "apple\nbanana"
     apple
@@ -109,7 +109,7 @@ The first two also can have backslash-escaping. The third takes everything liter
     good      times
     >>> print """Leeroy\Jenkins"""
     Leeroy\Jenkins
-
+```
 Common escapes are:
 * {{ ... }} literal backslash
 * \n newline
@@ -119,21 +119,21 @@ Common escapes are:
 If you are declaring a double-quoted `string`, and you want a double quote inside it, also use a backslash.
 
 Same goes for the single-quoted `string`.
-
+```boo
     $ booish
     >>> print "The man said \"Hello\""
     The man said "Hello"
     >>> print 'I\'m happy'
     I'm happy
-
+``
 `strings` are immutable, which means that the characters inside them can never change. You would have to recreate the `string` to change a `character`.
 
-**Definition: Immutable** - Not capable of being modified after it is created. It is an error to attempt to modify an immutable object. The opposite of immutable is mutable.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Immutable** - Not capable of being modified after it is created. It is an error to attempt to modify an immutable object. The opposite of immutable is mutable.
 
 ## <a id="StringInterpolation"/>String Interpolation
 
 String interpolation allows you to insert the value of almost any valid boo expression inside a `string` by preceeding a lonesome variable name with $, or quoting an expression with $().
-
+```boo
     $ booish
     >>> name = "Santa Claus"
     Santa Claus
@@ -141,8 +141,8 @@ String interpolation allows you to insert the value of almost any valid boo expr
     Hello, Santa Claus!
     >>> print "2 + 2 = $(2 + 2)"
     2 + 2 = 4
-
-String Interpolation is the preferred way of adding `strings` together. It is preferred over simple `string` addition.
+```
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)String Interpolation is the preferred way of adding `strings` together. It is preferred over simple `string` addition.
 
 String Interpolation can function in double-quoted `strings`, including tripled double-quoted `string`.
 
@@ -152,10 +152,10 @@ To stop String Interpolation from happening, just escape the dollar sign: \${}
 
 ## <a id="Booleans"/>Booleans
 
-**Definition: Boolean** - A value of `true` or `false` represented internally in binary notation.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Boolean** - A value of `true` or `false` represented internally in binary notation.
 
 Boolean values can only be `true` or `false`, which is very handy for conditional statements, covered in the next section.
-
+```boo
     $ booish
     >>> b = true
     true
@@ -165,15 +165,15 @@ Boolean values can only be `true` or `false`, which is very handy for conditiona
     false
     >>> print b
     False
-
+```
 ## <a id="ObjectType"/>Object Type
 
-**Definition: Object** - The central concept in the object-oriented programming paradigm.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Object** - The central concept in the object-oriented programming paradigm.
 
 Everything in Boo/.NET is an object.
 
 Although some are value types, like numbers and characters, these are still objects.
-
+```boo
     $ booish
     >>> o as object
     >>> o = 'string'
@@ -184,11 +184,11 @@ Although some are value types, like numbers and characters, these are still obje
     42
     >>> print o
     42
-
+```
 The problem with `objects` is that you can't implicitly expect a `string` or an `int`.
 
 If I were to do that same sequence without declaring `o as object`,
-
+```boo
     $ booish
     >>> o = 'string'
     'string'
@@ -197,7 +197,7 @@ If I were to do that same sequence without declaring `o as object`,
     >>> o = 42
     --------^
     ERROR: Cannot convert 'System.Int32' to 'System.String'.
-
+```
 This static typing keeps the code safe and reliable.
 
 ## <a id="DeclaringAType"/>Declaring a Type
@@ -211,7 +211,7 @@ In most cases, Boo will be smart and implicitly figure out what you wanted.
 
 The code `i = 25` is the same thing as `i as int = 25`, just easier on your wrists.
 
-**Recommendation:** Unless you are declaring a variable beforehand, or declaring it of a different type, don't explicitly state what kind of variable it is. (ie: use `i = 25` instead of `i as int = 25`)
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:** Unless you are declaring a variable beforehand, or declaring it of a different type, don't explicitly state what kind of variable it is. (ie: use `i = 25` instead of `i as int = 25`)
 
 ## <a id="ListOfValueTypes"/>List of Value Types
 
@@ -316,7 +316,7 @@ The code `i = 25` is the same thing as `i as int = 25`, just easier on your wris
 </tr>
 </tbody></table>
 
-**Recommendation:** Never call a type by its .NET Framework type, use the builtin boo types.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:** Never call a type by its .NET Framework type, use the builtin boo types.
 
 ## <a id="Exercises"/>Exercises
 
