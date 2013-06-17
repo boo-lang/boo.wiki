@@ -1,5 +1,5 @@
 Added by Rodrigo B. de Oliveira
-### There are many ways you can make boo better.
+## There are many ways you can make boo better.
 
 As an user you can contribute by reporting any issues you find, by adding, commenting on and/or fixing the documentation on this website (see that little edit link down the page?), by helping other users through one of our mailing lists and irc channel.
 
@@ -7,11 +7,11 @@ Feel like hacking today? Get the latest sources from our [repository](https://gi
 
 Browse the [list of open issues](https://github.com/bamboo/boo/issues?state=open), see anything you like? Take ownership and try to fix it!
 
-# Getting in touch
-subscribe to any of our [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
-stop by the [boo irc channel](https://github.com/bamboo/boo/wiki/IRC-Channel): irc://irc.codehaus.org/boo
-add comments to the pages in our wiki
-add comments to and/or vote for the issues in our issue tracker
+### Getting in touch
+* subscribe to any of our [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
+* stop by the [boo irc channel](https://github.com/bamboo/boo/wiki/IRC-Channel): irc://irc.codehaus.org/boo
+* add comments to the pages in our wiki
+* add comments to and/or vote for the issues in our issue tracker
 If you find a bug or problem
 Please raise an issue in our issue tracker.
 
