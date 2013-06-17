@@ -1,4 +1,4 @@
-by betson betson
+Added by betson betson
 
 Now that you've got the basics down (you did read my [first tutorial](https://github.com/bamboo/boo/wiki/Hello-Boo:-A-beginner-tutorial) and studied up using the [Language Guide](https://github.com/bamboo/boo/wiki/Language-Guide) right?) its time to witness the sleek, rumbling power of Boo Kung-Fu, but first, the requisite backstory:
 
