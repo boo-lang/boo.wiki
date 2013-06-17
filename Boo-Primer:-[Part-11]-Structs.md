@@ -1,4 +1,6 @@
-**Definition: Struct** - Short for structure, a term meaning a data group made of related variables.
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Struct** - Short for structure, a term meaning a data group made of related variables.
 
 The main way `structs` are different than `classes` is that they are value types instead of a reference types. This means that whenever you return this value, or set one equal to another, it is actually copying the data not a reference to the data. This is handy, because if it is declared without a value, it will default to something besides `null`. It also cannot be compared to `null`. This eliminates a lot of error checking associated with reference types.
 
