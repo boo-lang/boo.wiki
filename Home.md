@@ -29,4 +29,4 @@ Boo is a new object oriented statically typed programming language for the Commo
   * [Generators](https://github.com/bamboo/boo/wiki/Generators)
 * Community
   * [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists)
-  * IRC Channel
+  * [IRC Channel](https://github.com/bamboo/boo/wiki/IRC-Channel)
