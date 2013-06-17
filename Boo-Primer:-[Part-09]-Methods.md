@@ -1,4 +1,6 @@
-**Definition: Method** - A function exclusively associated with a class.
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Method** - A function exclusively associated with a class.
 
 ## <a id="DefiningAMethod"/>Defining a Method
 
@@ -19,7 +21,7 @@ cat.Roar()
 
 An object of `Cat` must be instanced, then its methods can be called.
 
-**Recommendation:** Names of methods should always be verbs. They should also be declared in PascalCase.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Names of methods should always be verbs. They should also be declared in PascalCase.
 
 ## <a id="ConstructorDestructor"/>Class Constructor and Destructor
 
@@ -64,7 +66,7 @@ print cat.Name
 // Output: Buttons
 ```
 
-**Be Careful:** Do not depend on the destructor to always be called.
+![warning](http://docs.codehaus.org/images/icons/emoticons/warning.png) **Be Careful:** Do not depend on the destructor to always be called.
 
 ## <a id="MethodModifiers"/>Method Modifiers
 
@@ -153,9 +155,9 @@ Both declare roughly the same thing.
 </tr>
 </tbody></table>
 
-**Important Information:** All fields are by default `protected`. All methods, properties, and events are by default `public`.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Important Information:** All fields are by default `protected`. All methods, properties, and events are by default `public`.
 
-**Recommendation**
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation**
 
 Fields are typically either `protected` or `private`. Usually instead of making a public field, you might make a public property that wraps access to the field instead. This allows subclasses to possibly override behavior.
 
@@ -163,7 +165,7 @@ Methods can have any visibility.
 
 Properties can have any visibility, and typically have both a getter and a setter, or only a getter. Instead of a set only property, consider using a method instead (like "SetSomeValue(val as int)").
 
-**Recommendation:** It is recommended you prefix field names with an underscore if it is a private field.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** It is recommended you prefix field names with an underscore if it is a private field.
 
 ## <a id="PropertiesConstructor"/>Declaring Properties in the Constructor
 
