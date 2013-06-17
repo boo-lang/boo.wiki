@@ -7,7 +7,7 @@ http://groups-beta.google.com/group/boolang
 See that page for instructions on subscribing and to view the archives.
 ### Other Mailing Lists
 
-**The subscribe and unsubscribe links for the other mailing lists are currently broken due to a reorganization at codehaus. Please use the google boo group for all discussion, but you may still wish to view the boo-dev archives to follow jira issues.**
+**The subscribe and unsubscribe links for the other mailing lists are currently broken due to a reorganization at codehaus. Please use the [google boo group](http://groups-beta.google.com/group/boolang) for all discussion, but you may still wish to view the boo-dev archives to follow jira issues.**
 
 There are also these mailing lists:
 <table>
