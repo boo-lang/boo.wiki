@@ -47,7 +47,9 @@ Here's a list of all the builtin functions that Boo offers:
 </tr>
 <tr>
 <td><p> <code>matrix</code> </p></td>
-<td><p> Creates a multidimensional <code>array</code>. See Multidimensional Arrays for more info. </p></td>
+<td><p> Creates a multidimensional <code>array</code>. See 
+<a href="https://github.com/bamboo/boo/wiki/Multidimensional-Arrays">
+Multidimensional Arrays for more info. </p></td>
 <td><p> <code>matrix(int, 2, 2)</code> </p></td>
 </tr>
 <tr>
