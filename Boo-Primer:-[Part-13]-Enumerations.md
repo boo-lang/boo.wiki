@@ -1,4 +1,6 @@
-**Definition: Enumeration** - A set of name to integer value associations.
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Enumeration** - A set of name to integer value associations.
 
 ## <a id="DeclaringEnum"/>Declaring an Enumeration
 
@@ -23,7 +25,7 @@ class Action:
 
 Enumerations are also handy in preventing "magic numbers", which can cause unreadable code.
 
-**Definition: Magic Number** - Any number outside of -1, 0, 1, or 2.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Magic Number** - Any number outside of -1, 0, 1, or 2.
 
 Enumerations technically assign an integer value to each value, but that should generally be abstracted from view.
 
@@ -41,7 +43,7 @@ enum Test:
     Charlie = 2
 ```
 
-**Recommendation:** Except in special cases, do not assign numbers.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:** Except in special cases, do not assign numbers.
 
 ## <a id="Exercises"/>Exercises
 
