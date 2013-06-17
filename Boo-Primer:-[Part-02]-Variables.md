@@ -21,7 +21,7 @@ There are four basic mathematical operators: addition +, subtraction -, multipli
 
 You may have noticed that there are 3 types of comments available, //, #, and /* */. These do not cause any affect whatsoever, but help you when writing your code.
 
-**Recommendation:**
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:**
 When doing single-line comments, use // instead of #
 
 You may have noticed that 7 / 3 did not give 2.333..., this is because you were dividing two integers together.
