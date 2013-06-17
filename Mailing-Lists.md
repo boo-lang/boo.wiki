@@ -23,7 +23,7 @@ There are also these mailing lists:
 <a href="http://archive.boo.codehaus.org/announce">@codehaus </td></tr>
 <tr><td> Boo Source Control </td><td>
 <a href="mailto:scm-subscribe@boo.codehaus.org">subscribe </td><td>
-<a href="http://archive.boo.codehaus.org/scm">unsubscribe </td><td>
+<a href="mailto:scm-unsubscribe@boo.codehaus.org">unsubscribe </td><td>
 <a href="http://archive.boo.codehaus.org/scm"> @codehaus </td></tr> 
 </table>
    **<<<--- THE ABOVE LOOK UGLY (DON'T KNOW HOW TO GET A URL OR EMAIL TO DISPLAY IN A TABLE), BUT NON OF THEM WORK BUT FOR @gmane**
