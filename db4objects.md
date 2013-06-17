@@ -1,4 +1,4 @@
-by dholton dholton
+Added by dholton dholton
 
 [db4objects ](http://www.db4o.com/)( **db4o** ) is a GPL-licensed native object database.
 You can store complex objects without using SQL syntax.
