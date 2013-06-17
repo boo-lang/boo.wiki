@@ -21,18 +21,18 @@ There are four basic mathematical operators: addition +, subtraction -, multipli
 ```
 You may have noticed that there are 3 types of comments available, //, #, and /* */. These do not cause any affect whatsoever, but help you when writing your code.
 
-![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png)**Recommendation:**
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:**
 When doing single-line comments, use // instead of #
 
 You may have noticed that 7 / 3 did not give 2.333..., this is because you were dividing two integers together.
 
-![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Integer** - Any positive or negative number that does not include a fraction or decimal, including zero.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Integer** - Any positive or negative number that does not include a fraction or decimal, including zero.
 
 The way computers handle integer division is by rounding to the floor afterwards.
 
 In order to have decimal places, you must use a floating-point number.
 
-![definition](http://docs.codehaus.org/images/icons/emoticons/information.png)**Definition: Floating point Number** - Often referred to in mathematical terms as a "rational" number, this is just a number that can have a fractional part.
+![definition](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Floating point Number** - Often referred to in mathematical terms as a "rational" number, this is just a number that can have a fractional part.
 ```boo
     $ booish
     >>> 7.0 / 3.0 // Floating point division
