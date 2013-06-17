@@ -24,7 +24,7 @@ Creates an empty array of the specified size.
 
 ### BooVersion
 
-BooVersion is a builtin property that returns the current version of boo that is running. It returns a System.Version class. See Getting Boo Version for more info.
+BooVersion is a builtin property that returns the current version of boo that is running. It returns a System.Version class. See [Getting Boo Version](https://github.com/bamboo/boo/wiki/Getting-Boo-Version) for more info.
 ### enumerate
 
 **enumerate(enumerable as object) as EnumerateEnumerator**
