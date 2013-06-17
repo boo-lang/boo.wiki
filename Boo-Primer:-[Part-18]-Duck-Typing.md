@@ -1,4 +1,6 @@
-**Definition: Duck Typing** - Duck typing is a humorous way of describing the type non-checking system. Initially coined by Dave Thomas in the Ruby community, its premise is that (referring to a value) "if it walks like a duck, and talks like a duck, then it is a duck".
+Added by Cameron Kenneth Knight
+
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: Duck Typing** - Duck typing is a humorous way of describing the type non-checking system. Initially coined by Dave Thomas in the Ruby community, its premise is that (referring to a value) "if it walks like a duck, and talks like a duck, then it is a duck".
 
 Even though Boo is a statically typed language, Duck Typing is a way to fake being a dynamic language. Duck typing allows variables to be recognized at runtime, instead of compile time. Though this can add a sense of simplicity, it does remove a large security barrier.
 
@@ -24,7 +26,7 @@ print d
 
 Duck typing is very handy if you are loading from a factory or an unpredictable dynamic library.
 
-**Recommendation:** Do not enable duck typing by default. It should only be used in a few situations.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Do not enable duck typing by default. It should only be used in a few situations.
 
 On a side note, The `booish` interpreter has duck typing enabled by default. This can be disabled by typing in `interpreter.Ducky = false`
 
