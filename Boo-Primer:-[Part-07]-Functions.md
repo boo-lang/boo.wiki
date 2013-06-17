@@ -170,9 +170,9 @@ Here it is again, step-by-step.
   3. `(name as string)` this means what kind of arguments the function will take. This function will take one argument: `name`. When you call the function, the `name` must be a string, otherwise you will get a compiler error - "The best overload for the method Hello is not compatible with the argument list '(The,Types, of, The, Parameters, Entered)'."
 2. `return "Hello, ${name}!"`
   1. `return` is a keyword that exits the function, and optionally return a value to the caller.
-  2. `"Hello, ${name}!"` uses String Interpolation to place the value of name directly into the string.
+  2. `"Hello, ${name}!"` uses [String Interpolation](https://github.com/bamboo/boo/wiki/String-Interpolation) to place the value of name directly into the string.
 3. `print Hello("Monkey")`
-  1. `print` is the happy little print macro that we covered before.
+  1. `print` is the happy little print macro that we covered [before](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-01%5D-Starting-Out).
   2. `Hello("Monkey")` calls the Hello function with the ("Monkey") argument.
 
 ## <a id="FunctionOverloading"/>Function Overloading
