@@ -1,4 +1,4 @@
-by dholton dholton
+added by dholton dholton
 
 Type casting in boo works the same as in C# (see [this article](http://www.codeproject.com/dotnet/CheatSheetCastingNET.asp)). The only difference is that with explicit casts in boo you use the "cast" operator (see below).
 
