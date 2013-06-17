@@ -1,3 +1,4 @@
+Added by Cameron Kenneth Knight
 ## <a id="BooishCalculator"/>Using Booish as a Calculator
 
 There are four basic mathematical operators: addition +, subtraction -, multiplication *, and division /. There are more than just these, but that's what will be covered now.
