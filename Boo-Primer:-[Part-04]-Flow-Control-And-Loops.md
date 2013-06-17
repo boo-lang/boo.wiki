@@ -1,6 +1,7 @@
+Added by Cameron Kenneth Knight
 ## <a id="For"/>For Loop
 
-**Definition: For loop** - A loop whose body gets obeyed once for each item in a sequence.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: For loop** - A loop whose body gets obeyed once for each item in a sequence.
 
 A `for` loop in Boo is not like the `for` loop in languages like C and C#. It is more similar to a `foreach`.
 
@@ -39,11 +40,11 @@ for i in range(5):
 //         4
 ```
 
-**Practically as fast as C#'s** - The `range` function does not create an array holding all the values called, instead it is an `IEnumerator`, that will quickly generate the numbers you need.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Practically as fast as C#'s** - The `range` function does not create an array holding all the values called, instead it is an `IEnumerator`, that will quickly generate the numbers you need.
 
 ## <a id="While"/>While Loop
 
-**Definition: While loop** - A structure in a computer program that allows a sequence of instructions to be repeated while some condition remains true.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: While loop** - A structure in a computer program that allows a sequence of instructions to be repeated while some condition remains true.
 
 The `while` loop is very similar to an `if` statement, except that it will repeat itself as long as its condition is true.
 
@@ -66,7 +67,7 @@ In case you didn't guess, `i += 1` adds 1 to `i`.
 
 ## <a id="Continue"/>Continue Keyword
 
-**Continue keyword** - A keyword used to resume program execution at the end of the current loop.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Continue keyword** - A keyword used to resume program execution at the end of the current loop.
 
 The `continue` keyword is used when looping. It will cause the position of the code to return to the start of the loop (as long as the condition still holds).
 
