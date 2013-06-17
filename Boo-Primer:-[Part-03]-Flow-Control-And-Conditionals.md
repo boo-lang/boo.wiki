@@ -1,3 +1,4 @@
+Added by Cameron Kenneth Knight
 ## <a id="If"/>If Statement
 
 **Definition: if statement** - A control statement that contains one or more Boolean expressions whose results determine whether to execute other statements within the If statement.
