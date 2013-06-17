@@ -1,4 +1,4 @@
- by dholton dholton,
+Added by dholton dholton,
 ### Examples of working with databases from boo.
 
 For general information about learning to use relational databases in .NET and Mono, see the ADO.NET page here. There also is a page with links to tips about Database Design.
