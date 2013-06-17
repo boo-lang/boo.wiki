@@ -22,7 +22,7 @@ There are also these mailing lists:
 <a href="mailto:announce-unsubscribe@boo.codehaus.org">unsubscribe </td><td>
 <a href="http://archive.boo.codehaus.org/announce">@codehaus </td></tr>
 <tr><td> Boo Source Control </td><td>
-<a href="scm-subscribe@boo.codehaus.org">subscribe </td><td>
+<a href="mailto:scm-subscribe@boo.codehaus.org">subscribe </td><td>
 <a href="http://archive.boo.codehaus.org/scm">unsubscribe </td><td>
 <a href="http://archive.boo.codehaus.org/scm"> @codehaus </td></tr> 
 </table>
