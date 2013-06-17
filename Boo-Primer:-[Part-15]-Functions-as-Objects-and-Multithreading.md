@@ -1,4 +1,6 @@
-Having Functions act as `objects` exposes three very useful methods:
+Added by Cameron Kenneth Knight
+
+**Having Functions act as `objects` exposes three very useful methods:**
 
 1. `function.Invoke(<arguments>) as <return type>`
 2. `function.BeginInvoke(<arguments>) as IAsyncResult`
