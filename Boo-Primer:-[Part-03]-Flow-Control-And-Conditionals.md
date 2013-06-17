@@ -1,7 +1,7 @@
 Added by Cameron Kenneth Knight
 ## <a id="If"/>If Statement
 
-**Definition: if statement** - A control statement that contains one or more Boolean expressions whose results determine whether to execute other statements within the If statement.
+![info](http://docs.codehaus.org/images/icons/emoticons/information.png) **Definition: if statement** - A control statement that contains one or more Boolean expressions whose results determine whether to execute other statements within the If statement.
 
 An `if` statement allows you to travel down multiple logical paths, depending on a condition given. If the condition given is `true`, the block of code associated with it will be run.
 
@@ -15,7 +15,7 @@ if i == 5:
 // Output: i is equal to 5.
 ```
 
-**Be careful**
+![warning](http://docs.codehaus.org/images/icons/emoticons/warning.png) **Be careful**
 
 notice the difference between `i = 5` and `i == 5`.
 
@@ -27,7 +27,7 @@ If you try an assignment while running a conditional, Boo will emit a warning.
 
 You may have noticed that unlike other languages, there is no then-endif or do-end or braces { }. Blocks of code are determined in Boo by its indentation. By this, your code blocks will always be noticeable and readable.
 
-**Recommendation:** Always use tabs for indentation.  In your editor, set the tab-size to view as 4 spaces.
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation:** Always use tabs for indentation.  In your editor, set the tab-size to view as 4 spaces.
 
 You can have multiple code blocks within eachother as well.
 
@@ -117,7 +117,7 @@ print i
 //         5
 ```
 
-**Recommendation**
+![recommendation](http://docs.codehaus.org/images/icons/emoticons/check.png) **Recommendation**
 
 Don't use Statement with Modifier on a long line. In that case, you should just create a code block.
 
