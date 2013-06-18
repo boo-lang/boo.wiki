@@ -1,3 +1,5 @@
+Added by Rodrigo B. de Oliveira
+
 In a project like boo there are a lot of components and areas of functionality that need to be individually tested: the classes in the class library, the parser, the error checking code, the code emitter just to cite a few. The integration among these various components needs to be properly and thoroughly tested as well.
 
 We use [NUnit](http://www.nunit.org/) as our testing framework. If you don't know NUnit yet please take some time to [familiarize yourself with it](http://www.nunit.org/index.php?p=getStarted&r=2.4.8). You'll be glad you did.
