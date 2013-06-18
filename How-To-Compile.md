@@ -15,7 +15,7 @@ booc -t:library -out:build/MyLibrary.dll alibrary.boo
 **Command line arguments**
 
 * -v, -vv and -vvv - Compiles using verbose mode
-* -r:\<reference_name> - adds a reference, where <reference_name> is the library's name. For example:
+* -r:\<reference_name> - adds a reference, where \<reference_name> is the library's name. For example:
 ```
 booc -r:Utilities.dll MyProgram.boo
 ```
