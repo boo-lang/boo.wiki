@@ -4,7 +4,7 @@ Added by Rodrigo B. de Oliveira
 
 It might come as no surprise to anyone but I'd better state it here anyway: **boo is not python**.
 
-It looks a lot like python and there's a reason for that: **we love python!** Specially The dirty hungarian phrasebook :smile:
+It looks a lot like python and there's a reason for that: **we love python!** Specially The dirty hungarian phrasebook. ![smile](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/smile.png)
 
 ### General Tips
 
@@ -194,7 +194,7 @@ pt.Y = 100
 
 Thus X and Y must refer to public fields or properties, not private or protected fields. You can also see see why the constructor in the Point class doesn't need to handle the X and Y parameters itself. In fact your Point class doesn't even need a constructor. If your class doesn't have a constructor, Boo will generate it for you.
 
-Why a colon ((smile) instead of an equal sign (=)? Because in boo assignments (like x=100) are expressions that are evaluated, not just statements like in python. If you pass "x=100" to a method, for example, it will essentially pass the value 100, after assigning 100 to the variable x.
+Why a colon (![smile](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/smile.png) instead of an equal sign (=)? Because in boo assignments (like x=100) are expressions that are evaluated, not just statements like in python. If you pass "x=100" to a method, for example, it will essentially pass the value 100, after assigning 100 to the variable x.
 
 Boo supports handling a variable number of parameters using the same syntax as python (*params).
 
