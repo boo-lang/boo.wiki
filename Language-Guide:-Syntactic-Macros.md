@@ -1,3 +1,6 @@
+Added by Rodrigo B. de Oliveira
+by Toby Miller
+
 Syntactic macros allow new language constructs to be created.  See [Macros](./Language-Guide:-Macros) for a list of existing ones in boo.
 
 We could, for example, mimic VisualBasic's with statement.
@@ -75,7 +78,7 @@ There are two classes related specifically to AST traversal: DepthFirstVisitor a
 You can find this plus other macro examples in the examples/macros directory.
 
 A custom macro syntax is also planned.
-# Built-in Macros
+### Built-in Macros
 Some other examples of macros already implemented in boo:
 ```boo
 print "hello!"
