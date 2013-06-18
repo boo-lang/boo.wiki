@@ -1,7 +1,6 @@
-
 Added by Rodrigo B. de Oliveira
 
-Frequently asked questions. Have a question? Post it here or to one of our Mailing Lists.
+Frequently asked questions. Have a question? Post it here or to one of our [Mailing Lists](https://github.com/bamboo/boo/wiki/Mailing-Lists).
 
 ###License
 
@@ -9,7 +8,7 @@ boo is licensed under a MIT/BSD style license. The current license is always [av
 
 ###How complete is boo at the present moment? What's its current status?
 
-Boo is already usable for a large variety of tasks but there still are lots of things in our todo list.
+Boo is already usable for a large variety of tasks but there still are lots of things in our todo lists[on GitHub](https://github.com/bamboo/boo/issues?state=open) and [CodeHaus](http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&pid=10671&statusIds=1).
 
 ###Performance: since it is statically typed, can I expect a performance equal or close to c# or vb.net?
 
