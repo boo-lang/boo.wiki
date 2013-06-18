@@ -197,4 +197,4 @@ emptyArray = (,)
 You can also "slice" lists and arrays to get a particular subset of a list or array.
 
 ### Multidimensional Arrays
-Recently boo added support for Multidimensional Arrays, also called rectangular arrays.
+Recently boo added support for [Multidimensional Arrays](https://github.com/bamboo/boo/wiki/Multidimensional-Arrays), also called rectangular arrays.
