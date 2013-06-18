@@ -1,4 +1,6 @@
-# Lists
+Added by dholton dholton
+
+### Lists
 Lists are mutable sequences of items. They are similar to lists in Python.
 
 Lists are surrounded by brackets, just like python: [1,2,3]
@@ -99,7 +101,7 @@ print mylist
 mylist.Clear()
 ```
 
-# Arrays
+### Arrays
 Arrays are similar to arrays in C, C#, or Java. They are initialized to a certain fixed length, and all the items in an array are generally of the same type (int, string, etc.).
 
 In boo, arrays use parentheses to surround the items instead of brackets: (1,2,3).
