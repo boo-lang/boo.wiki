@@ -19,16 +19,16 @@ booc -t:library -out:build/MyLibrary.dll alibrary.boo
 ```
 booc -r:Utilities.dll MyProgram.boo
 ```
-* -o:<file_name_to_generate>: Forces the generated file to be the specified by <file_name_to_generate>. So,
+* -o:\<file_name_to_generate>: Forces the generated file to be the specified by <file_name_to_generate>. So,
 ```
 booc -o:SpongeBob.exe MyProgram.boo
 ```
 will create an .exe file named SpongeBob.exe instead of MyProgram.exe
-* -t:<type_name_to_generate> - Forces the generation of <type_name_to_generate>. Options may be library - to create a .dll file -, exe and winexe to create executables.
-* -p:<pipeline> - adds the step <pipeline> to the compile process
-* -c:<culture> - CultureInfo to use
+* -t:\<type_name_to_generate> - Forces the generation of <type_name_to_generate>. Options may be library - to create a .dll file -, exe and winexe to create executables.
+* -p:\<pipeline> - adds the step <pipeline> to the compile process
+* -c:\<culture> - CultureInfo to use
 * -srcdir:<source_files> - specify where to find the source files.
-* -resource:<file.resources> - specify a resource file
+* -resource:\<file.resources> - specify a resource file
 
 ### booc task
 ```
