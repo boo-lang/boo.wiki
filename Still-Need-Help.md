@@ -1,4 +1,6 @@
-Have a question about Boo, but can't find the answer anywhere on the website?
+Added by Rodrigo B. de Oliveira
+
+**Have a question about Boo, but can't find the answer anywhere on the website?**
 
 Don't worry, we've got a very friendly community waiting for you at the [Boo Newsgroups](http://groups.google.com/group/boolang).
 
