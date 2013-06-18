@@ -76,7 +76,7 @@ In this case we expect a single argument: a reference to an object. We then trav
 
 There are two classes related specifically to AST traversal: DepthFirstVisitor and DepthFirstTransformer. Both classes walk an AST invoking appropriate methods for each type of element in the tree. In this case, we subclassed DepthFirstTransformer as a convenient way to find and replace ReferenceExpression nodes in the macro's block.
 
-You can find this plus other macro examples in the examples/macros directory.
+You can find this plus other macro examples in the [examples/macros directory](https://github.com/bamboo/boo/tree/master/examples/macros).
 
 A custom macro syntax is also planned.
 ### Built-in Macros
