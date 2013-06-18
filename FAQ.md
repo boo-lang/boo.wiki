@@ -22,7 +22,7 @@ See [Gotchas for Python Users](https://github.com/bamboo/boo/wiki/Gotchas-for-Py
 
 Yes. Boo can already be used to implement WinForms/GTK# applications. Take a look at the extras/boox folder for an example.
 
-On the asp.net front, thanks to Ian it's already possible to directly embed boo code inside asp.net pages, handlers or webservices. examples/asp.net should give you an idea of how everything works right now.
+On the asp.net front, thanks to Ian it's already possible to directly embed boo code inside asp.net pages, handlers or webservices. **examples/asp.net** should give you an idea of how everything works right now.
 
 ###(Sharp|Mono)Develop bindings?
 
