@@ -1,4 +1,4 @@
-by dholton dholton
+Added by dholton dholton
 
 [Gentle.NET](http://sourceforge.net/projects/gopf/) lets you work with relational databases without using SQL directly.
 
