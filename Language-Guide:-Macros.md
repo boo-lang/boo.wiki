@@ -1,4 +1,6 @@
-# Print
+Added by Bill Wood
+
+### Print
 
 print
 ```boo
@@ -15,7 +17,7 @@ System.Console.Write(' ')
  ...
 System.Console.WriteLine(<exprN>)
 ```
-# assert
+### assert
 assert <expr>
 ```boo
 unless (<expr>):
@@ -26,7 +28,7 @@ assert <expr>, <string>
 unless (<expr>):
     raise Boo.AssertionFailedException(<string>)
 ```
-# using
+### using
 using:
     <block>
 ```boo
@@ -59,7 +61,7 @@ ensure:
         __disposable__ = null
 	...
 ```
-#lock
+### lock
 lock <expr> [, ...]:
     <block>
 ```boo
@@ -70,7 +72,7 @@ try:
 ensure:
     System.Threading.Monitor.Exit(__monitor1__)
 ```
-# debug
+### debug
 debug
 ```boo
 System.Diagnostics.Debug.WriteLine('<debug>')
