@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 When declaring a variable or a field as a multidimensional array, use this syntax:
 ```boo
 foo as (int, 3) //declare a 3 dimensional array of integers.
@@ -41,3 +43,4 @@ The whole code together produces this output:
 17 18 19 20
 21 22 23 24
 ```
+See also [Lists and Arrays](https://github.com/bamboo/boo/wiki/Lists-And-Arrays). [Slicing](https://github.com/bamboo/boo/wiki/Slicing) works for multidimensional arrays too.
