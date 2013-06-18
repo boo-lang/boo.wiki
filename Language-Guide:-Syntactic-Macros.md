@@ -78,7 +78,7 @@ There are two classes related specifically to AST traversal: DepthFirstVisitor a
 
 You can find this plus other macro examples in the [examples/macros directory](https://github.com/bamboo/boo/tree/master/examples/macros).
 
-A custom macro syntax is also planned.
+A [custom macro syntax](http://jira.codehaus.org/browse/BOO-95) is also planned.
 ### Built-in Macros
 Some other examples of macros already implemented in boo:
 ```boo
