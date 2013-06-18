@@ -1,5 +1,5 @@
 Added by Rodrigo B. de Oliveira
-# Single Line Comments
+### Single Line Comments
 Everything that comes after a hash character (#) or a double backslace (//) is ignored until the end of the line.
 
 ```boo
@@ -8,7 +8,7 @@ Everything that comes after a hash character (#) or a double backslace (//) is i
 print("Hello, world!") // A comment can start anywhere in the line
 ```
 
-# Multiline Comments
+### Multiline Comments
 Multiline comments in boo are delimited by the /* and */ sequences. Just like in C. Unlike in C though, boo multiline comments are nestable.
 
 ```boo
