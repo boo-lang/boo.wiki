@@ -76,7 +76,7 @@ print m.ReadOnlyProperty
 m.SetOnlyProperty = 555
 ```
 
-# Read-only and Constant Fields
+### Read-only and Constant Fields
 Use the "final" keyword to create a field that cannot be modified. This is similar to "readonly" in C#. The value of the field is set only once when a class is instantiated (the constructor is called). If you mark a field "static final", then the value is hard-coded at compile time. This is similar to "const" in C#.
 ```boo
 class C:
@@ -85,7 +85,7 @@ class C:
  
     static final B = 3 //like "const" in C#
 ```
-# More Info
+### More Info
 To better understand properties and fields in boo, you may find it helpful to search for information on properties and fields in C# and Visual Basic .NET, such as these resources:
 * http://www.csharp-station.com/Tutorials/Lesson10.aspx
 * http://www.c-sharpcorner.com/Language/PropertiesInCSRVS.asp
