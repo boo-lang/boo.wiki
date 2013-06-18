@@ -27,12 +27,12 @@ Added by Rodrigo B. de Oliveira
 
 * Types and Structures
   * [Data Types](./Language-Guide:-Data-Types)
-    * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
-    * [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
-    * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
-    * [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) and [Events](./Language-Guide:-Events)
-    * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
-    * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
+     * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
+     * [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
+     * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
+     * [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) and [Events](./Language-Guide:-Events)
+     * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
+  *  * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
   * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
   * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
   * [Hashtables](./Hashtables)
