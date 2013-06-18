@@ -1,4 +1,4 @@
-by Rodrigo B. de Oliveira,
+Added by Rodrigo B. de Oliveira,
 
 This is actually relatively simple; we only need a few of the Boo.Lang.Compiler classes to make it happen.
 
