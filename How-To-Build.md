@@ -4,13 +4,12 @@ Added by Rodrigo B. de Oliveira
 
     ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) There's always an up to date build in the bin/ directory of the distribution.
 
-Pre-requisites
+### Pre-requisites
 
 In order to (re)build boo you are going to need to have the following tools already installed:
-
-    An up to date version of the Nant build tool (currently at version 0.85rc2)
-    a Java virtual machine (for ANTLR)
-    .NET 3.5 SDK or Mono.
+* An up to date version of the [Nant](http://nant.sf.net/) build tool (currently at version 0.85rc2)
+* a [Java](http://java.com/en/download/index.jsp) virtual machine (for [ANTLR](http://www.antlr.org/))
+* [.NET 3.5 SDK](http://msdn.microsoft.com/en-us/netframework/cc378097.aspx) or [Mono](http://www.mono-project.com/).
 
 Download the Source
 
