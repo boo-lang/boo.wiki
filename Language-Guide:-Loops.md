@@ -1,4 +1,6 @@
-# The for loop
+Added by Rafael Steil
+
+### The for loop
 The for loop syntax is:
 ```boo
 for var in range:
@@ -30,7 +32,7 @@ or arrays:
 for i in (1, 4, 98, 399, 1000, 34, 199):
     print (i)
 ```
-# The while loop
+### The while loop
 ```boo
 i = 0
 while i < 10:
