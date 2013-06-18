@@ -1,4 +1,4 @@
-by Rodrigo B. de Oliveira
+Added by Rodrigo B. de Oliveira
 
 Boo is a statically typed language.
 
