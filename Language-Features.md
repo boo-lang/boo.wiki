@@ -1,20 +1,20 @@
-    Added by Rodrigo B. de Oliveira
+Added by Rodrigo B. de Oliveira
 
-* Type Inference
-* Builtin Literals for lists, hashes, arrays, regular expressions and timespans
-* Slicing
-* String Interpolation
+* [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
+* [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals) for lists, hashes, arrays, regular expressions and timespans
+* [Slicing](https://github.com/bamboo/boo/wiki/Slicing)
+* [String Interpolation](https://github.com/bamboo/boo/wiki/String-Interpolation)
 * Statement Modifiers
 * Syntactic Attributes
-* Syntactic Macros
-* Generators
-*   Generator Expressions
-*   List Generators
+* [Syntactic Macros](https://github.com/bamboo/boo/wiki/Syntactic-Macros)
+* [Generators](https://github.com/bamboo/boo/wiki/Generators)
+*   [Generator Expressions](https://github.com/bamboo/boo/wiki/Generator-Expressions)
+*   [List Generators](https://github.com/bamboo/boo/wiki/List-Generators)
 *   Array Generators
-*   Generator Methods
+*   [Generator Methods](https://github.com/bamboo/boo/wiki/Generator-Methods)
 * First Class Functions
-  * Functions As Objects
-* Closures
+  * [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects)
+* [Closures](https://github.com/bamboo/boo/wiki/Closures)
 * Callable Types
 * Duck Typing
 * Extensible Compilation Pipeline
