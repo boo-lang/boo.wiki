@@ -5,7 +5,7 @@ Added by betson betson
 This tutorial assumes you have basic computing knowledge and are comfortable with the command line interface of your operating system. If you're familiar with programming in general, you might just want to browse the code snippets and ignore the rest of the article in general.
 
 Things required:  
-Boo.  
+[Boo](http://dist.codehaus.org/boo/distributions/).  
 A .NET runtime - either [Microsoft's .NET Runtime on Windows](http://msdn.microsoft.com/en-us/vstudio/aa496123.aspx), or [Mono](http://www.mono-project.com/Main_Page) on Linux.
 Your favorite text editor.  
 Being comfortable with the command-line, for now.  
