@@ -38,7 +38,7 @@ class Foo:
 
 Assert.AreEqual("bar - foo", Foo("bar").run())
 ```
-    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/regression directory and it will be automatically picked up and run by the build.
+    ![info](http://boo.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) the test case just need to be in the tests/testcases/regression directory and _it will be automatically picked up and run by the build_.
 
 ### Writing tests for the parser
 
