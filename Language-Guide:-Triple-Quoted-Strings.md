@@ -1,3 +1,5 @@
+Added by betson betson
+
 Triple quoted strings in Boo are used to preserve spacing and linebreaks without a thick slathering of \n's all over your precious code.
 
 It is good for visually representing XML, for instance:
