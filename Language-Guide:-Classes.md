@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 Here's an example illustrating some of the basics about classes.
 
 Until more documentation is here, for examples of using classes, see the classes-.boo files under tests/testcases/integration, as well as super-.boo, abstract-.boo, interfaces-.boo, baseclass-.boo, innerclasses-.boo, fields-.boo, and properties-.boo.
