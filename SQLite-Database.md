@@ -1,4 +1,4 @@
-by dholton dholton
+Added by dholton dholton
 
 [SQLite](http://www.sqlite.org/) is a small database engine that has become very popular.
 The database is stored as a local file, and you can embed the SQLite engine with your app using one of the libraries below.
