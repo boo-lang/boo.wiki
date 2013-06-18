@@ -4,14 +4,14 @@ Parameters are the objects you can pass to [Functions](./Language-Guide:-Functio
 
 A parameter is declared with a name, followed by "as", followed by the type: paramname as type. If there is no "as type", then the type is assumed to be type object.
 
-## Examples
+### Examples
 
-### Method/Function example
+**Method/Function example**
 ```boo
 def mymethod(x as int, y as long):
         ...
 ```
-### Closure
+**Closure**
 ```boo
 c = def(z):
          print z
@@ -19,7 +19,7 @@ c = def(z):
 obj = "a string"
 c(obj)
 ```
-### Callable Type + Event
+**Callable Type + Event**
 ```boo
 import System
  
@@ -35,7 +35,7 @@ turkeyAndSwiss.Eating += def(obj, sammich):
     print "You're eating a $sammich! It must be good."
 turkeyAndSwiss.Eat()
 ```
-## Variable Number of Parameters
+### Variable Number of Parameters
 Boo allows you to call or declare methods that accept a variable (unknown) number of parameters.
 
 You add an asterix (*) before the parameter name to signify that it holds multiple parameter values. If there is no 'as type', the type is assumed to be an array of objects: (object). You can declare the type as any array type. For example (int) if your method only accepts int parameters.
@@ -52,10 +52,10 @@ mymethod(1, "a", "b", "c")
 mymethod(2, 3, 4, 5, 6, 7)
 ```
 Some boo builtins accept a variable number of parameters, like matrix() and ICallable.Call.
-## ByRef Parameters
+### ByRef Parameters
 Add a "ref" keyword before the parameter name to make a parameter be passed by reference instead of by value. This allows you to change a variable's value outside of the context where it is being used. Some examples:
 
-### Basic byref example:
+**Basic byref example:**
 ```boo
 def dobyref(ref x as int):
         x = 4
@@ -65,7 +65,7 @@ print x //-->1
 dobyref(x)
 print x //-->4
 ```
-### DllImport Example:
+**DllImport Example:**
 Wrapping a native method that takes a parameter by reference:
 ```boo
 import System.Windows.Forms from System.Windows.Forms
@@ -92,4 +92,4 @@ b.Location = Point(0,100)
 f.Controls.Add(b)
 Application.Run(f)
 ```
-See also [tests/testcases/integration/callables/byref*.boo](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/callables/byref-1.boo?source=cc) in the boo source distribution.
+See also [tests/testcases/integration/callables/byref*.boo](https://github.com/bamboo/boo/tree/master/tests/testcases/integration/callables) in the boo source distribution.
