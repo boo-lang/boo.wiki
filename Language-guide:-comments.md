@@ -1,3 +1,4 @@
+Added by Rodrigo B. de Oliveira
 # Single Line Comments
 Everything that comes after a hash character (#) or a double backslace (//) is ignored until the end of the line.
 
