@@ -1,3 +1,4 @@
+Added by betson betson
 # Creating an Event
 
 What's that timmy? You're exposing your API to someone else, and they want convient handy-dandy events?! No problem! As with everything in Boo, its dead simple to get up and running within moments with the event keyword.
