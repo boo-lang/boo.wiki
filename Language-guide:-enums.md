@@ -1,3 +1,5 @@
+Added by Rodrigo B. de Oliveira
+
 The keyword enum introduces an enumerated type, a set of name to integer value associations.
 
 ```boo
