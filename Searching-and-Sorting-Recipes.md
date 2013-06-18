@@ -1,6 +1,6 @@
 Added by Sean McKay
 
-A list of needed recipes for searching and sorting in Boo.
+**A list of needed recipes for searching and sorting in Boo.**
 
 Recipe 2.1 - Sorting a Dictionary
 
