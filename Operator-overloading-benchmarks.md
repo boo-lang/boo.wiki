@@ -15,8 +15,9 @@ Benchmarks are shown for boo without operator overloading, boo with function cal
 
 At its best the class version is only marginally slower than the struct version. However, the variability of the class-based version was much higher, sometimes it took up to 7 seconds to run, presumably because garbage collection kicked in. 190,917,418 myNum objects were created while running the class-based version. Only 129,586 myNums were created while running the struct-based version. Its surprising how much overhead the struct "copy semantics" incurs - the struct version is 5 times slower than the function calls version.
 
-The benchmark code is reproduced below for normal operators, function calls, overloaded operators - struct version, overloaded operators - class version, duck operators, and Python. The benchmark computes a square of the Mandelbrot set 250 by 250 pixels wide.
+The benchmark code is reproduced below for [normal operators](#normal operators), [function calls](#function calls), [overloaded operators - struct version](#overloaded operators - struct version), [overloaded operators - class version](#overloaded operators - class version),duck operators[](#duck operators) , and [Python](#Python). The benchmark computes a square of the Mandelbrot set 250 by 250 pixels wide.
 
+<a name="normal operators"/>
 **Normal version (no overloading)**
 ```boo
 /*
@@ -71,6 +72,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
+<a name="Function calls version"/>
 **Function calls version**
 ```boo
 /*
@@ -148,6 +150,7 @@ def main(argv as (System.String)):
 main(("250", "1000"))
 ```
 
+<a name="Overloaded operators struct version"/>
 **Overloaded operators struct version**
 ```boo
 /*
@@ -252,6 +255,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
+<a name="Overloaded operators class version"/>
 **Overloaded operators class version**
 ```boo
 /*
@@ -348,6 +352,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
+<a name=""/>
 **Duck operators version**
 ```boo
 /*
@@ -403,6 +408,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
+<a name="Python"/>
 **Python version**
 ```Python
 """
