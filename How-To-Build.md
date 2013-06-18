@@ -1,6 +1,8 @@
-Boo always come PRE-BUILT
+Added by Rodrigo B. de Oliveira
 
-    (info) There's always an up to date build in the bin/ directory of the distribution.
+### Boo always come PRE-BUILT
+
+    ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) There's always an up to date build in the bin/ directory of the distribution.
 
 Pre-requisites
 
