@@ -16,7 +16,7 @@ Yes.
 
 ###How different is it from Python?
 
-See Gotchas for Python Users for a summary.
+See [Gotchas for Python Users](https://github.com/bamboo/boo/wiki/Gotchas-for-Python-Users) for a summary.
 
 ###Is it feasable to use boo for building desktop or asp.net applications?
 
