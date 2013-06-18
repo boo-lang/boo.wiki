@@ -1,3 +1,5 @@
+Added by Rodrigo B. de Oliveira
+
 Interfaces are introduced thru the interface keyword:
 ```boo
 interface IFoo:
