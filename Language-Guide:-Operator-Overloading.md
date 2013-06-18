@@ -1,4 +1,6 @@
-Boo has operator overloading. Overloaded operators must be defined as static. For example:
+Added by Bill Wood
+
+Boo has operator overloading. Overloaded operators must be defined as **static**. For example:
 ```boo
 struct myNum:
 	i as double
