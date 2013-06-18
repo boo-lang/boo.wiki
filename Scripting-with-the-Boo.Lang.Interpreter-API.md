@@ -1,4 +1,4 @@
-by Rodrigo B. de Oliveira
+Added by Rodrigo B. de Oliveira
 
 Using the Boo.Lang.Interpreter API is quite straightforward. You can expose values to the scripting environment through the **SetValue** call and you can read values from the scripting environment with the **GetValue** call. The Eval call allows you to execute arbitraly complex source code:
 ```boo
