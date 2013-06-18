@@ -15,10 +15,10 @@ Added by Rodrigo B. de Oliveira
 * First Class Functions
   * [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects)
 * [Closures](https://github.com/bamboo/boo/wiki/Closures)
-* Callable Types
-* Duck Typing
-* Extensible Compilation Pipeline
-* User-defined Value Types
-* Interactive Interpreter
+* [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types)
+* [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
+* [Extensible Compilation Pipeline](https://github.com/bamboo/boo/wiki/Boo-Compiler)
+* [User-defined Value Types](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
+* [Interactive Interpreter](https://github.com/bamboo/boo/wiki/Interactive-Interpreter)
 
-See the Boo Language Guide for a more complete reference, as well as the Tutorials and Cookbook.
+See the Boo [Language Guide](https://github.com/bamboo/boo/wiki/Language-Guide) for a more complete reference, as well as the [Tutorials](https://github.com/bamboo/boo/wiki/Tutorials) and [Cookbook](https://github.com/bamboo/boo/wiki/Cookbook).
