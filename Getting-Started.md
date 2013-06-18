@@ -1,3 +1,5 @@
+Added by David Srbecky
+
 * Warm up by reading the [boo manifesto](http://boo.codehaus.org/BooManifesto.pdf)
 * [Download the latest distro](http://dist.codehaus.org/boo/distributions/) or get the [latest sources](https://github.com/bamboo/boo)
 * Check out some cool language features and the language reference.
