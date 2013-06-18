@@ -8,10 +8,10 @@ Added by Rodrigo B. de Oliveira
 * Syntactic Attributes
 * [Syntactic Macros](https://github.com/bamboo/boo/wiki/Syntactic-Macros)
 * [Generators](https://github.com/bamboo/boo/wiki/Generators)
-* * [Generator Expressions](https://github.com/bamboo/boo/wiki/Generator-Expressions)
-* * [List Generators](https://github.com/bamboo/boo/wiki/List-Generators)
-* * Array Generators
-* * [Generator Methods](https://github.com/bamboo/boo/wiki/Generator-Methods)
+  * [Generator Expressions](https://github.com/bamboo/boo/wiki/Generator-Expressions)
+  * [List Generators](https://github.com/bamboo/boo/wiki/List-Generators)
+  * Array Generators
+  * [Generator Methods](https://github.com/bamboo/boo/wiki/Generator-Methods)
 * First Class Functions
   * [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects)
 * [Closures](https://github.com/bamboo/boo/wiki/Closures)
