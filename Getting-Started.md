@@ -10,6 +10,6 @@ Added by David Srbecky
 * boo enthusiasts hang out in the [#boo IRC channel](https://github.com/bamboo/boo/wiki/IRC-Channel).
 * Try the [boo add-in](https://github.com/bamboo/boo/wiki/Boo-AddIn-For-SharpDevelop) for the free [SharpDevelop IDE](http://www.icsharpcode.net/OpenSource/SD/).
 * Check out some applications coded in boo.
-* Experienced programmers can check out the Boo Survival Guide at boo-contrib for quick-access to Boo information.
+* Experienced programmers can check out the Boo Survival Guide at boo-contrib for quick-access to Boo information.   **<<<--- CAN'T FIND**
 
 Back to [Home](Home)
