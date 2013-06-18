@@ -23,7 +23,7 @@ line */
     comment */
 ```
 
-Nested comments must be properly nested, however, or the parser will complain.
+![warning](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/warning.png)Nested comments must be properly nested, however, or the parser will complain.
 
 ```boo
 /* this is a /* syntax error */
