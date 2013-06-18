@@ -141,7 +141,7 @@ a = (1, 2) + (3, 4)
 assert a == (1, 2, 3, 4)
 ```
 
-# Byte Arrays and Char Arrays
+### Byte Arrays and Char Arrays
 Creating byte arrays - arrays of type (byte).
 
 Boo right now doesn't support implicitly converting int literals to type byte, so you need to use the array() builtin function.
@@ -180,7 +180,7 @@ print charbytes.GetType() //-> System.Char[]
 for b in charbytes:
     print b
 ```
-# Creating an empty, zero-length array
+### Creating an empty, zero-length array
 Sometimes a system function might require passing an array even if it is empty. Here are some ways to create an empty zero-length array of type (object):
 ```boo
 emptyArray = array(object, 0)
@@ -193,8 +193,8 @@ emptyArray = array([])
 //If the type is to be (object), then you can simply use:
 emptyArray = (,)
 ```
-# Slicing Lists and Arrays
+### Slicing Lists and Arrays
 You can also "slice" lists and arrays to get a particular subset of a list or array.
 
-# Multidimensional Arrays
+### Multidimensional Arrays
 Recently boo added support for Multidimensional Arrays, also called rectangular arrays.
