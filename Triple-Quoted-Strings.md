@@ -1,4 +1,4 @@
-by betson betson
+Added by betson betson
 
 Triple quoted strings in Boo are used to preserve spacing and linebreaks without a thick slathering of \n's all over your precious code.
 
