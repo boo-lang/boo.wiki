@@ -1,7 +1,8 @@
-Just a note that we could use some docs on:
+Added by dholton dholton
 
+**Just a note that we could use some docs on:**
 * reference types
-* value types (see also User-defined value types aka structs and I assume a struct keyword will be added too)
+* value types (see also [User-defined value types aka structs](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs) and I assume a struct keyword will be added too)
 null
 * = vs. ==
 * == vs. is
@@ -9,7 +10,7 @@ null
 * typeof
 * x.GetType()
 
-# == vs is vs isa
+###  == vs is vs isa
 The "==" operation is deceptively simple. When a data structuer has overriden the "Equals" method, .NET/Boo checks the values of one data structure against another and returns true if they are identical or false if they are not. By default, .NET provides "Equals" overloads for most of the builtin data-types like int, float, decimal, string, and etc. Using "==", two seperate objects can be evaluated and it can be determined if, by value, they are equal or not.
 
 The "isa" keyword determines if a variable is of a particular type. "isa" is useful in determining if a variable implements an interface, or derives from a common base class.
@@ -18,7 +19,7 @@ The "is" keyword serves a different, and somewhat more complex function. Sometim
 
 This technique is normally used when you receive an object by poking a dictionary or invoking a method; if the identity of var1 and var2 is the same, then they are obviously equal--because they are the same object.
 
-# "==" example:
+**"==" example:**
 ```boo
 /*
 True,
@@ -34,7 +35,7 @@ print c == b
 print a == 0
 ```
 
-# "isa" example:
+**"isa" example:**
 ```boo
 /*
 Prints out...
@@ -55,7 +56,7 @@ print hamAndSwiss isa Sandwich
 print hamAndSwiss isa int
 ```
 
-# "is" example:
+**"is" example:**
 ```boo
 
 /*
