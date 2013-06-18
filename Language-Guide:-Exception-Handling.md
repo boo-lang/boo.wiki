@@ -1,3 +1,5 @@
+Added by Rafael Steil
+
 To handle exceptions in Boo you use the try - except block, and an optional ensure keyword, which may be used to have some code executed no matter the exception was raised or not. Just for a comparative, it is equivalent to try - catch - finally block from C# or Java.
 
 Executes some code with exception handling:
