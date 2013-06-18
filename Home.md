@@ -22,6 +22,7 @@ Boo is a new object oriented statically typed programming language for the Commo
   * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
   * [Closures](https://github.com/bamboo/boo/wiki/Closures)
   * [Functions As Objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects)
+  * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
   * [Interactive Interpreter](https://github.com/bamboo/boo/wiki/Interactive-Interpreter)
   * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
   * [Slicing](https://github.com/bamboo/boo/wiki/Slicing)
