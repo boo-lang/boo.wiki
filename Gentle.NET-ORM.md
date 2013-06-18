@@ -10,7 +10,7 @@ Gentle.NET is an object-relational mapper (ORM). ORMs translate your classes and
 
 Contrast that with object-oriented databases that store objects directly without using any SQL (like ZODB in Python). See [db4objects](https://github.com/bamboo/boo/wiki/db4objects) and [Bamboo Prevalence](https://github.com/bamboo/boo/wiki/Bamboo-Prevalence) for examples of using those.
 ### How to Use
-Use a relational database engine (be it Firebird, MySQL, MSSQL, etc.) to design your tables (see Database Design), and then create the classes that correspond to those tables.
+Use a relational database engine (be it Firebird, MySQL, MSSQL, etc.) to design your tables (see [Database Design](https://github.com/bamboo/boo/wiki/Database-Design)), and then create the classes that correspond to those tables.
 
 You can also use the free [MyGeneration](http://www.mygenerationsoftware.com/) code generation tool to generate those Gentle.NET classes for you automatically (in C#, which you can then convert to boo using SharpDevelop).
 ### Another Alternative: NHibernate
