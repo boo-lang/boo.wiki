@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 Fields and properties are used to store and control access to data (integers, strings, etc.) inside a class.
 
 Fields store the values, and by default are "protected", they can only be accessed from methods inside the class (or a subclass). You can declare a field as "public", however (see example code below).
