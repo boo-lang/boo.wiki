@@ -1,3 +1,5 @@
+Added by betson betson
+
 Functions do not necessarily have to be created inside of classes in Boo.
 
 This is valid code:
