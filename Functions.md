@@ -34,7 +34,7 @@ redhead = Wife()
 EatSandwich(redhead.MakeSandwich( ("Pickles", "Turkey", "Mayonase", "Mustard", "Lettuce")  ) )
 print "Delicious! Now, where's the remote control?"
 ```
-Functions can also be placed inside other functions (these are called Closures or "blocks" in some languages).
+Functions can also be placed inside other functions (these are called [Closures](https://github.com/bamboo/boo/wiki/Closures) or "blocks" in some languages).
 ```boo
 def SpiceyMayo():
 	somethingNotDeservingOfAFunction = def():
