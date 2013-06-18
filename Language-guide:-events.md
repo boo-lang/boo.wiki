@@ -1,5 +1,5 @@
 Added by betson betson
-# Creating an Event
+### Creating an Event
 
 What's that timmy? You're exposing your API to someone else, and they want convient handy-dandy events?! No problem! As with everything in Boo, its dead simple to get up and running within moments with the event keyword.
 
@@ -54,3 +54,5 @@ turkeyAndSwiss.Eaten += def(obj, leftovers):
     print "You", ("didn't leave me anything?!","left leftovers! How sweet!")[leftovers]
 turkeyAndSwiss.Eat()
 ```
+### See Also
+[ Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Functions](https://github.com/bamboo/boo/wiki/Functions), [Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Events](https://github.com/bamboo/boo/wiki/Events)
