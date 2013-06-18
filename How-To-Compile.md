@@ -19,7 +19,7 @@ booc -t:library -out:build/MyLibrary.dll alibrary.boo
 ```
 booc -r:Utilities.dll MyProgram.boo
 ```
-* -o:\<file_name_to_generate>: Forces the generated file to be the specified by <file_name_to_generate>. So,
+* -o:\<file_name_to_generate>: Forces the generated file to be the specified by \<file_name_to_generate>. So,
 ```
 booc -o:SpongeBob.exe MyProgram.boo
 ```
