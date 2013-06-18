@@ -24,5 +24,5 @@ Thread.Sleep(50ms) while GetProperty(ie, "Busy")
 
 document = GetProperty(ie, "Document")
 print("$(GetProperty(document, 'title')) is $(GetProperty(document, 'fileSize')) bytes long.")
-``
+```
 Alternatively, one could use the tlbimp utility included with the .net framework sdk to generate an interop assembly from the Internet Explorer type library.
