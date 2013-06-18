@@ -1,4 +1,6 @@
-# String Formatting
+Added by dholton dholton
+
+### String Formatting
 See [String Interpolation](./Language-Guide:-String-Interpolation).  Here's a quick example:
 ```boo
 firstname = "First"
@@ -8,9 +10,9 @@ print "Your name is $firstname $lastname."
  
 print "Now is $(date.Now)."
 ```
-# ToString() Method
+### ToString() Method
 To convert a class or a type to a string, call the ToString() method. Or if you are writing your own class you can define your own ToString() method to control how your class is printed.
-# Converting from int to string and Back
+### Converting from int to string and Back
 ```boo
 //string to int
 val as int
@@ -36,10 +38,10 @@ print astr
 d as date
 d = date.Parse("12/03/04")
 ```
-# Parsing and Converting Other Types
+### Parsing and Converting Other Types
 See [this tutorial](http://samples.gotdotnet.com/quickstart/howto/doc/parse.aspx) on the Parse and Convert techniques, as well as date parsing.
 
-# String Comparisons
+### String Comparisons
 ```boo
 //regular comparison
 if "asdf" == "ASDF":
