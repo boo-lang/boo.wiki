@@ -1,15 +1,17 @@
+Added by dholton dholton
+
 Parameters are the objects you can pass to [Functions](./Language-Guide:-Functions), [Closures](./Language-Guide:-Closures), or [Callable Types](./Language-Guide:-Callable-Types) which handle [Events](./Language-Guide:-Events).
 
 A parameter is declared with a name, followed by "as", followed by the type: paramname as type. If there is no "as type", then the type is assumed to be type object.
 
-# Examples
+## Examples
 
-## Method/Function example
+### Method/Function example
 ```boo
 def mymethod(x as int, y as long):
         ...
 ```
-## Closure
+### Closure
 ```boo
 c = def(z):
          print z
@@ -17,7 +19,7 @@ c = def(z):
 obj = "a string"
 c(obj)
 ```
-## Callable Type + Event
+### Callable Type + Event
 ```boo
 import System
  
@@ -90,4 +92,4 @@ b.Location = Point(0,100)
 f.Controls.Add(b)
 Application.Run(f)
 ```
-See also tests/testcases/integration/byref*.boo in the boo source distribution.
+See also [tests/testcases/integration/callables/byref*.boo](https://github.com/bamboo/boo/blob/master/tests/testcases/integration/callables/byref-1.boo?source=cc) in the boo source distribution.
