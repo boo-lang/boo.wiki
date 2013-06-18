@@ -1,3 +1,5 @@
+Added by dholton dholton
+
 Hashtables (also called dictionaries, maps, or associative arrays) are data structures that allow you to store named items. They are similar to Python's dictionaries. For example:
 ```boo
 d = {"foo" : "bar", "spam" : "eggs"}
