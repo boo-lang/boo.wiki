@@ -72,7 +72,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
-<a name="Function calls version"/>
+<a name="function calls"/>
 **Function calls version**
 ```boo
 /*
@@ -150,7 +150,7 @@ def main(argv as (System.String)):
 main(("250", "1000"))
 ```
 
-<a name="Overloaded operators struct version"/>
+<a name="overloaded operators - struct version"/>
 **Overloaded operators struct version**
 ```boo
 /*
@@ -255,7 +255,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
-<a name="Overloaded operators class version"/>
+<a name="overloaded operators - class version"/>
 **Overloaded operators class version**
 ```boo
 /*
@@ -352,7 +352,7 @@ def main(argv as (string)):
 main(("250", "1000"))
 ```
 
-<a name=""/>
+<a name="duck operators"/>
 **Duck operators version**
 ```boo
 /*
