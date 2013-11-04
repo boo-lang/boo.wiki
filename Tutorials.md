@@ -17,6 +17,7 @@ Here are some tutorials and other introductions to using boo:
 **External Documentation:**
 * [The Book of Boo](http://mysite.mweb.co.za/residents/sdonovan/boo-book.html) ![lightbulb](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/lightbulb_on.png) - an editable book of docs on boo, started by Steve Donovan
 * [How to Think Like a Computer Scientist: Learning to Program with Boo](http://jbryankelly.files.wordpress.com/2012/07/thinksciboorev2_hb.pdf) - by J. Bryan Kelly
+* [BOOTORIAL](http://protoman.net/index.php?p=bootorial/index) - by  Roy Shammah 
 * [Boo Succinctly Revealed](https://docs.google.com/file/d/0B8oSXKT4_sy7ZERmYnozaFlTY2M/edit) - by Rolly Noel
 
 **Sample Code**
