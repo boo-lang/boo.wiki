@@ -10,6 +10,25 @@ print "Your name is $firstname $lastname."
  
 print "Now is $(date.Now)."
 ```
+
+### Backtick quoted strings
+
+When we want to provide a string literal in its verbatim form we can use backtick "`" characters to quote the string, disabling any interpolation or formatting in it.
+
+```boo
+print `this string is not $interpolated`
+# output: this string is not $interpolated
+```
+
+Additionally backtick quoted strings can expand multiple lines while retaining the actual whitespace in the source file. This makes them very useful for DSLs that want to process the literals:
+
+```boo
+eval `
+  foo = 10
+  print foo
+`
+```
+
 ### ToString() Method
 To convert a class or a type to a string, call the ToString() method. Or if you are writing your own class you can define your own ToString() method to control how your class is printed.
 ### Converting from int to string and Back
