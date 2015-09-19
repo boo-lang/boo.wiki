@@ -148,7 +148,11 @@ String Interpolation can function in double-quoted `strings`, including tripled 
 
 It does not work in single-quoted `strings`.
 
-To stop String Interpolation from happening, just escape the dollar sign: \${}
+To stop String Interpolation from happening, just escape the dollar sign: \${} or alternatively use backtick quoted strings:
+
+``boo
+print `not $interpolated!`
+```
 
 ## <a id="Booleans"/>Booleans
 
