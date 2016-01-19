@@ -58,7 +58,7 @@ import Gtk from "gtk-sharp"
 
 `System.Data` is part of an external library which can be added, `System.Data.dll`. `Gtk` is part of the Gtk# library, which, since it has a special name (with a dash in it), it must be quoted.
 
-![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** Only use the `import <target> from <assembly>` if you are using one file and one file only. If you are using more than that, you should be using a build tool, such as [NAnt](http://nant.sourceforge.net/), which is discussed in [Part 19 - Using the Boo Compiler](https://github.com/bamboo/boo/wiki/Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler).
+![recommendation]( http://docs.codehaus.org/images/icons/emoticons/information.png) **Recommendation:** Only use the `import <target> from <assembly>` if you are using one file and one file only. If you are using more than that, you should be using a build tool, such as [NAnt](http://nant.sourceforge.net/), which is discussed in [Part 19 - Using the Boo Compiler](wiki/Boo-Primer:-%5BPart-19%5D-Using-the-Boo-Compiler).
 
 ## <a id="Exercises"/>Exercises
 

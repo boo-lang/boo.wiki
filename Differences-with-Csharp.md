@@ -64,7 +64,7 @@ c = array(Class, size)
 ```
 </td>
 <td> See 	
-<a href="https://github.com/bamboo/boo/wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays </td> </tr>
+<a href="wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays </td> </tr>
 <tr>
 <td>
 ```

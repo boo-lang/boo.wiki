@@ -22,7 +22,7 @@ with fooInstanceWithReallyLongName:
 ```
 In boo, macros are CLI objects that implement the Boo.Lang.Compiler.IAstMacro interface. It is interesting to note that there is nothing magic about these objects. They must simply implement the interface the compiler expects. This implies that boo macros can be written in any CLI language!
 
-When an unknown syntactic structure is encountered at compile time, like the with statement above, the compiler will look for the correct IAstMacro class, create an instance, and ask that instance to expand the macro. The compiler identifies the class to use via a simple naming convention. The class name must start with the name of the macro and end with 'Macro'. Additionally the [Pascal case](https://github.com/bamboo/boo/wiki/Pascal-case) naming convention must be used. So in this case the name must be 'WithMacro'.
+When an unknown syntactic structure is encountered at compile time, like the with statement above, the compiler will look for the correct IAstMacro class, create an instance, and ask that instance to expand the macro. The compiler identifies the class to use via a simple naming convention. The class name must start with the name of the macro and end with 'Macro'. Additionally the [Pascal case](wiki/Pascal-case) naming convention must be used. So in this case the name must be 'WithMacro'.
 
 Here's the code to implement our macro:
 ```boo

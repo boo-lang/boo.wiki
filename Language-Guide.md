@@ -4,35 +4,35 @@ Added by Rodrigo B. de Oliveira
 ### Contents
 
 * Basic Features of Boo
-  * [Structure of a Boo Script](https://github.com/bamboo/boo/wiki/Structure-of-a-Boo-Script)
+  * [Structure of a Boo Script](wiki/Structure-of-a-Boo-Script)
   * [Import](./Language-Guide:-Import)
   * [Comments](./Language-Guide:-Comments)
-  * [Builtin Functions Summary](https://github.com/bamboo/boo/wiki/Builtin-Functions-Summary)
+  * [Builtin Functions Summary](wiki/Builtin-Functions-Summary)
 
 * Using .NET's Standard [Class Library](http://msdn.microsoft.com/en-us/library/ff361664.aspx)
-  * [General .NET Help](https://github.com/bamboo/boo/wiki/General-Help)
+  * [General .NET Help](wiki/General-Help)
   *       [String Operations](./Language-Guide:-String-Operations)
   *       [Triple Quoted Strings](./Language-Guide:-Triple-Quoted-Strings)
-  *       [Site Index](https://github.com/bamboo/boo/wiki/_pages)
-  *       [Regular Expressions](https://github.com/bamboo/boo/wiki/Regular-Expressions)
-  *       [XML Serialization](https://github.com/bamboo/boo/wiki/XML-Serialization)
+  *       [Site Index](wiki/_pages)
+  *       [Regular Expressions](wiki/Regular-Expressions)
+  *       [XML Serialization](wiki/XML-Serialization)
   *       [Generics](./Generics)
 
 * Procedural Programming
   * [Functions](./Language-Guide:-Functions) and [Parameters](./Language-Guide:-Parameters)
   * [Loops](./Language-Guide:-Loops)
   * [Exception Handling](./Language-Guide:-Exception-Handling)
-  * [Closures](https://github.com/bamboo/boo/wiki/Closures)
-  * [Generators](https://github.com/bamboo/boo/wiki/Generators)
+  * [Closures](wiki/Closures)
+  * [Generators](wiki/Generators)
 
 * Types and Structures
   * [Data Types](./Language-Guide:-Data-Types)
-     * [Type Inference](https://github.com/bamboo/boo/wiki/Type-Inference)
-     * [Casting Types](https://github.com/bamboo/boo/wiki/Casting-Types)
-     * [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing)
-     * [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types) and [Events](./Language-Guide:-Events)
-     * [User-defined Value Types (structs)](https://github.com/bamboo/boo/wiki/User-defined-value-types-aka-structs)
-     * [Builtin Literals](https://github.com/bamboo/boo/wiki/Builtin-Literals)
+     * [Type Inference](wiki/Type-Inference)
+     * [Casting Types](wiki/Casting-Types)
+     * [Duck Typing](wiki/Duck-Typing)
+     * [Callable Types](wiki/Callable-Types) and [Events](./Language-Guide:-Events)
+     * [User-defined Value Types (structs)](wiki/User-defined-value-types-aka-structs)
+     * [Builtin Literals](wiki/Builtin-Literals)
   * [Lists and Arrays](./Language-Guide:-Lists-and-Arrays)
   * [Multidimensional Arrays](./Language-Guide:-Multidimensional-Arrays)
   * [Hashtables](./Hashtables)
@@ -48,13 +48,13 @@ Added by Rodrigo B. de Oliveira
 
 * Advanced Features
   * [Macros](./Language-Guide:-Macros) (for developers, see also [Syntactic Macros](./Language-Guide:-Syntactic-Macros))
-  * [Extensible Compiler Architecture](https://github.com/bamboo/boo/wiki/Boo-Compiler)
-* [Keywords with Examples](https://github.com/bamboo/boo/wiki/Keywords-with-Examples)
+  * [Extensible Compiler Architecture](wiki/Boo-Compiler)
+* [Keywords with Examples](wiki/Keywords-with-Examples)
 
 * Additional Information
-  * [Getting Started](https://github.com/bamboo/boo/wiki/Getting-Started) 
-  * [How to Edit](https://github.com/bamboo/boo/wiki/How-To-Edit)
-  * [How to Compile](https://github.com/bamboo/boo/wiki/How-To-Compile)
-  * [How to Run](https://github.com/bamboo/boo/wiki/How-to-Run)
-  * [Boo benchmarks](https://github.com/bamboo/boo/wiki/Boo-benchmarks)
-  * [Boo.Lang.Useful](https://github.com/bamboo/boo/wiki/Boo.Lang.Useful)
+  * [Getting Started](wiki/Getting-Started) 
+  * [How to Edit](wiki/How-To-Edit)
+  * [How to Compile](wiki/How-To-Compile)
+  * [How to Run](wiki/How-to-Run)
+  * [Boo benchmarks](wiki/Boo-benchmarks)
+  * [Boo.Lang.Useful](wiki/Boo.Lang.Useful)

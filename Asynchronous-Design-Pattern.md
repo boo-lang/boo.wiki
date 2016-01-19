@@ -1,6 +1,6 @@
 Added by Rodrigo B. de Oliveira
 
-This example shows the benefits of having [first class functions](https://github.com/bamboo/boo/wiki/Functions-As-Objects).
+This example shows the benefits of having [first class functions](wiki/Functions-As-Objects).
 
 For a good overview of the .net framework asynchronous design pattern take a look at [this article](http://msdn.microsoft.com/en-us/library/aa719595%28v=vs.71%29.aspx).
 
@@ -22,9 +22,9 @@ run.EndInvoke(result)
 
 print("done")
 ```
-Yes, it is that simple. That's one of the good side effects of treating [functions as objects](https://github.com/bamboo/boo/wiki/Functions-As-Objects).
+Yes, it is that simple. That's one of the good side effects of treating [functions as objects](wiki/Functions-As-Objects).
 
-Add [closures](https://github.com/bamboo/boo/wiki/Closures) to the mix and its gets even simpler:
+Add [closures](wiki/Closures) to the mix and its gets even simpler:
 ```boo
 import System
 

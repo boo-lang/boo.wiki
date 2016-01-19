@@ -34,7 +34,7 @@ redhead = Wife()
 EatSandwich(redhead.MakeSandwich( ("Pickles", "Turkey", "Mayonase", "Mustard", "Lettuce")  ) )
 print "Delicious! Now, where's the remote control?"
 ```
-Functions can also be placed inside other functions (these are called [Closures](https://github.com/bamboo/boo/wiki/Closures) or "blocks" in some languages).
+Functions can also be placed inside other functions (these are called [Closures](wiki/Closures) or "blocks" in some languages).
 ```boo
 def SpiceyMayo():
 	somethingNotDeservingOfAFunction = def():
@@ -42,12 +42,12 @@ def SpiceyMayo():
 	somethingNotDeservingOfAFunction()
 SpiceyMayo()
 ```
-[Closures](https://github.com/bamboo/boo/wiki/Closures) are also handy in a variety of other situations.
+[Closures](wiki/Closures) are also handy in a variety of other situations.
 
 There are also 3 special functions that can be used in classes. They are constructor, static constructor, and destructor. Each have no return type, modifiers, or attributes. Only the plain constructor takes parameters. Constructors are invoked when an instance is created. Static constructors are called only the first time the type is used. They should be used to initialize uninitialized static fields. Destructors perform commands when objects are freed.
 
 ### See also:
 
-[Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Events](https://github.com/bamboo/boo/wiki/Events)  
-[Closures in Boo](https://github.com/bamboo/boo/wiki/Closures)  
+[Parameters](wiki/Parameters), [Callable Types](wiki/Callable-Types), [Events](wiki/Events)  
+[Closures in Boo](wiki/Closures)  
 [Martin Fowler yammering about Closures](http://www.martinfowler.com/bliki/Closure.html)

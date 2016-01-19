@@ -54,4 +54,4 @@ turkeyAndSwiss.Eat()
 
 **See Also**
 
-[Callable Types](https://github.com/bamboo/boo/wiki/Callable-Types), [Functions](https://github.com/bamboo/boo/wiki/Functions), [Parameters](https://github.com/bamboo/boo/wiki/Parameters), [Events](https://github.com/bamboo/boo/wiki/Events)
+[Callable Types](wiki/Callable-Types), [Functions](wiki/Functions), [Parameters](wiki/Parameters), [Events](wiki/Events)

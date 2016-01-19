@@ -23,4 +23,4 @@ marcos@quina:~/src/boo/bin $ ./pruebaPostgreSQL.exe
 Name: Marcos Sanchez Provencio
 Name: Ernesto Molina Carron
 ```
-See also [Database Recipes](https://github.com/bamboo/boo/wiki/Database-Recipes) and [ADO.NET](https://github.com/bamboo/boo/wiki/ADO.NET) resources.
+See also [Database Recipes](wiki/Database-Recipes) and [ADO.NET](wiki/ADO.NET) resources.

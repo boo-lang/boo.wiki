@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-The previous example from the [ProcessMethodBodiesWithDuckTyping](https://github.com/bamboo/boo/wiki/ProcessMethodBodiesWithDuckTyping) step had a closure that accessed (and modified) an outside variable (clickcount).
+The previous example from the [ProcessMethodBodiesWithDuckTyping](wiki/ProcessMethodBodiesWithDuckTyping) step had a closure that accessed (and modified) an outside variable (clickcount).
 
 Here a class is created to share that object.
 ```boo

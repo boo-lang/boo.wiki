@@ -45,4 +45,4 @@ The whole code together produces this output:
 17 18 19 20
 21 22 23 24
 ```
-See also [Lists and Arrays](https://github.com/bamboo/boo/wiki/Lists-And-Arrays). [Slicing](https://github.com/bamboo/boo/wiki/Slicing) works for multidimensional arrays too.
+See also [Lists and Arrays](wiki/Lists-And-Arrays). [Slicing](wiki/Slicing) works for multidimensional arrays too.

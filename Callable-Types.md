@@ -38,4 +38,4 @@ For this scheme to work the compiler needs to implement some automatic conversio
  
 ### See Also
 
-[Events](https://github.com/bamboo/boo/wiki/Events), [Functions](https://github.com/bamboo/boo/wiki/Functions), [Parameters](https://github.com/bamboo/boo/wiki/Parameters)
+[Events](wiki/Events), [Functions](wiki/Functions), [Parameters](wiki/Parameters)

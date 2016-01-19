@@ -7,7 +7,7 @@ The parentheses are unnecessary if the expression is just a variable:
 now = "IMPORTANT"
 print("Tomorrow will be $now")
 ```
-String interpolation kicks in for both double and [triple quoted strings](https://github.com/bamboo/boo/wiki/Triple-Quoted-Strings)triple quoted strings:
+String interpolation kicks in for both double and [triple quoted strings](wiki/Triple-Quoted-Strings)triple quoted strings:
 ```boo
 print("Now is $(date.Now).")
 print("Tomorrow will be $(date.Now + 1d)")

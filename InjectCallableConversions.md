@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-See the previous example as it has been processed in the steps [ProcessMethodBodiesWithDuckTyping](https://github.com/bamboo/boo/wiki/ProcessMethodBodiesWithDuckTyping), [ProcessSharedLocals](https://github.com/bamboo/boo/wiki/ProcessSharedLocals), and [ProcessClosures](https://github.com/bamboo/boo/wiki/ProcessClosures).
+See the previous example as it has been processed in the steps [ProcessMethodBodiesWithDuckTyping](wiki/ProcessMethodBodiesWithDuckTyping), [ProcessSharedLocals](wiki/ProcessSharedLocals), and [ProcessClosures](wiki/ProcessClosures).
 
 An adapter class is created for event handlers. This allows us to say for example "button.Click += MyMethod" without having to manually cast to the correct event handler type.
 ```boo

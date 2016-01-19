@@ -5,7 +5,7 @@ Added by dholton dholton
 Right now this is just a list of potential options for the boo compiler, some of which do not exist yet and may never exist.
 
 For those options that can be on or off, this list suggests two names for each option, specifying if it is on or off. The first name listed is the default when no option is specified.
-*     Static / Ducky - default type is duck instead of object. See [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing).
+*     Static / Ducky - default type is duck instead of object. See [Duck Typing](wiki/Duck-Typing).
 *     (don't need this one I think, have booc handle it instead) Release / Debug - include debug messages, assert checks, etc.
 *     (don't need this one) Warn / NoWarn - warning messages
 *     (don't need this one) Verbose / Quiet - error messages

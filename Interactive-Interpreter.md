@@ -2,7 +2,7 @@ by dholton dholton
 
 Boo has an interactive interpreter that is useful for testing out snippets of boo code.
 
-To use it, run the booish.exe command line tool. You can also edit, compile, and debug if you install the [Boo AddIn For SharpDevelop](https://github.com/bamboo/boo/wiki/Boo-AddIn-For-SharpDevelop).
+To use it, run the booish.exe command line tool. You can also edit, compile, and debug if you install the [Boo AddIn For SharpDevelop](wiki/Boo-AddIn-For-SharpDevelop).
 ### Default Built-in Commands
 **describe(obj)**
 
@@ -50,7 +50,7 @@ The sharpdevelop version of booish hooks into SharpDevelop's code completion eng
 
 **Duck typing**
 
-Implicit [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing) is on by default. Useful for quicker coding, i.e., this code will run fine in the interpreter: (no need to declare "p as string")
+Implicit [Duck Typing](wiki/Duck-Typing) is on by default. Useful for quicker coding, i.e., this code will run fine in the interpreter: (no need to declare "p as string")
 ```boo
 >>>def doit(p):
 ...   print p.ToUpper()

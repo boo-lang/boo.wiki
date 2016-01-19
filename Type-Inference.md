@@ -163,7 +163,7 @@ Let's say when.
     f as System.IDisposable = foo()
     f.Dispose()
 ```
-* when you want to use [Duck Typing](https://github.com/bamboo/boo/wiki/Duck-Typing):
+* when you want to use [Duck Typing](wiki/Duck-Typing):
 ```boo
     def CreateInstance(progid):
         type = System.Type.GetTypeFromProgID(progid)

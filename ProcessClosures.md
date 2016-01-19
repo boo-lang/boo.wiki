@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-See the previous example from the [ProcessMethodBodiesWithDuckTyping](https://github.com/bamboo/boo/wiki/ProcessMethodBodiesWithDuckTyping) and [ProcessSharedLocals](https://github.com/bamboo/boo/wiki/ProcessSharedLocals) steps.
+See the previous example from the [ProcessMethodBodiesWithDuckTyping](wiki/ProcessMethodBodiesWithDuckTyping) and [ProcessSharedLocals](wiki/ProcessSharedLocals) steps.
 
 Now a callable class is created for closures. More processing will occur in later steps.
 ```boo

@@ -10,7 +10,7 @@ Anytime you create an application or library using Boo, you have to distribute t
 
 After you install ILMerge, the ILMerge.exe command line tool should be located under C:\Program Files\Microsoft\ILMerge\. You may want to add this to your PATH variable so you don't have to type the whole path, or else drag a copy of ILMerge.exe to C:\Windows\System32.
 
-(See the [ASP.NET](https://github.com/bamboo/boo/wiki/ASP.NET) page for tips on how to use the Windows command line and how to add paths to your PATH variable)
+(See the [ASP.NET](wiki/ASP.NET) page for tips on how to use the Windows command line and how to add paths to your PATH variable)
 
 **Using ILMerge to combine Boo.Lang.dll**
 

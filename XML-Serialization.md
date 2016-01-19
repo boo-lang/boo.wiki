@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-Here is an example based on the [Advanced Tutorial, Learning Boo Kung-Fu](https://github.com/bamboo/boo/wiki/Advanced-Tutorial,-Learning-Boo-Kung-Fu).  
+Here is an example based on the [Advanced Tutorial, Learning Boo Kung-Fu](wiki/Advanced-Tutorial,-Learning-Boo-Kung-Fu).  
 Note, you have to compile this to an exe and then run it. It won't work in booi, because types in dynamically generated assemblies can't be serialized apparently.
 ```boo
 import System.Xml from System.Xml
@@ -132,5 +132,5 @@ for key in d3.Keys:
 	print key, ":", d3[key]
 ```
 **See also:**
-* [Encrypt a String for ideas about how you might serialize to a CryptoStream](https://github.com/bamboo/boo/wiki/Encrypt-a-String)
+* [Encrypt a String for ideas about how you might serialize to a CryptoStream](wiki/Encrypt-a-String)
 * [Encrypting data in network connections](http://www2.sys-con.com/itsg/virtualcd/dotnet/archives/0106/blum/index.html)

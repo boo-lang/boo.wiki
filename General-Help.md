@@ -45,7 +45,7 @@ The easiest way to create windows forms with boo is to use SharpDevelop. It has 
 
 **GTK#**  
 [GTK#](http://www.mono-project.com/GtkSharp) is the GUI API used in the GNOME project for Linux, but you can use it on Windows and Mac OS X too, see these articles:
-* We have a [tutorial ](https://github.com/bamboo/boo/wiki/Sample-GTK-SHARP-application)on creating a sample GTK# application with the Glade GUI designer.
+* We have a [tutorial ](wiki/Sample-GTK-SHARP-application)on creating a sample GTK# application with the Glade GUI designer.
 * [Cross platform GUI comes to .NET](http://www.oreillynet.com/pub/wlg/5390)
 * [How to Write a Basic Gtk# Program with Mono](http://www.onlamp.com/pub/a/onlamp/excerpt/MonoTDN_chap1/?page=last&x-showcontent=text&x-maxdepth=0)
 
