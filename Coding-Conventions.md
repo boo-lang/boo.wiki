@@ -5,17 +5,17 @@ For a good discussion on coding conventions in general take a look at [this page
 The following conventions must be followed by any code committed to our repository (which also means that the source files already in the repository do serve as good examples).
 ### Naming
 
-Type, method and property names use [Pascal case](wiki/Pascal-case). Interface names are prefixed with a capital **I** as in **IAstAttribute**.
+Type, method and property names use [Pascal case](/Pascal-case). Interface names are prefixed with a capital **I** as in **IAstAttribute**.
 
-Public field names also use [Pascal case](wiki/Pascal-case).
+Public field names also use [Pascal case](/Pascal-case).
 
-Non public field names use [Camel case](wiki/Camel-case) prefixed by an underscore character (_) as in **_assemblyReferences**.
+Non public field names use [Camel case](/Camel-case) prefixed by an underscore character (_) as in **_assemblyReferences**.
 
-* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) const/readonly/final non public fields might also use [Pascal case](wiki/Pascal-case).
+* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) const/readonly/final non public fields might also use [Pascal case](/Pascal-case).
 
-Local variable (including parameter) names use [Camel case](wiki/Camel-case).
+Local variable (including parameter) names use [Camel case](/Camel-case).
 
-* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) Module and private method names might also use [Camel case](wiki/Camel-case).
+* ![info](http://docs.codehaus.org/s/en_GB/3278/15/_/images/icons/emoticons/information.png) Module and private method names might also use [Camel case](/Camel-case).
 
 ### Indentation
 

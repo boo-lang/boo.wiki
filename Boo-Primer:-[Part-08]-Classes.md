@@ -176,7 +176,7 @@ This causes `Cat` to inherit from `Feline`. This gives the members `Weight` and 
 
 You can also have more than one `class` inherit from the same `class`, which promotes code reuse.
 
-More about inheritance is covered in [Part 10 - Polymorphism, or Inherited Methods](wiki/Boo-Primer:-%5BPart-10%5D-Polymorphism)
+More about inheritance is covered in [Part 10 - Polymorphism, or Inherited Methods](/Boo-Primer:-%5BPart-10%5D-Polymorphism)
 
 `Classes` can inherit from one or zero other `classes` and any number of `interfaces.
 

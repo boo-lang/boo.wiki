@@ -15,10 +15,10 @@ In order to (re)build boo you are going to need to have the following tools alre
 
 Either:
 
-* download a stable distribution from [Download](wiki/Download)
+* download a stable distribution from [Download](/Download)
     or
 
-* check out an unstable version from [Source](wiki/Source) by running
+* check out an unstable version from [Source](/Source) by running
 ```
     git clone http://github.com/bamboo/boo.git boo
 ```

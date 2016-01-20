@@ -1,5 +1,5 @@
 Added by dholton dholton
 
-The step processes AST attributes (such as [Required] or [Property(Name)]), just like the next step [ExpandMacros](wiki/ExpandMacros) processes AST macros.
+The step processes AST attributes (such as [Required] or [Property(Name)]), just like the next step [ExpandMacros](/ExpandMacros) processes AST macros.
 
 Attributes can be used where macros cannot - to process classes, methods, parameters, fields, properties and other things outside of statements.

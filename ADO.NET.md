@@ -8,4 +8,4 @@ Some resources for learning how to use the standard ADO.NET API for interacting 
 * [Data Access in Mono](http://www.go-mono.com/ado-net.html)
 * [C# Station ADO.NET tutorial](http://www.csharp-station.com/Tutorials/AdoDotNet/Lesson01.aspx)
 
-See also the boo [Database Recipes](wiki/Database-Recipes) here.
+See also the boo [Database Recipes](/Database-Recipes) here.

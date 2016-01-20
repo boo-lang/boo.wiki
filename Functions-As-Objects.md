@@ -13,4 +13,4 @@ print("Hello!")
 print.Invoke("Hello!!")
 print.Invoke.Invoke("Hello!!!")
 ```
-See [Asynchronous Design Pattern](wiki/Asynchronous-Design-Pattern) for examples of BeginInvoke/EndInvoke in action.
+See [Asynchronous Design Pattern](/Asynchronous-Design-Pattern) for examples of BeginInvoke/EndInvoke in action.

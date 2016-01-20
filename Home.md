@@ -4,7 +4,7 @@ Boo is a object oriented statically typed programming language for the .NET and 
 
 * Boo
   * [News](http://boo-lang.org/)
-  * [FAQ](wiki/FAQ)
+  * [FAQ](/FAQ)
   * [Manifesto](https://github.com/boo-lang/boo/blob/master/docs/BooManifesto.pdf)
 * Documentation
   * [Getting Started](wiki/Getting-Started)

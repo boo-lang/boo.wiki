@@ -47,6 +47,6 @@ Closures are also handy in a variety of other situations.
 There are also 3 special functions that can be used in classes. They are constructor, static constructor, and destructor. Each have no return type, modifiers, or attributes. Only the plain constructor takes parameters. Constructors are invoked when an instance is created. Static constructors are called only the first time the type is used. They should be used to initialize uninitialized static fields. Destructors perform commands when objects are freed.
 
 ### See also:
-[Parameters](wiki/Parameters), [Callable Types](wiki/Callable-Types), [Events](wiki/Events)  
-[Closures in Boo](wiki/Closures)  
+[Parameters](/Parameters), [Callable Types](/Callable-Types), [Events](/Events)  
+[Closures in Boo](/Closures)  
 [Martin Fowler yammering about Closures](http://www.martinfowler.com/bliki/Closure.html)

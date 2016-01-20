@@ -22,7 +22,7 @@ m = MyClass()
 
 ## <a id="HelloWorld"/>Hello, World!
 
-A [Hello, World!](http://en.wikipedia.org/wiki/Hello_world_program) program is very simple in Boo.
+A [Hello, World!](http://en.wikipedia.org//Hello_world_program) program is very simple in Boo.
 
 Don't worry if you don't understand it, I'll go through it one step at a time.
 
@@ -40,9 +40,9 @@ print("Hello, World!")
     Hello, World!
 
 1. First, you must compile the helloworld.boo file to an executable.
-  1. Open up a new [command line](wiki/Command-line)
+  1. Open up a new [command line](/Command-line)
   2. `cd` into the directory where you placed the `helloworld.boo` file.
-  3. `booc helloworld.boo` (this assumes that Boo is installed and in your [system path](wiki/Adding-Boo-to-your-System-Path))
+  3. `booc helloworld.boo` (this assumes that Boo is installed and in your [system path](/Adding-Boo-to-your-System-Path))
   4. `helloworld.exe`
   5. If you are using [Mono](http://www.go-mono.com/), `mono helloworld.exe`
 2. Using the print macro, it prints the string "Hello, World!" to the screen. OR

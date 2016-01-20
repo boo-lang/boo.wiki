@@ -64,7 +64,7 @@ c = array(Class, size)
 ```
 </td>
 <td> See 	
-<a href="wiki/Language-Guide:-Lists-and-Arrays"> Lists and Arrays </td> </tr>
+<a href="/Language-Guide:-Lists-and-Arrays"> Lists and Arrays </td> </tr>
 <tr>
 <td>
 ```

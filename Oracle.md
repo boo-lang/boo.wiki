@@ -22,4 +22,4 @@ To run:
 ```boo
 ./pruebaOracle.exe
 ```
-See also [Database Recipes](wiki/Database-Recipes/_edit) and [ADO.NET](wiki/ADO.NET) resources.
+See also [Database Recipes](/Database-Recipes/_edit) and [ADO.NET](/ADO.NET) resources.

@@ -1,6 +1,6 @@
 Added by Rodrigo B. de Oliveira
 
-Note: If you are not familiar with the generator concept, this [Generator Breakdown](wiki/Generator-Breakdown) page should be read before continuing.
+Note: If you are not familiar with the generator concept, this [Generator Breakdown](/Generator-Breakdown) page should be read before continuing.
 
 Generator expressions are defined through the pattern:
 ```boo

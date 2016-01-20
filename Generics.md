@@ -1,6 +1,6 @@
 Added by Jeffery Olson
 
-part of the Boo [Language Guide](wiki/Language-Guide)
+part of the Boo [Language Guide](/Language-Guide)
 
 # Using .NET Generics in Boo
 

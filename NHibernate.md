@@ -3,7 +3,7 @@ by dholton dholton
 **Object-Relational Mapper**
 
 [NHibernate](http://nhforge.org/) is a port of the Java Hibernate object relational mapper (ORM).
-ORMs translate your classes and objects into SQL commands for storing those objects and retrieving them from a relational database. [Gentle.NET](wiki/Gentle.NET-ORM) is another such ORM for .NET and Mono.
+ORMs translate your classes and objects into SQL commands for storing those objects and retrieving them from a relational database. [Gentle.NET](/Gentle.NET-ORM) is another such ORM for .NET and Mono.
 
 **Code Sample**
 
@@ -114,4 +114,4 @@ booc -r:NHibernate.dll BooHibTest.boo ./BooHibTest.exe
 ```
 See Also
 
-[Gentle.NET ORM](wiki/Gentle.NET-ORM) and other [Database Recipes](wiki/Database-Recipes).
+[Gentle.NET ORM](/Gentle.NET-ORM) and other [Database Recipes](/Database-Recipes).

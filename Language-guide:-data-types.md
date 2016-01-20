@@ -2,7 +2,7 @@ Added by dholton dholton
 
 **Just a note that we could use some docs on:**
 * reference types
-* value types (see also [User-defined value types aka structs](wiki/User-defined-value-types-aka-structs) and I assume a struct keyword will be added too)
+* value types (see also [User-defined value types aka structs](/User-defined-value-types-aka-structs) and I assume a struct keyword will be added too)
 null
 * = vs. ==
 * == vs. is

@@ -38,4 +38,4 @@ For this scheme to work the compiler needs to implement some automatic conversio
  
 ### See Also
 
-[Events](wiki/Events), [Functions](wiki/Functions), [Parameters](wiki/Parameters)
+[Events](/Events), [Functions](/Functions), [Parameters](/Parameters)

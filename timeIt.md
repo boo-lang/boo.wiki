@@ -2,7 +2,7 @@ Added by Sorin Ionescu
 
 ### The timeBlock macro times how long it takes to execute a block of code.
 
-See the [Boo benchmarks](wiki/Boo-benchmarks) page for examples using this macro.
+See the [Boo benchmarks](/Boo-benchmarks) page for examples using this macro.
 
 The original [JIRA issue](http://jira.codehaus.org/browse/BOO-170) has the C# source for this macro. It has been converted to the boo code below (also, the name was changed):
 ```boo

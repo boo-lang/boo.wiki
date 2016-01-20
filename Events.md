@@ -54,4 +54,4 @@ turkeyAndSwiss.Eat()
 
 **See Also**
 
-[Callable Types](wiki/Callable-Types), [Functions](wiki/Functions), [Parameters](wiki/Parameters), [Events](wiki/Events)
+[Callable Types](/Callable-Types), [Functions](/Functions), [Parameters](/Parameters), [Events](/Events)

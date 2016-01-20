@@ -2,14 +2,14 @@ Added by dholton dholton
 
 ### Applications created with Boo
 
-This page itemizes free and commercial applications written in boo. For information about which development environment to use with boo, refer to the [General Help](wiki/General-Help).
+This page itemizes free and commercial applications written in boo. For information about which development environment to use with boo, refer to the [General Help](/General-Help).
 
 **Free / Open Source**
-* [db4o boo browser](http://db4oboobrowser.sourceforge.net/) - by Rodrigo B. de Oliveira - a browser for the [db4objects ](wiki/db4objects)native object database engine
+* [db4o boo browser](http://db4oboobrowser.sourceforge.net/) - by Rodrigo B. de Oliveira - a browser for the [db4objects ](/db4objects)native object database engine
 * [Brail](http://ayende.com/blog/2139/brail-update-fixing-ambigiousmatchexception-for-lazy-loaded-classes) - by Ayende Rahien is a template/view engine for the MonoRail web framework.
 * [Specter Framework](http://specter.sourceforge.net/) - by Andrew Davey, Cedric Vivier - a behavior-driven development framework for the CLI.
 * [boobs](http://code.google.com/p/boo-build-system/) - by Georges Benatti  - a build system written in Boo, inspired by Rake.
-* [Goomba](wiki/Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project) - by ckknight, Botty, and aCiD2 is a boo IRC bot used.
+* [Goomba](/Boo-Primer:-%5BPart-20%5D-Structure-of-a-Boo-Project) - by ckknight, Botty, and aCiD2 is a boo IRC bot used.
 * [Piorun](http://linux.softpedia.com/progDownload/Piorun-Jabber-Client-Download-4508.html) - by Dominik Zablotny, a jabber client written in boo
 * [BooMake ](http://mysite.mweb.co.za/residents/sdonovan/articles/BooMake.html)- by Steve Donovan, a build language
 * [DotNet OpenID](http://janrain.com/openid-enabled/) - an OpenID library written in boo by JanRain
