@@ -1,7 +1,7 @@
 Added by David Srbecky
 
 * Warm up by reading the [boo manifesto](https://github.com/bamboo/boo/raw/master/docs/BooManifesto.pdf)
-* [Download the latest release](https://github.com/bamboo/boo/releases) or get the [latest sources](https://github.com/bamboo/boo)
+* [Download the latest release](https://github.com/boo-lang/boo/archive/master.zip) or get the [latest sources](https://github.com/boo-lang/boo)
 * Check out some [cool language features](Language-Features) and the [language reference](Language-Guide).
 * Learn [how to edit](How-To-Edit), [How to Run](How-to-Run) and [how to compile](How-To-Compile) boo programs
 * You might also be interested in [building boo](How-To-Build) yourself
