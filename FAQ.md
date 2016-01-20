@@ -4,13 +4,13 @@ Frequently asked questions. Have a question? Post it here or to one of our [Mail
 
 ###License
 
-boo is licensed under a MIT/BSD style license. The current license is always [available here](https://raw.github.com/bamboo/boo/master/license.txt).
+boo is licensed under a MIT/BSD style license. The current license is always [available here](https://raw.githubusercontent.com/boo-lang/boo/master/license.txt).
 
 ###How complete is boo at the present moment? What's its current status?
 
 Boo is already usable for a large variety of tasks but there still are lots of things in our todo lists on [ GitHub](https://github.com/boo-lang/boo/issues).
 
-###Performance: since it is statically typed, can I expect a performance equal or close to c# or vb.net?
+###Performance: since it is statically typed, can I expect a performance equal or close to C# or VB.net?
 
 Yes.
 
@@ -18,7 +18,7 @@ Yes.
 
 See [Gotchas for Python Users](Gotchas-for-Python-Users) for a summary.
 
-###Is it feasable to use boo for building desktop or asp.net applications?
+###Is it feasible to use boo for building desktop or asp.net applications?
 
 Yes. Boo can already be used to implement WinForms/GTK# applications. Take a look at the extras/boox folder for an example.
 
