@@ -1,6 +1,6 @@
 # Welcome to the boo wiki!
 
-Boo is a object oriented statically typed programming language for the .NET and Mono runtimes with a python inspired syntax and a special focus on language and compiler extensibility.
+Boo is a Object Oriented statically typed programming language for the .NET and Mono runtimes with a Python inspired syntax and a special focus on language and compiler extensibility.
 
 * Boo
   * [News](http://boo-lang.org/)
