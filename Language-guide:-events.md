@@ -55,4 +55,4 @@ turkeyAndSwiss.Eaten += def(obj, leftovers):
 turkeyAndSwiss.Eat()
 ```
 ### See Also
-[ Callable Types](/Callable-Types), [Functions](/Functions), [Parameters](/Parameters), [Events](/Events)
+[ Callable Types](Callable-Types), [Functions](Functions), [Parameters](Parameters), [Events](Events)

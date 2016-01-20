@@ -46,7 +46,7 @@ The best source of information right now are the test cases for closures in the 
 
 **Closures vs. Functions**
 
-See [Functions As Objects](/Functions-As-Objects).
+See [Functions As Objects](Functions-As-Objects).
 
 Some things you can do with named functions that you cannot with closures include recursion and overloading:
 
@@ -88,4 +88,4 @@ doit(3)
 
 **See Also**
 
-[Functions](/Functions), [Parameters](/Parameters), [Callable Types](/Callable-Types), [Events](/Events)
+[Functions](Functions), [Parameters](Parameters), [Callable Types](Callable-Types), [Events](Events)

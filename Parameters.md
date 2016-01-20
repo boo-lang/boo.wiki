@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-**Parameters are the objects you can pass to [Functions](/Functions), [Closures](/Closures), or [Callable Types](/Callable-Types) which handle [Events](/Events).**
+**Parameters are the objects you can pass to [Functions](Functions), [Closures](Closures), or [Callable Types](Callable-Types) which handle [Events](Events).**
 
 A parameter is declared with a name, followed by "as", followed by the type: paramname as type. If there is no "as type", then the type is assumed to be type object.
 

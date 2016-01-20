@@ -4,7 +4,7 @@ Here is a summary of boo's built-in functions. The actual source code underlying
 
 ### array
 
-array is a function used to create empty arrays or convert IEnumerable and ICollection objects to arrays. See [Lists And Arrays](/Lists-And-Arrays) for more info.
+array is a function used to create empty arrays or convert IEnumerable and ICollection objects to arrays. See [Lists And Arrays](Lists-And-Arrays) for more info.
 
 **array(object as IEnumerable)**
 
@@ -24,7 +24,7 @@ Creates an empty array of the specified size.
 
 ### BooVersion
 
-BooVersion is a builtin property that returns the current version of boo that is running. It returns a System.Version class. See [Getting Boo Version](/Getting-Boo-Version) for more info.
+BooVersion is a builtin property that returns the current version of boo that is running. It returns a System.Version class. See [Getting Boo Version](Getting-Boo-Version) for more info.
 ### enumerate
 
 **enumerate(enumerable as object) as EnumerateEnumerator**
@@ -88,7 +88,7 @@ Dirty Dancing totally rocks out, man!
 ```
 ### matrix
 
-See [Multidimensional Arrays](/Multidimensional-Arrays) for more info, but here is a basic example:
+See [Multidimensional Arrays](Multidimensional-Arrays) for more info, but here is a basic example:
 
 **matrix(elementType as Type, length of first dimension as int, length of second dimension as int)**
 

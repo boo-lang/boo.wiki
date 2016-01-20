@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-See the previous example as it has been processed in the steps [ProcessMethodBodiesWithDuckTyping](/ProcessMethodBodiesWithDuckTyping), [ProcessSharedLocals](/ProcessSharedLocals), and [ProcessClosures](/ProcessClosures).
+See the previous example as it has been processed in the steps [ProcessMethodBodiesWithDuckTyping](ProcessMethodBodiesWithDuckTyping), [ProcessSharedLocals](ProcessSharedLocals), and [ProcessClosures](ProcessClosures).
 
 An adapter class is created for event handlers. This allows us to say for example "button.Click += MyMethod" without having to manually cast to the correct event handler type.
 ```boo

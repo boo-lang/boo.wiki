@@ -3,9 +3,9 @@ Added by dholton dholton
 [SQLite](http://www.sqlite.org/) is a small database engine that has become very popular.
 The database is stored as a local file, and you can embed the SQLite engine with your app using one of the libraries below.
 Here are three different libraries you can use to access SQLite databases from .NET or Mono:
-* Mono includes a [SQLite interface](http://www.go-mono.com/sqlite.html), but it does not yet support [ADO.NET](/ADO.NET)'s DataAdapter class.
-* The [SQLite.NET](https://github.com/praeclarum/sqlite-net) wrapper works with Windows .NET, however it does not follow the standard [ADO.NET](/ADO.NET) api.
-* (recommended) The [Finisar ADO.NET Provider for SQLite](http://sourceforge.net/projects/adodotnetsqlite) complies with the [ADO.NET](/ADO.NET) API.
+* Mono includes a [SQLite interface](http://www.go-mono.com/sqlite.html), but it does not yet support [ADO.NET](ADO.NET)'s DataAdapter class.
+* The [SQLite.NET](https://github.com/praeclarum/sqlite-net) wrapper works with Windows .NET, however it does not follow the standard [ADO.NET](ADO.NET) api.
+* (recommended) The [Finisar ADO.NET Provider for SQLite](http://sourceforge.net/projects/adodotnetsqlite) complies with the [ADO.NET](ADO.NET) API.
 
 See [this tutorial](http://www.eggheadcafe.com/articles/20040714.asp) on using SQLite from a .NET app.
 

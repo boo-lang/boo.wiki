@@ -1,6 +1,6 @@
 Added by dholton dholton
 
-See the previous example from the [ProcessMethodBodiesWithDuckTyping](/ProcessMethodBodiesWithDuckTyping) and [ProcessSharedLocals](/ProcessSharedLocals) steps.
+See the previous example from the [ProcessMethodBodiesWithDuckTyping](ProcessMethodBodiesWithDuckTyping) and [ProcessSharedLocals](ProcessSharedLocals) steps.
 
 Now a callable class is created for closures. More processing will occur in later steps.
 ```boo

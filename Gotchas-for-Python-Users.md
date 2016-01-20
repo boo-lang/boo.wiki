@@ -32,7 +32,7 @@ def mymethod(s as string):
 mymethod("a sample string")
 ```
 
-See the [Language Guide](/Language-Guide) for info on lists, dictionaries, classes, for loops, generators, list comprehensions, etc.
+See the [Language Guide](Language-Guide) for info on lists, dictionaries, classes, for loops, generators, list comprehensions, etc.
 
 Boo also has an [Interactive Interpreter](http://docs.codehaus.org/display/BOO/Interactive+Interpreter) like Python.
 
@@ -57,7 +57,7 @@ print "and a macro statement"
 System.Console.WriteLine("...")
 ```
 
-See [Syntactic Macros](/Language-Guide:-Syntactic-Macros) for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
+See [Syntactic Macros](Language-Guide:-Syntactic-Macros) for other useful macro statements in boo such as assert, debug, using, lock, with, and performTransaction.
 
 **Embedding variables in a string**
 
@@ -70,7 +70,7 @@ Use a $ sign followed by the variable name or $ sign followed by the expression 
 
 You can triple quote strings too just like python.
 
-See [String Operations](/Language-Guide:-String-Operations) for more info.
+See [String Operations](Language-Guide:-String-Operations) for more info.
 
 **Importing**
 
@@ -100,13 +100,13 @@ commented out
 
 You can do all the same list operations, list comprehensions, slicing, and generators as in python. Instead of tuples however, there are C-like arrays - fixed length and of a particular type.
 
-See [Lists And Arrays](/Language-Guide:-Lists-and-Arrays), [Slicing](/Language-Guide:-Slicing), and [Generators](http://docs.codehaus.org/display/BOO/Generators) for more information.
+See [Lists And Arrays](Language-Guide:-Lists-and-Arrays), [Slicing](Language-Guide:-Slicing), and [Generators](http://docs.codehaus.org/display/BOO/Generators) for more information.
 
 **Dictionaries / Hashtables**
 
 In boo, {} is a Boo.Lang.Hash class, which subclasses [System.Collections.Hashtable](http://msdn.microsoft.com/en-us/library/aahzb21x%28v=VS.100%29.aspx), but it works similar to Python dictionaries.
 
-See [Hashtables](/Hashtables).
+See [Hashtables](Hashtables).
 
 **No "self" required!**
 
@@ -204,13 +204,13 @@ Instead of _str_ or _repr_, define a ToString() method in your class.
 
 **Overloading operators: _add, __mult_**
 
-See [Operator overloading](/Language-Guide:-Operator-Overloading).
+See [Operator overloading](Language-Guide:-Operator-Overloading).
 
 **_call_ (Callable)**  <<<--- NOT DISPLAYING PROPERLY
 
 In Python, you might override the _call_ method in a class to make it callable.
 
-In boo, check out options like [Callable Types](http://boo.codehaus.org/Callable+Types), the ICallable interface, [Events](/Language-guide:-events), and anonymous [Closures](http://boo.codehaus.org/Closures).
+In boo, check out options like [Callable Types](http://boo.codehaus.org/Callable+Types), the ICallable interface, [Events](Language-guide:-events), and anonymous [Closures](http://boo.codehaus.org/Closures).
 
 **__ (double underscore for private variables)**
 
@@ -315,16 +315,16 @@ But using [duck typing](http://boo.codehaus.org/Duck+Typing) there are ways to s
     b.Click += def():
         MessageBox.Show("you clicked me")
 ```
-* [Events](/Language-guide:-events), [Callable Types](http://boo.codehaus.org/Callable+Types)
+* [Events](Language-guide:-events), [Callable Types](http://boo.codehaus.org/Callable+Types)
 * unless statement: print "good job" unless score < 75
 * built-in support for [Regular Expressions](http://boo.codehaus.org/Regular+Expressions)
 * timespan literals (example: t = 10ms)
 * [extensible compiler pipeline](http://boo.codehaus.org/Boo+Compiler)
-* custom [Syntactic Macros](/Language-Guide:-Syntactic-Macros)
+* custom [Syntactic Macros](Language-Guide:-Syntactic-Macros)
 
 **since boo is statically typed, you get:**
 * static typing: "x as int" but you can just say "x" (x is an object)
-* [Interfaces](/Language-Guide:-Interfaces), [Enums](/Language-guide:-enums)
+* [Interfaces](Language-Guide:-Interfaces), [Enums](Language-guide:-enums)
 * private,public,protected,final,etc. variables & methods
 * speed increases - without having to convert your code to a different language like C
 * easier interoperability since boo uses standard CLI types (e.g. string is System.String, int is a System.Int32...)

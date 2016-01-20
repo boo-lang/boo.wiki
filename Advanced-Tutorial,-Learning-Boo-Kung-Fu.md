@@ -1,6 +1,6 @@
 Added by betson betson
 
-Now that you've got the basics down (you did read my [first tutorial](/Hello-Boo:-A-beginner-tutorial) and studied up using the [Language Guide](/Language-Guide) right?) its time to witness the sleek, rumbling power of Boo Kung-Fu, but first, the requisite backstory:
+Now that you've got the basics down (you did read my [first tutorial](Hello-Boo:-A-beginner-tutorial) and studied up using the [Language Guide](Language-Guide) right?) its time to witness the sleek, rumbling power of Boo Kung-Fu, but first, the requisite backstory:
 
 Just a few days ago I was wrestling with a problem in parsing XML – my primary issue was the fact that I had many attributes represented in an XML attribute that had to be converted to many different kinds of types. For example, consider this XML element:
 
@@ -140,7 +140,7 @@ So, there you have it - a clean, easy, extensible way to convert attributes to d
 
 ### Another way using Duck Typing
 
-Note that there was another way to solve this design problem using a most excellent feature of Boo called [Duck Typing](/Duck-Typing) and its interface, "IQuackFu," but that's another story for another day, my children.
+Note that there was another way to solve this design problem using a most excellent feature of Boo called [Duck Typing](Duck-Typing) and its interface, "IQuackFu," but that's another story for another day, my children.
 
 See XML Object for an example.  **<<<---COULDN'T FIND**
 

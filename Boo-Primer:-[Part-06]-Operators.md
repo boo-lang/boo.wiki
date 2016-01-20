@@ -194,12 +194,12 @@ This is merely a shortcut for `a = a <operator> b`, or in our example `a = a + b
 <tr>
 <td><p> Pre Increment </p></td>
 <td><p> <code>++i</code> </p></td>
-<td><p> See [Difference between Pre and Post Increment/Decrement](/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Pre Decrement </p></td>
 <td><p> <code>--i</code> </p></td>
-<td><p> See [Difference between Pre and Post Increment/Decrement](/Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
+<td><p> See [Difference between Pre and Post Increment/Decrement](Boo-Primer:-%5BPart-06%5D-Operators)<br class="atl-forced-newline"></br> </p></td>
 </tr>
 <tr>
 <td><p> Grouping </p></td>

@@ -4,9 +4,9 @@ Added by dholton dholton
 These are examples that use the Managed DirectX API for .NET.
 
 They require the [DirectX SDK](http://msdn.microsoft.com/directx/directxdownloads/) from Microsoft.
-And of course these run on Windows only. For a cross-platform alternative for 3D graphics, see [OpenGL 3D samples](/Opengl-3D-Samples).
+And of course these run on Windows only. For a cross-platform alternative for 3D graphics, see [OpenGL 3D samples](Opengl-3D-Samples).
 ### Textures Example
-This is the code from tutorial 5 included with the DirectX SDK, converted to boo (mostly converted automatically by the [boo sharpdevelop addin](/Boo-AddIn-For-SharpDevelop)).
+This is the code from tutorial 5 included with the DirectX SDK, converted to boo (mostly converted automatically by the [boo sharpdevelop addin](Boo-AddIn-For-SharpDevelop)).
 ```boo
 namespace BooDirect3D.Sample.Textures
 

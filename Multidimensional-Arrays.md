@@ -45,4 +45,4 @@ The whole code together produces this output:
 17 18 19 20
 21 22 23 24
 ```
-See also [Lists and Arrays](/Lists-And-Arrays). [Slicing](/Slicing) works for multidimensional arrays too.
+See also [Lists and Arrays](Lists-And-Arrays). [Slicing](Slicing) works for multidimensional arrays too.

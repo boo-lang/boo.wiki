@@ -6,8 +6,8 @@ Running as fast as C# running on .Net 1.1, much faster than Python, and somewhat
 And running as fast as C# 2.0 when using .Net 2.0
 
 See:
-* [Array access - Property vs field vs indexer](/Array-access---Property-vs-field-vs-indexer)
-* [Boo double precision benchmark](/Boo-double-precision-benchmark)
-* [Boo generator method benchmark](/Boo-generator-method-benchmark)
-* [Duck Typing Benchmark](/Duck-Typing-Benchmark)
-* [Operator overloading benchmarks](/Operator-overloading-benchmarks)
+* [Array access - Property vs field vs indexer](Array-access---Property-vs-field-vs-indexer)
+* [Boo double precision benchmark](Boo-double-precision-benchmark)
+* [Boo generator method benchmark](Boo-generator-method-benchmark)
+* [Duck Typing Benchmark](Duck-Typing-Benchmark)
+* [Operator overloading benchmarks](Operator-overloading-benchmarks)

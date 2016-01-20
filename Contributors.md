@@ -3,33 +3,33 @@ Added by Rodrigo B. de Oliveira
 
 As an user you can contribute by reporting any issues you find, by adding, commenting on and/or fixing the documentation on this website (see that little edit link down the page?), by helping other users through one of our mailing lists and irc channel.
 
-Feel like hacking today? Get the latest sources from our [repository](/Source) and see what you think.
+Feel like hacking today? Get the latest sources from our [repository](Source) and see what you think.
 
 Browse the [list of open issues](https://github.com/bamboo/boo/issues?state=open), see anything you like? Take ownership and try to fix it!
 
 ### Getting in touch
-* subscribe to any of our [Mailing Lists](/Mailing-Lists)
-* stop by the [boo irc channel](/IRC-Channel): irc://irc.codehaus.org/boo
+* subscribe to any of our [Mailing Lists](Mailing-Lists)
+* stop by the [boo irc channel](IRC-Channel): irc://irc.codehaus.org/boo
 * add comments to and/or vote for the issues in our issue trackers (the new one on [GitHub](https://github.com/bamboo/boo/issues?state=open), the old one on [Codehaus](http://jira.codehaus.org/secure/BrowseProject.jspa?id=10671))
 
 ### If you find a bug or problem
 Please raise an issue in our [issue tracker](https://github.com/bamboo/boo/issues?state=open).
 
-If you can provide a [test case](/Writing-Tests) then your issue is more likely to be resolved quicker.
+If you can provide a [test case](Writing-Tests) then your issue is more likely to be resolved quicker.
 
 ### Sending patches
 We gladly accept patches if you can find ways to improve, tune or fix boo in some way.
 
 The basic process goes like this:
 
-* check out the code from the [git repository](/Source) or update your working copy
-* optionally [write new test cases](/Writing-Tests) or change existing ones
+* check out the code from the [git repository](Source) or update your working copy
+* optionally [write new test cases](Writing-Tests) or change existing ones
 * git diff your changes to a file
 * attach that file to the related issue or create a new issue including the details on what's being improved, tuned or fixed
 
 Always try to make sure that all the unit tests that were passing before the code changes are still green after them.
 
-Code eventually committed to the repository must follow our [coding conventions](/Coding-Conventions).
+Code eventually committed to the repository must follow our [coding conventions](Coding-Conventions).
 
 ### Using the issue tracker
 Before you can raise an issue in the issue tracker you need to register with it. This is quick & painless.

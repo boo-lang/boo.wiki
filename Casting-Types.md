@@ -40,7 +40,7 @@ for item in [1, 2.0, "three"]:
 ```
 ### Use -ducky option or duck types for quick prototyping
 
-See [Duck Typing](/Duck-Typing). Recent versions of boo add a -ducky option to the compiler that implicitly casts an object to type "duck" when the type cannot be inferred. What this does is hold off type resolution until runtime. This might be useful when you are just testing out some code.
+See [Duck Typing](Duck-Typing). Recent versions of boo add a -ducky option to the compiler that implicitly casts an object to type "duck" when the type cannot be inferred. What this does is hold off type resolution until runtime. This might be useful when you are just testing out some code.
 
 With the -ducky option set, the above example could be coded more simply without the casts:
 ```boo

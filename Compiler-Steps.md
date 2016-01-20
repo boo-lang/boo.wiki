@@ -4,37 +4,37 @@ Pipelines consist of a set of steps that the compiler passes the code through. T
 
 The order of steps when you compile a script is like this:
 
-1. First the [Boo Parser](/Boo-Parser) (and lexer): [Boo.Lang.Parser.BooParsingStep](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/src/Boo.Lang.Compiler/Steps/Parsing.cs).
+1. First the [Boo Parser](Boo-Parser) (and lexer): [Boo.Lang.Parser.BooParsingStep](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/src/Boo.Lang.Compiler/Steps/Parsing.cs).
    * The rules the Boo parser uses are defined in this ANTLR grammar file **   <<<--- CAN'T FIND IT**
    * The boo lexer turns the text script into a set of tokens, and the boo parser converts the tokens into an abstract syntax tree (AST). I'll show examples of this later on. Each step after the parser is basically just working on this AST and transforming it. At the end, the AST is used to produce raw .NET assembly code (IL). The steps that happen after the parser step:
-1. [InitializeTypeSystemServices](/InitializeTypeSystemServices)
-1. [PreErrorChecking](/PreErrorChecking)
-1. [InitializeNameResolutionService](/InitializeNameResolutionService)
-1. [IntroduceGlobalNamespaces](/IntroduceGlobalNamespaces)
-1. [TransformCallableDefinitions](/TransformCallableDefinitions)
-1. [BindTypeDefinitions](/BindTypeDefinitions)
+1. [InitializeTypeSystemServices](InitializeTypeSystemServices)
+1. [PreErrorChecking](PreErrorChecking)
+1. [InitializeNameResolutionService](InitializeNameResolutionService)
+1. [IntroduceGlobalNamespaces](IntroduceGlobalNamespaces)
+1. [TransformCallableDefinitions](TransformCallableDefinitions)
+1. [BindTypeDefinitions](BindTypeDefinitions)
 1. BindNamespaces
-1. [BindBaseTypes](/BindBaseTypes)
-1. [BindAndApplyAttributes](/BindAndApplyAttributes)
-1. [ExpandMacros](/ExpandMacros)
-1. [IntroduceModuleClasses](/IntroduceModuleClasses)
-1. [NormalizeStatementModifiers](/NormalizeStatementModifiers)
+1. [BindBaseTypes](BindBaseTypes)
+1. [BindAndApplyAttributes](BindAndApplyAttributes)
+1. [ExpandMacros](ExpandMacros)
+1. [IntroduceModuleClasses](IntroduceModuleClasses)
+1. [NormalizeStatementModifiers](NormalizeStatementModifiers)
 1. NormalizeTypeAndMemberDefinitions
-1. [BindTypeDefinitions](/BindTypeDefinitions)
-1. [BindBaseTypes](/BindBaseTypes)
-1. [ResolveTypeReferences](/ResolveTypeReferences)
-1. [BindTypeMembers](/BindTypeMembers)
+1. [BindTypeDefinitions](BindTypeDefinitions)
+1. [BindBaseTypes](BindBaseTypes)
+1. [ResolveTypeReferences](ResolveTypeReferences)
+1. [BindTypeMembers](BindTypeMembers)
 1. ProcessInheritedAbstractMembers
-1. [ProcessMethodBodiesWithDuckTyping](/ProcessMethodBodiesWithDuckTyping)
+1. [ProcessMethodBodiesWithDuckTyping](ProcessMethodBodiesWithDuckTyping)
 1. ProcessAssignmentsToValueTypeMembers
 1. ExpandProperties
 1. StricterErrorChecking
 1. RemoveDeadCode
-1. [NormalizeIterationStatements](/NormalizeIterationStatements)
-1. [ProcessSharedLocals](/ProcessSharedLocals)
-1. [ProcessClosures](/ProcessClosures)
-1. [ProcessGenerators](/ProcessGenerators)
-1. [InjectCallableConversions](/InjectCallableConversions)
+1. [NormalizeIterationStatements](NormalizeIterationStatements)
+1. [ProcessSharedLocals](ProcessSharedLocals)
+1. [ProcessClosures](ProcessClosures)
+1. [ProcessGenerators](ProcessGenerators)
+1. [InjectCallableConversions](InjectCallableConversions)
 1. ImplementICallableOnCallableDefinitions
 1. EmitAssembly
 1. and finally SaveAssembly or RunAssembly

@@ -44,7 +44,7 @@ Assert.AreEqual("bar - foo", Foo("bar").run())
 
 Writing tests for the parser involves three simple steps:
 * writing a boo module with the code you want to make sure the parser is able to handle correctly
-* adding the [roundtrip form](/Roundtrip-Form) of this same code as the module's documentation string
+* adding the [roundtrip form](Roundtrip-Form) of this same code as the module's documentation string
 * saving the module in the [tests/testcases/parser/roundtrip](https://github.com/bamboo/boo/tree/master/tests/testcases/parser/roundtrip) directory
 
 Example:

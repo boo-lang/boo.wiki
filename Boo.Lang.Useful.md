@@ -4,25 +4,25 @@ Added by dholton dholton,
 
 All the code in Boo.Lang.Useful would be in boo, not C#.
 
-[Useful things about Boo](/Useful-things-about-Boo) contains documentation on members present in the assembly.
+[Useful things about Boo](Useful-things-about-Boo) contains documentation on members present in the assembly.
 ### Boo.Lang.Useful.Attributes
-* [AsyncMethodAttribute](/AsyncMethodAttribute)
-* [DisposableAttribute](/DisposableAttribute)
-* [SingletonAttribute](/SingletonAttribute)
+* [AsyncMethodAttribute](AsyncMethodAttribute)
+* [DisposableAttribute](DisposableAttribute)
+* [SingletonAttribute](SingletonAttribute)
 * Implements? - delegates implementation of an interface to a class field instance.
 
 ### Boo.Lang.Useful.Macros
-* [fireAndForget](/fireAndForget) - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
+* [fireAndForget](fireAndForget) - used to asynchronously invoke a method without having to worry to call EndMethod to clean up the asynchronous call.
 * [performTransaction](https://github.com/bamboo/boo/blob/4c974c7c07f8c855e54a11c992a71e1a69b33d14/examples/macros/PerformTransaction) - in the examples folder
-* [timeIt](/timeIt) - used to time how long a section of code takes.
+* [timeIt](timeIt) - used to time how long a section of code takes.
 * [with](https://github.com/bamboo/boo/tree/4c974c7c07f8c855e54a11c992a71e1a69b33d14/examples/macros/With) - in the examples folder included with boo
 
 ### Compiler Steps & Pipelines
 * [Doc step](http://jira.codehaus.org/browse/BOO-72) - generates XML documentation from the docstrings in your boo code, which can be used by NDoc to generate HTML documentation.
-* Macro helper scripts - Anything that could help developers creating boo macros/attributes would be nice. See for example the script at the bottom of [Compiler Steps](/Compiler-Steps), it shows how the AST is transformed after each step, in XML or boo form.
+* Macro helper scripts - Anything that could help developers creating boo macros/attributes would be nice. See for example the script at the bottom of [Compiler Steps](Compiler-Steps), it shows how the AST is transformed after each step, in XML or boo form.
 * [Style checker](https://github.com/bamboo/boo/tree/master/examples/pipeline/StyleChecker) - there's a sample pipeline in the examples folder that checks the style of your boo code (like prefixing private fields with an underscore, for example)
 * [AutoImport](https://github.com/bamboo/boo/tree/master/examples/pipeline/AutoImport) - in the examples folder
 
 ### Helper Classes
 * [Set Class](http://jira.codehaus.org/browse/BOO-296) - needs to be recoded in boo instead of C#
-* Boo.Dynamic? - See the bottom of the [Duck Typing](/Duck-Typing) page for examples of python-like and other dynamic IQuackFu-based classes we could create.
+* Boo.Dynamic? - See the bottom of the [Duck Typing](Duck-Typing) page for examples of python-like and other dynamic IQuackFu-based classes we could create.

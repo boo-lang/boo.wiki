@@ -1,8 +1,8 @@
 by Cameron Kenneth Knight
 
-A version is also available in [Portuguese](http://monobrasil.sl.org.br//Boo:primer:%C3%8Dndice), translated by Cássio Rogério Eskelsen. **<<<--- CAN'T FIND IT**
+A version is also available in [Portuguese](http://monobrasil.sl.org.br/wiki/Boo:primer:%C3%8Dndice), translated by Cássio Rogério Eskelsen. **<<<--- CAN'T FIND IT**
 
-A version is also available in [Traditional Chinese](http://zh.wikibooks.org//%E7%A8%8B%E5%BA%8F%E8%A8%AD%E8%A8%88:BOO) (繁體中文), translated by Yan-ren Tsai aka Elleryq.
+A version is also available in [Traditional Chinese](http://zh.wikibooks.org/wiki/%E7%A8%8B%E5%BA%8F%E8%A8%AD%E8%A8%88:BOO) (繁體中文), translated by Yan-ren Tsai aka Elleryq.
 
 The english version is downloadable in a [PDF](http://docs.codehaus.org/download/attachments/31934/BooPrimer.pdf).
 

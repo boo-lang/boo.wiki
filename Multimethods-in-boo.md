@@ -1,6 +1,6 @@
 by Bill Wood
 
-These examples demonstrate the use of duck typing to implement [multimethods](http://en.wikipedia.org//Multimethods) (also called [multiple dispatch](http://en.wikipedia.org//Multiple_dispatch)). With multimethods, the decision about which method to call is deferred until runtime based on the actual runtime types of the arguments to the method. The Dylan and Nice programming languages implement it by default, boo lets the programmer decide when to use it via duck typing.
+These examples demonstrate the use of duck typing to implement [multimethods](http://en.wikipedia.org/wiki/Multimethods) (also called [multiple dispatch](http://en.wikipedia.org/wiki/Multiple_dispatch)). With multimethods, the decision about which method to call is deferred until runtime based on the actual runtime types of the arguments to the method. The Dylan and Nice programming languages implement it by default, boo lets the programmer decide when to use it via duck typing.
 
 Multimethods are useful when the correct method to call cannot be determined at compile time because the runtime argument types are not known. Two examples are shown - multiple dispatch of static methods and multiple dispatch of instance methods.
 
