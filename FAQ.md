@@ -8,7 +8,7 @@ boo is licensed under a MIT/BSD style license. The current license is always [av
 
 ###How complete is boo at the present moment? What's its current status?
 
-Boo is already usable for a large variety of tasks but there still are lots of things in our todo lists on [ GitHub](https://github.com/bamboo/boo/issues?state=open) and [CodeHaus](http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&pid=10671&statusIds=1).
+Boo is already usable for a large variety of tasks but there still are lots of things in our todo lists on [ GitHub](https://github.com/boo-lang/boo/issues).
 
 ###Performance: since it is statically typed, can I expect a performance equal or close to c# or vb.net?
 
