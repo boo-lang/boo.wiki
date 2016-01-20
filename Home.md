@@ -7,17 +7,17 @@ Boo is a object oriented statically typed programming language for the .NET and 
   * [FAQ](FAQ)
   * [Manifesto](https://github.com/boo-lang/boo/blob/master/docs/BooManifesto.pdf)
 * Documentation
-  * [Getting Started](wiki/Getting-Started)
-  * [Boo Primer](wiki/Boo-Primer)
-  * [Language Guide](wiki/Language-Guide)
-  * [Tutorials](wiki/Tutorials)
+  * [Getting Started](Getting-Started)
+  * [Boo Primer](Boo-Primer)
+  * [Language Guide](Language-Guide)
+  * [Tutorials](Tutorials)
   * [Cookbook](Cookbook)
   * [Still Need Help?](Still-Need-Help)
 * For Developers
-  * [Contributors](wiki/Contributors)
+  * [Contributors](Contributors)
   * [Writing Tests](Writing-Tests)
   * [Coding Conventions](Coding-Conventions)
-  * [Boo Style Checker](wiki/Boo-Style-Checker)
+  * [Boo Style Checker](Boo-Style-Checker)
 * Features
   * [Type Inference](Type-Inference)
   * [Closures](Closures)
