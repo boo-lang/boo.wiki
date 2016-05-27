@@ -53,3 +53,16 @@ This unary operator can be overloaded:
 ```boo
 op_UnaryNegation
 ```
+
+Boo also supports implicit and explicit [conversion operators](https://msdn.microsoft.com/en-us/library/09479473.aspx):
+
+```boo
+struct MyNum:
+   a as int
+
+   static def op_Implicit(value as MyNum) as int:
+      return value.a
+
+   static def op_Explicit(value as MyNum) as bool:
+      return value.a != 0
+```
