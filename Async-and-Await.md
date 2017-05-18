@@ -10,8 +10,8 @@ Examples:
 import System.Threading
 import System.Threading.Tasks
 
-[async] public static def F(a as string) as Task:
-	await(Task.Factory.StartNew({ System.Console.WriteLine(a) }))
+[async] def F(a as string) as Task:
+	await Task.Factory.StartNew({ System.Console.WriteLine(a) })
 
 F('Hello, World!').Wait()
 ```
@@ -23,7 +23,7 @@ import System.Threading
 import System.Threading.Tasks
 import System
 
-public def Foo(f as Func[of Task[of int]]):
+def Foo(f as Func[of Task[of int]]):
     return f()
 
 Console.WriteLine(TestCase.Foo(async({ return 14 })))
